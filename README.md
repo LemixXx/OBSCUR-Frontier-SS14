@@ -13,23 +13,55 @@ OBSCUR — русскоязычный сервер Space Station 14: форк [F
 
 ## Наши изменения
 
-Полный реестр собственного вклада OBSCUR (подсистемы, пути, порты сторонних форков, правила документирования изменений) — в [CONTRIBUTIONS.md](CONTRIBUTIONS.md). Кратко:
+Полный реестр собственного вклада OBSCUR (подсистемы, проверенные пути, заготовки, порты
+сторонних форков и правила документирования) — в [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
+Кратко, что реально есть в коде:
 
-- **Русская локализация по умолчанию** (`Resources/Locale/ru-RU/`, культура по умолчанию `ru-RU`, fallback `en-US`), включая `Resources/ServerInfo`; часть переводов — из сообществ-переводчиков с атрибуциями (см. `Resources/Locale/ru-RU/ATTRIBUTION.txt`).
-- **Голосовая подсистема**: проксимити-чат через внешний голосовой прокси — `Content.Shared/_NF/Voice`, `Content.Server/_NF/Voice/` (`VoiceServerSystem.cs`, TTS, голосовая рация PDA), `Content.Client/_NF/Voice` (оверлей говорящего, вкладка Options → Voice, TTS-плеер). Сам прокси — отдельный репозиторий <https://github.com/LemixXx/voice-proxy-ss14>; протокол и API описаны в его README.
-- **Autodoc** — автоматическая хирургическая машина: `Content.Shared/_NF/Autodoc`, `Content.Server/_NF/Autodoc`, `Content.Client/_NF/Autodoc`, прототип `Resources/Prototypes/_NF/Entities/Structures/Machines/autodoc.yml`.
-- **HUD лобби и редактор персонажа** — переработанное лобби и редактор персонажа с экономикой навыков: `Content.Client/Lobby/`, локализация `_NF/lobby/hud-*.ftl`.
-- **Late-join пикер** — адаптации окна выбора станции/вакансий: `Content.Client/_NF/LateJoin/`.
-- **Тактический HUD шаттлов** — консоль пилота v2, NAV-радар и MAP сектора, экран стыковки, серверный снимок `HudState`: `Content.Client/Shuttles/UI/` (`ShuttleHudStyle.cs`, `ShuttleNavControl.HudRadar.cs`, `ShuttleMapControl.Hud.cs` и др.), `Content.Server/Shuttles/Systems/ShuttleConsoleSystem.Hud.cs`, `Content.Shared/Shuttles/BUIStates/ShuttleHudState.cs`, `Content.Client/_NF/Shuttles/`.
-- **Автопилот шаттла** — точка назначения и виртуальный пилот из консоли NAV: `Content.Server/Shuttles/Systems/AutopilotSystem.cs`, `Content.Shared/Shuttles/Systems/AutopilotSteering.cs`.
-- **Bluespace drive (BSS)** — FTL-прыжок пилотируемого шаттла только с заякоренным запитанным приводом: `Content.Server/Shuttles/Systems/BluespaceDriveSystem.cs`, прототипы `Resources/Prototypes/_NF/Entities/Structures/Shuttles/bluespace_drive.yml`.
-- **Персистентность шаттлов игрока** — сохранение шаттлов между раундами/рестартами в БД: `Content.Server/_NF/Persistence/`, `Content.Shared/_NF/Persistence/`.
-- **Банковские ячейки хранения** — персистентное предметное хранилище поверх банка Frontier: `Content.Server/_NF/Bank/BankSystem.Storage.cs`, `BankStorageCommands.cs`.
-- **Подписки сайта и donor-uplink** — синхронизация донорских групп с сайта (cloddd) и меню донорских покупок: `Content.*/_NF/Subscriptions`, `Content.*/_NF/DonorUplink`, `Resources/Prototypes/_NF/Subscriptions/groups.yml`.
-- **Капча логина и защита от флуда подключений** — порт Monolith-DS (`_LuaM`), адаптирован и включён в пресете сервера: `Content.Server/_LuaM/Captcha/`, секция `[luam]` в `Resources/ConfigPresets/_NF/frontier.toml`.
-- **Брендинг и конфигурация** — логотип/имя сервера OBSCUR, отключённый votekick, dev-пресет голоса: `Resources/Textures/Logo/logo.svg`, `Resources/manifest.yml`, `Resources/ConfigPresets/_NF/frontier.toml`.
-- **Порты чужих подсистем** с сохранением атрибуций (не собственный вклад OBSCUR, см. раздел «Порты сторонних форков» в [CONTRIBUTIONS.md](CONTRIBUTIONS.md) и таблицу в [LEGAL.md](LEGAL.md)): `_LuaM` / `_Mono` / `_WG` / `_CE` (Monolith-DS, Wolfgate), `_Crescent` (Hullrot), а также баланс/контент Frontier.
-- Правки в файлах апстрима помечаются комментариями `OBSCUR:` / `OBSCUR port:` / `OBSCUR adaptation:` (см. «Changes to upstream files» в [CONTRIBUTING.md](CONTRIBUTING.md)).
+- **Русская локализация по умолчанию** (`Resources/Locale/ru-RU/`, 1820 файлов; культура
+  `ru-RU`, fallback `en-US`) и перевод `Resources/ServerInfo/`; часть переводов — из
+  сообществ-переводчиков (атрибуции в `Resources/Locale/ru-RU/ATTRIBUTION.txt`,
+  `Resources/ServerInfo/ATTRIBUTION.txt`).
+- **Голосовая подсистема SS14**: `Content.Shared/_NF/Voice`, `Content.Server/_NF/Voice`,
+  `Content.Client/_NF/Voice`, голосовая рация в `Content.Client/_NF/CartridgeLoader/`,
+  вкладка Options → Voice, тест `VoiceIntegrationTest`. Сам прокси — отдельный репозиторий
+  <https://github.com/LemixXx/voice-proxy-ss14>.
+- **Autodoc**: `Content.{Shared,Server,Client}/_NF/Autodoc`,
+  `Resources/Prototypes/_NF/Entities/Structures/Machines/autodoc.yml`, тест `AutodocTest`.
+- **Хирургия**: `Content.{Shared,Server,Client}/_NF/Surgery`, операционный стол
+  (`operating_table.yml`), киберконечности/органы (`Resources/Prototypes/_NF/Body/`),
+  локализация `_NF/medical/surgery.ftl`.
+- **Банковские ячейки**: `Content.Server/_NF/Bank/BankSystem.Storage.cs`, UI банка,
+  миграции `*_BankStorageItems`, тест `BankStorageTest`.
+- **Персистентность шаттлов**: `Content.Server/_NF/Persistence`, `Content.Shared/_NF/Persistence`,
+  миграции `*_PersistedShuttles`, тест `ShuttlePersistenceTest`.
+- **Консоль пилота и тактический HUD шаттлов v2**: `Content.Client/Shuttles/UI/`
+  (`ShuttleHudStyle.cs`, `ShuttleMapIcons.cs`, `MapScreen`, `DockingScreen`,
+  `ShuttleConsoleWindow`), `Content.Server/Shuttles/Systems/ShuttleConsoleSystem.Hud.cs`,
+  `ShuttleHudState.cs`, `Content.Client/_NF/Shuttles/UI/`.
+- **Автопилот**, **Bluespace drive (BSS)** и **модель скорости шаттла**:
+  `Content.Server/Shuttles/Systems/AutopilotSystem.cs`, `BluespaceDriveSystem.cs`,
+  `ShuttleComponent.cs`, прототипы `_NF/.../bluespace_drive*.yml`.
+- **Верфь, HUD верфи и парковка шаттлов**, блокировка консоли/FTL-lock:
+  `Content.Server/_NF/Shipyard/Systems/ShuttleParkingSystem.cs`, `ShipyardSystem.Hud.cs`,
+  `Content.{Shared,Client}/_NF/Shipyard/`, `ShuttleConsoleLockSystem.cs`.
+- **Donor uplink**: `Content.{Shared,Server,Client}/_NF/DonorUplink`,
+  `Resources/Prototypes/_NF/DonorUplink/listings.yml` (тир из `PatronTier` auth-сессии).
+- **Привязка Discord**: `Content.Server/_NF/Discord/DiscordLinkCommand.cs` (команда `link`).
+- **Лобби, редактор персонажа, масштаб тела, трейты**: `Content.Client/Lobby/`,
+  `Content.Shared/Preferences/HumanoidCharacterProfile.cs`, `Resources/Prototypes/_NF/Traits/waveh_skills.yml`,
+  миграции `*_ProfileBodyScale`.
+- **Late-join пикер**: `Content.Client/_NF/LateJoin/`.
+- **Новый контент**: медшаттл «Hastle» (`Resources/Prototypes/_NF/Shipyard/hastle.yml`,
+  `Resources/Maps/_NF/Shuttles/hastle.yml`), трейты Wave H.
+- **Заготовки/неиспользуемое**: `_NF/Subscriptions` — в коде есть только синхронизация
+  внешнего JSON в компонент, потребителей и игровых перков нет; подробнее в
+  [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
+
+Порты сторонних форков (`_LuaM`, `_Lua`, `_Mono`, `_WG`, `_CE`, `_Crescent`, `_FarHorizons`,
+`_DV`, `_Starlight`, `_Goobstation` и др.), включая ботанику и капчу, — **не собственный вклад
+OBSCUR**; их атрибуции в [LEGAL.md](LEGAL.md) и [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
+Маркер `OBSCUR:` в изменённых файлах апстрима проставлен не везде (85 файлов с маркером из
+920 изменённых), подробности — в [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
 
 ## Сборка
 

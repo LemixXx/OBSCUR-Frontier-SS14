@@ -1,0 +1,69 @@
+﻿<controls:FancyWindow xmlns="https://spacestation14.io"
+                      xmlns:graphics="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      SetSize="980 640"
+                      MinSize="760 520">
+
+    <BoxContainer Orientation="Vertical">
+        <BoxContainer Orientation="Horizontal" Margin="8 6 8 0">
+            <Button Name="StationTabButton"
+                    MinSize="180 40"
+                    HorizontalExpand="True"
+                    StyleClasses="LuaMLobbyButton">
+                <Label Name="StationTabLabel"
+                       Text="{Loc 'frontier-lobby-station-title'}"
+                       StyleClasses="FancyWindowTitle" />
+            </Button>
+            <Button Name="CrewTabButton"
+                    MinSize="180 40"
+                    HorizontalExpand="True"
+                    StyleClasses="LuaMLobbyButton"
+                    Margin="8 0 0 0">
+                <Label Name="CrewTabLabel"
+                       Text="{Loc 'frontier-lobby-crew-title'}"
+                       StyleClasses="FancyWindowTitle" />
+            </Button>
+        </BoxContainer>
+        <PanelContainer VerticalExpand="True" HorizontalExpand="True" Margin="8 6 8 0">
+            <PanelContainer.PanelOverride>
+                <graphics:StyleBoxFlat BackgroundColor="#1C0F0F"
+                                       BorderColor="#4D2A2A"
+                                       BorderThickness="1 1 1 1" />
+            </PanelContainer.PanelOverride>
+            <PanelContainer Name="ContentContainer" VerticalExpand="True" HorizontalExpand="True">
+                <PanelContainer.PanelOverride>
+                    <graphics:StyleBoxFlat BackgroundColor="#1C0F0F"
+                                           BorderColor="#4D2A2A"
+                                           BorderThickness="1 1 1 1" />
+                </PanelContainer.PanelOverride>
+            </PanelContainer>
+        </PanelContainer>
+
+        <!-- OBSCUR late-join: actions live inside the window (was outside/separate). -->
+        <PanelContainer Margin="8 6 8 8">
+            <PanelContainer.PanelOverride>
+                <graphics:StyleBoxFlat BackgroundColor="#261517"
+                                       BorderColor="#4D2A2A"
+                                       BorderThickness="1 1 1 1"
+                                       ContentMarginLeftOverride="10"
+                                       ContentMarginRightOverride="10"
+                                       ContentMarginTopOverride="6"
+                                       ContentMarginBottomOverride="6" />
+            </PanelContainer.PanelOverride>
+            <BoxContainer Orientation="Horizontal">
+                <Label Name="JoinHintLabel"
+                       Text="{Loc 'hud-join-pick-hint'}"
+                       StyleClasses="LuaMLobbyDim"
+                       HorizontalExpand="True"
+                       VerticalAlignment="Center"
+                       Margin="0 0 10 0" />
+                <Button Name="CancelButton"
+                        Text="{Loc 'hud-join-cancel'}"
+                        StyleClasses="LuaMLobbyButton"
+                        MinSize="120 36"
+                        HorizontalAlignment="Right" />
+            </BoxContainer>
+        </PanelContainer>
+    </BoxContainer>
+
+</controls:FancyWindow>

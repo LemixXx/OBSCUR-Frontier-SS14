@@ -1,0 +1,20 @@
+# OBSCUR: circuit board for the bluespace FTL drive machine.
+- type: entity
+  id: BluespaceDriveCircuitboard
+  parent: BaseMachineCircuitboard
+  name: bluespace drive machine board
+  description: A machine printed circuit board for a bluespace drive.
+  components:
+  - type: Sprite
+    state: supply
+  - type: MachineBoard
+    prototype: BluespaceDrive
+    requirements:
+      Capacitor: 4
+      Manipulator: 2
+    stackRequirements:
+      Steel: 5
+      Glass: 4
+      Gold: 2
+  - type: StaticPrice
+    price: 200

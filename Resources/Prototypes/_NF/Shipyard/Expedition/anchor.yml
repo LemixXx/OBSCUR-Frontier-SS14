@@ -1,0 +1,46 @@
+# Author Info
+# GitHub: Kesiath (https://github.com/Kesiath)
+# Discord: ???
+
+# Maintainer Info
+# GitHub: (i just added a guidebook entry so i doubt i count!)
+# Discord: (i just added a guidebook entry so i doubt i count!)
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Anchor
+  parent: BaseVessel
+  name: KC Anchor
+  description: Большой роскошный крейсер, способный совершать дальние путешествия по сектору и способный совершать экспедиции.
+  price: 132000 # $109804 0.2 131764.8
+  minPriceMarkup: 1.1
+  category: Large
+  group: Expedition
+  shuttlePath: /Maps/_NF/Shuttles/Expedition/anchor.yml
+  guidebookPage: ShipyardAnchor
+  class:
+  - Expedition
+  - Civilian
+  engine:
+  - AME
+
+- type: gameMap
+  id: Anchor
+  mapName: 'KC Anchor'
+  mapPath: /Maps/_NF/Shuttles/Expedition/anchor.yml
+  minPlayers: 0
+  stations:
+    Anchor:
+      stationProto: StandardFrontierExpeditionVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Anchor {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

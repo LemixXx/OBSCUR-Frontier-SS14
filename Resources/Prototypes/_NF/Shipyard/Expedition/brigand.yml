@@ -1,0 +1,45 @@
+# Author Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Maintainer Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Brigand
+  parent: BaseVessel
+  name: LVHI Brigand
+  description: Гражданская переоборудование старого военного легкого фрегата, созданного на заре распространения человечества к звездам, до технологии сверхсветовой скорости. Производитель Langstad-Voigt Heavy Industries.
+  price: 67600 # 52000 0.3 67600
+  minPriceMarkup: 1.1
+  category: Medium
+  group: Expedition
+  shuttlePath: /Maps/_NF/Shuttles/Expedition/brigand.yml
+  guidebookPage: ShipyardBrigand
+  class:
+  - Expedition
+  engine:
+  - AME
+
+- type: gameMap
+  id: Brigand
+  mapName: 'Brigand'
+  mapPath: /Maps/_NF/Shuttles/Expedition/brigand.yml
+  minPlayers: 0
+  stations:
+    Brigand:
+      stationProto: StandardFrontierExpeditionVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Brigand {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

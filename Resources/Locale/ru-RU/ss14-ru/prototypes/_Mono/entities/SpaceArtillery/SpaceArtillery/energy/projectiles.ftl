@@ -1,0 +1,32 @@
+# Портировано из Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - см. LEGAL.md (_Mono).
+
+ent-ShipMediumPlasmaProjectile = плазменный снаряд
+ent-ShipCerberusPlasma = плазменный снаряд
+ent-CerberusSpread = веер «Цербера»
+ent-ShipAutopulserPlasmaProjectile = плазменный снаряд
+ent-ShipPlasmaProjectileScylla = плазменный снаряд
+ent-ShipGlassingBeamPlasmaProjectile = плазменный снаряд
+ent-ShipM25Projectile = снаряд M25
+ent-ShipRubiconProjectile = ЭМИ-снаряд
+ent-ShipDymereProjectile = снаряд ионизированного газа
+ent-ShipNeutronProjectile = нейтронный снаряд
+ent-ShipIonProjectile = ионный заряд
+ent-ShipAntiMatterProjectile = снаряд антиматерии
+ent-PhalanxLaser = { ent-BasicHitscan }
+    .desc = { ent-BasicHitscan.desc }
+ent-ApolloLaser = { ent-BasicHitscan }
+    .desc = { ent-BasicHitscan.desc }
+ent-PrometheusLaser = { ent-ApolloLaser }
+    .desc = { ent-ApolloLaser.desc }
+ent-TachyonLaser = { ent-BasicHitscan }
+    .desc = { ent-BasicHitscan.desc }
+ent-SunderLaser = { ent-BasicHitscan }
+    .desc = { ent-BasicHitscan.desc }
+ent-GaussRound = { ent-BasicHitscan }
+    .desc = { ent-BasicHitscan.desc }
+ent-TachyonExplosion = { "" }
+    .desc = { "" }
+ent-SunderExplosion = { "" }
+    .desc = { "" }
+ent-PrometheusExplosion = { "" }
+    .desc = { "" }

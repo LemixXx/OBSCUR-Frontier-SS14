@@ -1,0 +1,48 @@
+<Document>
+  # Контрабандный шаттл класса «Напряжение»
+  <Box>
+  <GuideEntityEmbed Entity="CrateTradeContrabandSecure5" Caption="Transport"/>
+  <GuideEntityEmbed Entity="CrateTradeContrabandSecure4" Caption="Secure"/>
+  <GuideEntityEmbed Entity="CrateTradeContrabandSecure3" Caption="Profit"/>
+  </Box>
+
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapVoltage" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 2-3
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  # Краткое описание трансфера
+
+  «Небольшой бронированный контрабандный шаттл Синдиката, идеально подходящий для того, чтобы спровоцировать неизбежную кончину Нанотразена!»
+
+  # Функции корабля
+
+  <Box>
+    <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Bolt Exterior Airlocks"/>
+    <GuideEntityEmbed Entity="ButtonFrameGrey" Caption="Shutter Toggle"/>
+    <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Blast Door Toggle"/>
+    <GuideEntityEmbed Entity="TwoWayLever" Caption="Toggle Conveyor Belts"/>
+
+  </Box>
+
+# Пилотирование
+
+[textlink="Piloting" link="Piloting"/]
+
+[textlink="Sector Topology" link="SectorTopology"/]
+
+# Набираем команду
+
+[textlink="Hiring" link="Hiring"/]
+
+Как оперативный командир корабля Синдиката вы имеете право нанимать, увольнять, понижать в должности или повышать по службе членов экипажа по своему желанию.
+
+# ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+[textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

@@ -1,0 +1,11 @@
+- type: loadout
+  id: SeniorOfficerClothingUniformJumpsuitSeniorOfficer
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitNfsdTacBlack
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: SeniorOfficerClothingUniformJumpskirtSeniorOfficer
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtNfsd
+  groupBy: "UniformJumpskirts"

@@ -1,0 +1,55 @@
+<Document>
+  # Шаттл для вечеринок BALENA-CLASS
+  <Box>
+  <GuideEntityEmbed Entity="KitchenDeepFryer" Caption="Frying"/>
+  <GuideEntityEmbed Entity="KitchenElectricRange" Caption="Cooking"/>
+  <GuideEntityEmbed Entity="VendingMachineBooze" Caption="Booze"/>
+  <GuideEntityEmbed Entity="BeachBall" Caption="Swimming"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapBalena" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 2+
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  «Комфортабельная суперяхта гарантированно произведет впечатление на ваших друзей и смутит ваших соперников».
+
+  «Совершенно переполнен всеми видами алкоголя и припасами, необходимыми для того, чтобы делать всевозможные жареные уступки, чтобы вечеринка продолжалась».
+
+  "Есть бассейн со всем необходимым для лета."
+
+  «Имеется небольшой торговый стенд со всем необходимым для снабжения вашей элитной клиентуры произведениями искусства».
+
+  «Построен с баром с полным спектром услуг в основной социальной зоне, а также с закусочной и закусочной у бассейна с самообслуживанием».
+
+  [italic]Престижное путешествие: место, где яркость встречается с богатством.[/italic]
+
+  # Функции корабля
+
+  # Развлечение
+
+  [textlink="Food Recipes" link="FoodRecipes"/]
+
+  [textlink="Drinks" link="Drinks"/]
+
+  [textlink="Botany" link="Botany"/]
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+</Document>

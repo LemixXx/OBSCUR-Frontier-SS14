@@ -1,0 +1,28 @@
+<Document>
+  # СПАСАТЕЛЬНЫЙ ШАТЛОН КЛАССА «БОДКИН»
+  <Box>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitLuxury"/>
+    <GuideEntityEmbed Entity="Pickaxe"/>
+    <GuideEntityEmbed Entity="SalvageTechfabNF"/>
+    <GuideEntityEmbed Entity="OreProcessor"/>
+    <GuideEntityEmbed Entity="PosterLegitCarpMount"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ShuttleMapBodkin" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-3
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  «Младший брат Broadhead, BB Bodkin, предназначен для прыжков со скал и восстановления аварийных материалов».
+
+  [italic]Представлено вам компанией BlueBird Starship Design & Construction.[/italic]
+
+  # ПОЛУЧЕНИЕ МАКСИМАЛЬНОЙ ЭКСПЛУАТАЦИИ ОТ БОДКИНА
+
+  - Рассматривается возможность использования противовзрывных дверей в задней части судна для посадки на затонувшие корабли и астероиды. Это самый быстрый способ доставить добычу в грузовой отсек!
+  - Bodkin поставляется с тремя жесткими костюмами. Наймите несколько человек для работы с вами и создайте команду!
+  - В комплект поставки Bodkin входит банкомат, предназначенный только для снятия средств, так что вы можете продать свои трофеи другим людям, которым они могут понадобиться, например ученым.
+</Document>

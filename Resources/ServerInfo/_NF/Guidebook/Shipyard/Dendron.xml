@@ -1,0 +1,54 @@
+<Document>
+  # ГИДРОПОНИКА ШАТТЛ КЛАССА ДЕНДРОН
+<Box>
+  <GuideEntityEmbed Entity="hydroponicsTray"/>
+  <GuideEntityEmbed Entity="Biogenerator"/>
+  <GuideEntityEmbed Entity="ReagentGrinderIndustrial"/>
+</Box>
+<Box>
+  <GuideEntityEmbed Entity="ShuttleMapDendron" Caption=""/>
+</Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-3
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  # Краткое описание трансфера
+
+  «Дендрон — это ботанический шаттл среднего размера, предназначенный для выращивания, мутации и обработки сельскохозяйственных культур с целью получения прибыли».
+
+  «Этот сосуд оснащен 22 лотками для гидропоники, промышленным измельчителем реагентов, ChemMaster для хранения химикатов, SmartFridge для хранения продуктов и 2 ящиками для растений для транспортировки продуктов.
+  Он также включает в себя жилые помещения для экипажа и базовые возможности для выхода в открытый космос и переработки материалов».
+
+  # Функции корабля
+  <Box>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Shutters"/>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Bridge: Toggle Engines"/>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="EVA: Toggle Blast Doors"/>
+  <GuideEntityEmbed Entity="ButtonFrameGrey" Caption="Dorms Light Switch"/>
+  </Box>
+
+  [textlink="Botany" link="Botany"/]
+
+# Пилотирование
+
+[textlink="Piloting" link="Piloting"/]
+
+[textlink="Sector Topology" link="SectorTopology"/]
+
+# Набираем команду
+
+[textlink="Hiring" link="Hiring"/]
+
+Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+# ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+- Стандартное энергопотребление во время работы составляет 36,6 кВт, при этом генератор настроен на мощность 38 кВт, чтобы обеспечить некоторый допуск.
+- В случае полного отключения электроэнергии рекомендуется увеличить мощность генератора до 40 кВт, чтобы обеспечить возможность подзарядки подстанции и СМИС, сохраняя при этом все APC в рабочем состоянии.
+- Двигатели и гироскоп можно переключать с помощью кнопки в красной рамке рядом с органами управления шаттлом. Когда движение отключено, потребление энергии будет уменьшено, а мощность генератора можно безопасно снизить до 11 кВт для экономии топлива.
+
+[textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

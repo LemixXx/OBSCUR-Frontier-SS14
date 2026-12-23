@@ -1,0 +1,24 @@
+<Document>
+  # Шаттл для отдыха класса «Баронесса»
+  <Box>
+    <GuideEntityEmbed Entity="ChairPilotSeat"/>
+    <GuideEntityEmbed Entity="DrinkBeerBottleFull" Caption="tasty drink"/>
+    <GuideEntityEmbed Entity="Jukebox"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ShuttleMapBaroness" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-3
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  «Небольшой роскошный круизер для одного или двух человек, с гостиной, отдельной спальней и потрясающим видом из кабины».
+
+  [italic]Представлено вам компанией BlueBird Starship Design & Construction.[/italic]
+
+  # УВЕДОМЛЕНИЕ КАПИТАНАМ
+
+  [bold]Баронесса создана для отдыха и исследований.[/bold] В ней нет оборудования, традиционно связанного с получением прибыли.
+</Document>

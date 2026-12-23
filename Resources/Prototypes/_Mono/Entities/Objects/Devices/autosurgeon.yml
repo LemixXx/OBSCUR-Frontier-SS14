@@ -1,0 +1,171 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_Mono).
+# Frontier adaptation: donor Colossus GuideHelp removed (BaseAutosurgeon already points to our
+# Surgery/Humanity guides); flatpacks use BaseNFFlatpack; the donor's DermalArmorPDV autosurgeon
+# is already ported in _LuaM/Entities/Objects/Devices/autosurgeons.yml, and the unported
+# componentsToUser upgrades (muscle fibers) are not included.
+
+# TSF
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonSandevistanTSF
+  name: TSF autosurgeon (WJY-21X sandevistan)
+  description: Wires a reverse-engineered MMC Sandevistan into the central nervous system. Doesn't cool down as fast as the real thing.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Torso
+    targetOrgan: Cns
+    newPartProto: OrganCNSTSFSandevistan
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonSandevistanTSFFlatpack
+  name: TSF autosurgeon (WJY-21X sandevistan) flatpack
+  description: A flatpack used for constructing a TSF autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonSandevistanTSF
+  - type: StaticPrice
+    price: 15000
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonShuntTSF
+  name: TSF autosurgeon (KR-22 shunt device)
+  description: Wires a highly experimental shunt device into the central nervous system. Thats some scary tech.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Torso
+    targetOrgan: Cns
+    newPartProto: OrganCNSTSFShunt
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonShuntTSFFlatpack
+  name: TSF autosurgeon (KR-22 shunt device) flatpack
+  description: A flatpack used for constructing a TSF autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonShuntTSF
+  - type: StaticPrice
+    price: 50000
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+# PDV
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonIASPDV
+  name: PDV autosurgeon (LS-210 IAS)
+  description: Replaces the lungs with an advanced internal-air-system. Capable of filtering out most atmos gases and increasing respiratory efficiency greatly.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Torso
+    targetOrgan: Lungs
+    newPartProto: OrganInternalAirSystem
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonIASPDVFlatpack
+  name: PDV autosurgeon (LS-210 IAS) flatpack
+  description: A flatpack used for constructing a PDV autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonIASPDV
+  - type: StaticPrice
+    price: 4000
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonAdvHeartPDV
+  name: PDV autosurgeon (VV/KE prosthetic heart)
+  description: Replaces the heart with a more powerful one. Lets you process reagents faster and take more damage before going down, but lowers your stamina and processes medicine slower.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Torso
+    targetOrgan: Heart
+    newPartProto: OrganPDVAdvancedHeart
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonAdvHeartPDVFlatpack
+  name: PDV autosurgeon (VV/KE prosthetic heart) flatpack
+  description: A flatpack used for constructing a PDV autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonAdvHeartPDV
+  - type: StaticPrice
+    price: 3000
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+# Mieyo
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: BaseAutosurgeonMieyo
+  abstract: true
+  components:
+  - type: Sprite
+    state: icon-mmc
+
+- type: entity
+  parent: BaseAutosurgeonMieyo
+  id: AutosurgeonAdvHeartMMC
+  name: MMC autosurgeon (EVT-001 Sakimoto)
+  description: Wires a strange implant into the central nervous system. The exact manner of how is unknown, but it allows the user to channel a form of latent energy into a single hit.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Torso
+    targetOrgan: Cns
+    newPartProto: OrganCNSMMCSakimoto
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonAdvHeartMMCFlatpack
+  name: MMC autosurgeon (EVT-001 Sakimoto) flatpack
+  description: A flatpack used for constructing a MMC autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonAdvHeartMMC
+  - type: StaticPrice
+    price: 5000
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+# Sandevistan
+
+- type: entity
+  parent: BaseAutosurgeonMieyo
+  id: AutosurgeonSandevistanMieyo
+  name: MMC autosurgeon (EVT-002 Lotus)
+  description: Wires a strange implant into the central nervous system. It's a sterile bag full of a series of autoinjectors, electroneural links, and thermomachines designed to allow the user to push themselves to the limit.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Torso
+    targetOrgan: Cns
+    newPartProto: OrganCNSMMCSandevistan
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonSandevistanMieyoFlatpack
+  name: MMC autosurgeon (EVT-002 Lotus) flatpack
+  description: A flatpack used for constructing a MMC autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonSandevistanMieyo
+  - type: StaticPrice
+    price: 20000
+  - type: Sprite
+    layers:
+    - state: medical_lathe

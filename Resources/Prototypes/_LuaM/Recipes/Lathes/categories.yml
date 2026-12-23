@@ -1,0 +1,5 @@
+# LuaM ship gun assembly categories
+
+- type: latheCategory
+  id: ShipWeapons
+  name: lathe-category-luam-ship-gun-parts

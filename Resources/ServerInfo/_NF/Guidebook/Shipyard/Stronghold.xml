@@ -1,0 +1,72 @@
+<Document>
+# НАУЧНЫЙ ШАТТЛ КЛАССА «СТРОНГОЛД»
+<Box>
+  <GuideEntityEmbed Entity="SignAnomaly" Caption="Collect"/>
+  <GuideEntityEmbed Entity="BlastDoor" Caption="Contain"/>
+  <GuideEntityEmbed Entity="MachineArtifactAnalyzer" Caption="Research"/>
+  <GuideEntityEmbed Entity="WelderExperimental" Caption="Repair"/>
+  <GuideEntityEmbed Entity="NFPosterContrabandDbiLogo" Caption="March on!"/>
+</Box>
+<Box>
+  <GuideEntityEmbed Entity="ShuttleMapStronghold" Caption=""/>
+</Box>
+
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-3
+
+  [color=#a4885c]Тип генератора энергии:[/color] Солнечная/Урановая
+
+  # Краткое описание трансфера
+
+  «Цитадель DBI предназначен для исследования даже самых опасных артефактов и аномалий, гарантируя безопасность с минимальным ремонтом, необходимым в случае катастрофического взрыва!
+  Крепости Dung Beetle Incorporated с большой исследовательской лабораторией и испытательной камерой наверняка хватит!»
+ 
+  # Функции корабля
+
+<Box>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Vent Research Chamber"/>
+</Box>
+«Эта кнопка открывает 3 нижних дутьевых дверцы, удаляя воздух из камеры»
+<Box>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Blast Doors"/>
+</Box>
+«Эта кнопка закрывает противовзрывные двери вокруг анализатора артефактов, обеспечивая столь необходимую защиту от взрывов артефактов»
+<Box>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Thursters"/>
+</Box>
+«Эта кнопка включает двигатели, позволяя вам жить на солнечной энергии»
+  
+# Наука
+
+[textlink="Science" link="Science"/]
+
+# Медицинский
+
+[textlink="Medicine" link="Medical Doctor"/]
+
+[textlink="Chemistry" link="Chemist"/]
+
+[textlink="Chemicals" link="Chemicals"/]
+
+[textlink="Cryogenics" link="Cryogenics"/]
+
+[textlink="Botany" link="Botany"/]
+
+# Пилотирование
+
+[textlink="Piloting" link="Piloting"/]
+
+[textlink="Sector Topology" link="SectorTopology"/]
+
+# Набираем команду
+
+[textlink="Hiring" link="Hiring"/]
+
+Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+# ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+[textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

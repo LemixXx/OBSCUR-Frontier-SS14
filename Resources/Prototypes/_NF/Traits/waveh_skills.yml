@@ -1,0 +1,158 @@
+# Wave H: new character traits reusing proven components (mirrors the effects already
+# shipped by the _LuaM / _Mono / upstream traits). Positive traits spend points
+# (cost > 0), negative traits refund them (cost < 0); budget is 7 points.
+# If you add a new trait, make sure to add the corresponding component to the whitelist in \Resources\Prototypes\Entities\Mobs\Player\clone.yml so it gets copied to clones correctly!
+# (All components below are whitelisted there, except LightweightDrunk which already was.)
+
+# --- Positive traits (spend points) ---
+
+- type: trait
+  id: WaveHFleetFooted
+  name: trait-waveh-fleet-footed-name
+  description: trait-waveh-fleet-footed-desc
+  category: Physical
+  cost: 2
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: TraitSpeedModifier
+    walkModifier: 1.06
+    sprintModifier: 1.06
+
+- type: trait
+  id: WaveHIronWill
+  name: trait-waveh-iron-will-name
+  description: trait-waveh-iron-will-desc
+  category: Physical
+  cost: 3
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: WillToLive
+    deadIncrease: 20
+
+- type: trait
+  id: WaveHSteadyGaze
+  name: trait-waveh-steady-gaze-name
+  description: trait-waveh-steady-gaze-desc
+  category: Physical
+  cost: 2
+  components:
+  - type: EyeProtection
+    protectionTime: 10
+
+- type: trait
+  id: WaveHSturdy
+  name: trait-waveh-sturdy-name
+  description: trait-waveh-sturdy-desc
+  category: Physical
+  cost: 2
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: StaminaModifier
+    modifier: 1.5
+
+- type: trait
+  id: WaveHUnshakenStep
+  name: trait-waveh-unshaken-step-name
+  description: trait-waveh-unshaken-step-desc
+  category: Physical
+  cost: 3
+  components:
+  - type: IgnoreSlowOnDamage
+
+- type: trait
+  id: WaveHRapidClotting
+  name: trait-waveh-rapid-clotting-name
+  description: trait-waveh-rapid-clotting-desc
+  category: Physical
+  cost: 2
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: BloodRecoveryModifier
+    bleedReductionMultiplier: 1.8
+    bloodlossDamageMultiplier: 0.7
+
+# --- Negative traits (refund points) ---
+
+- type: trait
+  id: WaveHHeavyStep
+  name: trait-waveh-heavy-step-name
+  description: trait-waveh-heavy-step-desc
+  category: Physical
+  cost: -2
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: TraitSpeedModifier
+    walkModifier: 0.92
+    sprintModifier: 0.92
+
+- type: trait
+  id: WaveHFrailBody
+  name: trait-waveh-frail-body-name
+  description: trait-waveh-frail-body-desc
+  category: Physical
+  cost: -3
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: WillToLive
+    deadIncrease: -15
+  - type: StaminaModifier
+    modifier: 0.8
+
+- type: trait
+  id: WaveHSlowClotting
+  name: trait-waveh-slow-clotting-name
+  description: trait-waveh-slow-clotting-desc
+  category: Physical
+  cost: -2
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: BloodRecoveryModifier
+    bleedReductionMultiplier: 0.5
+    bloodlossDamageMultiplier: 1.6
+
+- type: trait
+  id: WaveHSlowHands
+  name: trait-waveh-slow-hands-name
+  description: trait-waveh-slow-hands-desc
+  category: Physical
+  cost: -2
+  components:
+  - type: DoAfterDelayMultiplier
+    multiplier: 1.3
+
+- type: trait
+  id: WaveHLightweight
+  name: trait-waveh-lightweight-name
+  description: trait-waveh-lightweight-desc
+  category: Quirks
+  cost: -1
+  components:
+  - type: LightweightDrunk
+    boozeStrengthMultiplier: 3.5
+
+- type: trait
+  id: WaveHSlowMetabolism
+  name: trait-waveh-slow-metabolism-name
+  description: trait-waveh-slow-metabolism-desc
+  category: Physical
+  cost: -2
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: MetabolismSpeedModifier
+    rateMultiplier: 0.75

@@ -1,0 +1,224 @@
+# region Explosive
+- type: entity
+  parent: [ NFBaseMineExplosive, NFConcealedMineToolbox ]
+  id: NFToolboxMineExplosive
+
+- type: entity
+  parent: [ NFBaseMineExplosive, NFConcealedMineWetFloorSign ]
+  id: NFWetFloorSignMineExplosive
+
+- type: entity
+  parent: [ NFBaseMineExplosive, NFConcealedMinePlushie ]
+  id: NFPlushieMineExplosive
+
+- type: entity
+  parent: [ NFBaseMineExplosive, NFConcealedMineBox ]
+  id: NFBoxMineExplosive
+
+- type: entity
+  parent: [ NFBaseMineExplosive, NFConcealedMineTrash ]
+  id: NFTrashMineExplosive
+
+- type: entity
+  parent: [ NFBaseMineExplosive, NFConcealedMineScrap ]
+  id: NFScrapMineExplosive
+
+# region Cryo
+- type: entity
+  parent: [ NFBaseMineCryo, NFConcealedMineToolbox ]
+  id: NFToolboxMineCryo
+
+- type: entity
+  parent: [ NFBaseMineCryo, NFConcealedMineWetFloorSign ]
+  id: NFWetFloorSignMineCryo
+
+- type: entity
+  parent: [ NFBaseMineCryo, NFConcealedMinePlushie ]
+  id: NFPlushieMineCryo
+
+- type: entity
+  parent: [ NFBaseMineCryo, NFConcealedMineBox ]
+  id: NFBoxMineCryo
+
+- type: entity
+  parent: [ NFBaseMineCryo, NFConcealedMineTrash ]
+  id: NFTrashMineCryo
+
+- type: entity
+  parent: [ NFBaseMineCryo, NFConcealedMineScrap ]
+  id: NFScrapMineCryo
+
+# region Fire
+- type: entity
+  parent: [ NFBaseMineFire, NFConcealedMineToolbox ]
+  id: NFToolboxMineFire
+
+- type: entity
+  parent: [ NFBaseMineFire, NFConcealedMineWetFloorSign ]
+  id: NFWetFloorSignMineFire
+
+- type: entity
+  parent: [ NFBaseMineFire, NFConcealedMinePlushie ]
+  id: NFPlushieMineFire
+
+- type: entity
+  parent: [ NFBaseMineFire, NFConcealedMineBox ]
+  id: NFBoxMineFire
+
+- type: entity
+  parent: [ NFBaseMineFire, NFConcealedMineTrash ]
+  id: NFTrashMineFire
+
+- type: entity
+  parent: [ NFBaseMineFire, NFConcealedMineScrap ]
+  id: NFScrapMineFire
+
+# region EMP
+- type: entity
+  parent: [ NFBaseMineEmp, NFConcealedMineToolbox ]
+  id: NFToolboxMineEmp
+
+- type: entity
+  parent: [ NFBaseMineEmp, NFConcealedMineWetFloorSign ]
+  id: NFWetFloorSignMineEmp
+
+- type: entity
+  parent: [ NFBaseMineEmp, NFConcealedMinePlushie ]
+  id: NFPlushieMineEmp
+
+- type: entity
+  parent: [ NFBaseMineEmp, NFConcealedMineBox ]
+  id: NFBoxMineEmp
+
+- type: entity
+  parent: [ NFBaseMineEmp, NFConcealedMineTrash ]
+  id: NFTrashMineEmp
+
+- type: entity
+  parent: [ NFBaseMineEmp, NFConcealedMineScrap ]
+  id: NFScrapMineEmp
+
+# region Flash
+- type: entity
+  parent: [ NFBaseMineFlash, NFConcealedMineToolbox ]
+  id: NFToolboxMineFlash
+
+- type: entity
+  parent: [ NFBaseMineFlash, NFConcealedMineWetFloorSign ]
+  id: NFWetFloorSignMineFlash
+
+- type: entity
+  parent: [ NFBaseMineFlash, NFConcealedMinePlushie ]
+  id: NFPlushieMineFlash
+
+- type: entity
+  parent: [ NFBaseMineFlash, NFConcealedMineBox ]
+  id: NFBoxMineFlash
+
+- type: entity
+  parent: [ NFBaseMineFlash, NFConcealedMineTrash ]
+  id: NFTrashMineFlash
+
+- type: entity
+  parent: [ NFBaseMineFlash, NFConcealedMineScrap ]
+  id: NFScrapMineFlash
+
+# region Smoke
+- type: entity
+  parent: [ NFBaseMineSmoke, NFConcealedMineToolbox ]
+  id: NFToolboxMineSmoke
+
+- type: entity
+  parent: [ NFBaseMineSmoke, NFConcealedMineWetFloorSign ]
+  id: NFWetFloorSignMineSmoke
+
+- type: entity
+  parent: [ NFBaseMineSmoke, NFConcealedMinePlushie ]
+  id: NFPlushieMineSmoke
+
+- type: entity
+  parent: [ NFBaseMineSmoke, NFConcealedMineBox ]
+  id: NFBoxMineSmoke
+
+- type: entity
+  parent: [ NFBaseMineSmoke, NFConcealedMineTrash ]
+  id: NFTrashMineSmoke
+
+- type: entity
+  parent: [ NFBaseMineSmoke, NFConcealedMineScrap ]
+  id: NFScrapMineSmoke
+
+# region Stinger
+- type: entity
+  parent: [ NFBaseMineClusterStinger, NFConcealedMineToolbox ]
+  id: NFToolboxMineStinger
+
+- type: entity
+  parent: [ NFBaseMineClusterStinger, NFConcealedMineWetFloorSign ]
+  id: NFWetFloorSignMineStinger
+
+- type: entity
+  parent: [ NFBaseMineClusterStinger, NFConcealedMinePlushie ]
+  id: NFPlushieMineStinger
+
+- type: entity
+  parent: [ NFBaseMineClusterStinger, NFConcealedMineBox ]
+  id: NFBoxMineStinger
+
+- type: entity
+  parent: [ NFBaseMineClusterStinger, NFConcealedMineTrash ]
+  id: NFTrashMineStinger
+
+- type: entity
+  parent: [ NFBaseMineClusterStinger, NFConcealedMineScrap ]
+  id: NFScrapMineStinger
+
+# region Shrapnel
+- type: entity
+  parent: [ NFBaseMineClusterShrapnel, NFConcealedMineToolbox ]
+  id: NFToolboxMineShrapnel
+
+- type: entity
+  parent: [ NFBaseMineClusterShrapnel, NFConcealedMineWetFloorSign ]
+  id: NFWetFloorSignMineShrapnel
+
+- type: entity
+  parent: [ NFBaseMineClusterShrapnel, NFConcealedMinePlushie ]
+  id: NFPlushieMineShrapnel
+
+- type: entity
+  parent: [ NFBaseMineClusterShrapnel, NFConcealedMineBox ]
+  id: NFBoxMineShrapnel
+
+- type: entity
+  parent: [ NFBaseMineClusterShrapnel, NFConcealedMineTrash ]
+  id: NFTrashMineShrapnel
+
+- type: entity
+  parent: [ NFBaseMineClusterShrapnel, NFConcealedMineScrap ]
+  id: NFScrapMineShrapnel
+
+# region Incendiary
+- type: entity
+  parent: [ NFBaseMineClusterShrapnelIncendiary, NFConcealedMineToolbox ]
+  id: NFToolboxMineShrapnelIncendiary
+
+- type: entity
+  parent: [ NFBaseMineClusterShrapnelIncendiary, NFConcealedMineWetFloorSign ]
+  id: NFWetFloorSignMineShrapnelIncendiary
+
+- type: entity
+  parent: [ NFBaseMineClusterShrapnelIncendiary, NFConcealedMinePlushie ]
+  id: NFPlushieMineShrapnelIncendiary
+
+- type: entity
+  parent: [ NFBaseMineClusterShrapnelIncendiary, NFConcealedMineBox ]
+  id: NFBoxMineShrapnelIncendiary
+
+- type: entity
+  parent: [ NFBaseMineClusterShrapnelIncendiary, NFConcealedMineTrash ]
+  id: NFTrashMineShrapnelIncendiary
+
+- type: entity
+  parent: [ NFBaseMineClusterShrapnelIncendiary, NFConcealedMineScrap ]
+  id: NFScrapMineShrapnelIncendiary

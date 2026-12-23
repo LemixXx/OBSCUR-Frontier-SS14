@@ -1,0 +1,11 @@
+<Document>
+  # Корабли на металлолом
+
+Верфь Scrapyard предлагает коллекцию спасенных и отремонтированных судов, собранных из бесконечного потока выброшенных корпусов и забытых обломков Фронтира. Хотя многие из них носят следы предыдущих владельцев, каждый корабль был восстановлен до эксплуатационных стандартов и получил второй шанс среди звезд. На Фронтире изобретательность часто стоит больше, чем роскошь.
+
+  <Box>
+    <GuideEntityEmbed Entity="ScrapOre" Caption=""/>
+    <GuideEntityEmbed Entity="NFGoblinMadeVehicleDumpster" Caption=""/>
+    <GuideEntityEmbed Entity="ComputerShipyardScrap" Caption=""/>
+  </Box>
+</Document>

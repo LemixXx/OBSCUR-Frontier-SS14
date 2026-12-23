@@ -1,0 +1,45 @@
+# Author Info
+# GitHub: chrome-cirrus
+# Discord: scry
+
+# Maintainer Info
+# GitHub: chrome-cirrus
+# Discord: scry
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Charon
+  parent: BaseVessel
+  name: EIS Charon
+  description: Первоначально создавался как выкатной транспорт для тяжелого терраформирующего оборудования. С момента своего морального устаревания и появления на вторичном рынке Charon стал фаворитом специалистов по модернизации из-за широких возможностей, предоставляемых его открытым отсеком для оборудования. Продукт компании Endurance Industrial Shipyards.
+  price: 85000
+  minPriceMarkup: 1.1
+  category: Medium
+  group: Expedition
+  shuttlePath: /Maps/_NF/Shuttles/Expedition/charon.yml
+  guidebookPage: ShipyardCharon
+  class:
+  - Expedition
+  engine:
+  - AME
+
+- type: gameMap
+  id: Charon
+  mapName: 'Charon'
+  mapPath: /Maps/_NF/Shuttles/Expedition/charon.yml
+  minPlayers: 0
+  stations:
+    Charon:
+      stationProto: StandardFrontierExpeditionVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Charon {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

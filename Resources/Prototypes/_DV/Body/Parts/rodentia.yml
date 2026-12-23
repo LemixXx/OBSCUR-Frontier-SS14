@@ -1,0 +1,132 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_DV).
+- type: entity
+  abstract: true
+  parent: [BaseItem, BasePart]
+  id: PartRodentiaBase
+  components:
+  - type: Sprite
+    sprite: _DV/Mobs/Species/Rodentia/parts.rsi
+  - type: Icon
+    sprite: _DV/Mobs/Species/Rodentia/parts.rsi
+  - type: BodyPart
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Fat
+        Quantity: 3
+      - ReagentId: Blood
+        Quantity: 10
+
+- type: entity
+  parent: [ PartRodentiaBase, BaseTorso ]
+  id: TorsoRodentia
+  name: "rodentia torso"
+  components:
+  - type: Sprite
+    state: "torso_m"
+  - type: Icon
+    state: "torso_m"
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Fat
+        Quantity: 10
+      - ReagentId: Blood
+        Quantity: 20
+
+- type: entity
+  parent: [ PartRodentiaBase, BaseHead ]
+  id: HeadRodentia
+  name: "rodentia head"
+  components:
+  - type: Sprite
+    state: "head_m"
+  - type: Icon
+    state: "head_m"
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Fat
+        Quantity: 5
+      - ReagentId: Blood
+        Quantity: 10
+
+- type: entity
+  parent: [ PartRodentiaBase, BaseLeftArm ]
+  id: LeftArmRodentia
+  name: "left rodentia arm"
+  components:
+  - type: Sprite
+    state: "l_arm"
+  - type: Icon
+    state: "l_arm"
+
+- type: entity
+  parent: [ PartRodentiaBase, BaseRightArm ]
+  id: RightArmRodentia
+  name: "right rodentia arm"
+  components:
+  - type: Sprite
+    state: "r_arm"
+  - type: Icon
+    state: "r_arm"
+
+- type: entity
+  parent: [ PartRodentiaBase, BaseLeftHand ]
+  id: LeftHandRodentia
+  name: "left rodentia hand"
+  components:
+  - type: Sprite
+    state: "l_hand"
+  - type: Icon
+    state: "l_hand"
+
+- type: entity
+  parent: [ PartRodentiaBase, BaseRightHand ]
+  id: RightHandRodentia
+  name: "right rodentia hand"
+  components:
+  - type: Sprite
+    state: "r_hand"
+  - type: Icon
+    state: "r_hand"
+
+- type: entity
+  parent: [ PartRodentiaBase, BaseLeftLeg ]
+  id: LeftLegRodentia
+  name: "left rodentia leg"
+  components:
+  - type: Sprite
+    state: "l_leg"
+  - type: Icon
+    state: "l_leg"
+
+- type: entity
+  parent: [ PartRodentiaBase, BaseRightLeg ]
+  id: RightLegRodentia
+  name: "right rodentia leg"
+  components:
+  - type: Sprite
+    state: "r_leg"
+  - type: Icon
+    state: "r_leg"
+
+- type: entity
+  parent: [ PartRodentiaBase, BaseLeftFoot ]
+  id: LeftFootRodentia
+  name: "left rodentia foot"
+  components:
+  - type: Sprite
+    state: "l_foot"
+  - type: Icon
+    state: "l_foot"
+
+- type: entity
+  parent: [ PartRodentiaBase, BaseRightFoot ]
+  id: RightFootRodentia
+  name: "right rodentia foot"
+  components:
+  - type: Sprite
+    state: "r_foot"
+  - type: Icon
+    state: "r_foot"

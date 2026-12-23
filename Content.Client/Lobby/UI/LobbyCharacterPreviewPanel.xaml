@@ -1,0 +1,40 @@
+<Control
+    xmlns="https://spacestation14.io"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+    xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls">
+    <PanelContainer StyleClasses="LuaMLobbyPanel">
+        <BoxContainer Name="VBox" Orientation="Vertical" SeparationOverride="6">
+            <BoxContainer Name="Header" Orientation="Horizontal">
+                <Label Text="{Loc 'lobby-character-preview-panel-header'}"
+                       StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" HorizontalExpand="True" />
+                <Label Text="{Loc 'hud-lobby-character-mark'}"
+                       StyleClasses="LuaMLobbyMark" FontColorOverride="#967575" />
+            </BoxContainer>
+            <BoxContainer Name="Loaded" Orientation="Vertical"
+                          Visible="False" SeparationOverride="4">
+                <PanelContainer HorizontalAlignment="Center">
+                    <PanelContainer.PanelOverride>
+                        <gfx:StyleBoxFlat BackgroundColor="#1C0F0F" BorderColor="#4D2A2A"
+                                          BorderThickness="1"
+                                          ContentMarginTopOverride="6" ContentMarginBottomOverride="6"
+                                          ContentMarginLeftOverride="10" ContentMarginRightOverride="10" />
+                    </PanelContainer.PanelOverride>
+                    <BoxContainer Name="ViewBox" Orientation="Horizontal" HorizontalAlignment="Center">
+                    </BoxContainer>
+                </PanelContainer>
+                <Label Name="Summary" HorizontalAlignment="Center"
+                       StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                <!-- Frontier -->
+                <Label Name="BankBalance" HorizontalAlignment="Center"
+                       StyleClasses="LuaMLobbyBalance" FontColorOverride="#58D86B" />
+                <!-- End Frontier -->
+                <Button Name="CharacterSetup" Text="{Loc 'lobby-character-preview-panel-character-setup-button'}"
+                        StyleClasses="LuaMLobbyPrimary"
+                        Margin="0 5 0 0"/>
+            </BoxContainer>
+            <Label Name="Unloaded" Text="{Loc 'lobby-character-preview-panel-unloaded-preferences-label'}"
+                   StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" />
+        </BoxContainer>
+    </PanelContainer>
+</Control>

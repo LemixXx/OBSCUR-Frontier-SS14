@@ -1,0 +1,25 @@
+# Ship shield generator circuitboards (Monolith-DS, adapted for Frontier lathe materials)
+
+- type: latheRecipe
+  parent: [ BaseGoldCircuitboardRecipe, BaseMachineRecipeCategory ]
+  id: MachineShieldMS100Circuitboard
+  result: MachineShieldMS100Circuitboard
+  completetime: 6
+
+- type: latheRecipe
+  parent: [ BaseGoldCircuitboardRecipe, BaseMachineRecipeCategory ]
+  id: MachineShieldMS250Circuitboard
+  result: MachineShieldMS250Circuitboard
+  completetime: 8
+
+- type: latheRecipe
+  parent: [ BaseGoldCircuitboardRecipe, BaseMachineRecipeCategory ]
+  id: MachineShieldMS500Circuitboard
+  result: MachineShieldMS500Circuitboard
+  completetime: 10
+
+- type: latheRecipe
+  parent: [ BaseGoldCircuitboardRecipe, BaseMachineRecipeCategory ]
+  id: MachineShieldCIC150Circuitboard
+  result: MachineShieldCIC150Circuitboard
+  completetime: 8

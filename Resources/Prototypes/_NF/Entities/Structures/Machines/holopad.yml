@@ -1,0 +1,389 @@
+- type: entity
+  parent: HolopadLongRange
+  id: NFHolopadShip
+  name: bluespace holopad
+  description: "A floor-mounted device for projecting holographic images to enable ship to ship communication."
+  suffix: Ship
+  components:
+  - type: Telephone
+    ringTone: /Audio/Machines/double_ring.ogg # change me to something funny
+    listeningRange: 4
+    compatibleRanges:
+    #- Grid #disabled to allow for grid-grid holopads that can't be called externally
+    - Map
+    - Unlimited
+    ignoreTelephonesOnSameGrid: false
+  - type: Holopad
+    useStationName: true
+  - type: AccessReader
+    access: [ [ "HeadOfSecurity" ] ]
+  - type: PowerSwitch
+  - type: ShipCommsLine # LuaM - rings and joins together with the shuttle consoles of the ship
+  - type: Machine
+    board: NFHolopadShipMachineCircuitboard
+
+- type: entity
+  parent: NFHolopadShip
+  id: NFHolopadShipAntag
+  suffix: Ship, Antag
+  components:
+  - type: Holopad
+    useStationName: false
+  - type: ApcPowerReceiver
+    powerDisabled: true #starts off
+
+- type: entity
+  parent: Holopad
+  id: NFHolopadGrid
+  suffix: Local
+  name: intra-ship holopad
+  description: "A floor-mounted device for projecting holographic images to enable communication within a ship."
+  components:
+  - type: Holopad
+    useStationName: false
+  - type: AccessReader
+    access: [ [ "Captain" ] ]
+  - type: Telephone
+    ringTone: /Audio/Machines/double_ring.ogg # change me to something funny. Maybe.
+    listeningRange: 4
+    compatibleRanges:
+    - Grid
+  - type: PowerSwitch
+  - type: Machine
+    board: NFHolopadGridMachineCircuitboard
+  - type: Sprite
+    sprite: Structures/Machines/holopad.rsi
+    drawdepth: HighFloorObjects
+    snapCardinals: true
+    layers:
+    - state: nf_basegrid
+    - map: [ "enum.PowerDeviceVisualLayers.Powered" ]
+      state: nf_unpoweredgrid
+    - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
+      state: panel_open
+
+- type: entity
+  parent: [BaseStructureDisableToolUse, BaseStructureIndestructible, NFHolopadShip]
+  id: NFHolopadPoiBase
+  suffix: POI
+  abstract: true
+  components:
+  - type: Holopad
+    useStationName: false
+
+# Mapping Prototypes below
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadLaboratory
+  suffix: Anomalous Laboratory, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-laboratory
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadBahama
+  suffix: Bahama Mama, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-bahama
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadBarrier
+  suffix: Barrier Gate, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-barrier-gate
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadCourthouseWitness
+  suffix: Courthouse Witness Stand, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-courthouse-witness
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadCourthouseDefendant
+  suffix: Courthouse Defendent, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-courthouse-defendant
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadExpeditionLodge
+  suffix: Mercenary Camp, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-expedition-lodge
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadFrontierOutpostSTC
+  suffix: Frontier Outpost STC, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-frontier-outpost-stc
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadFrontierOutpostLobby
+  suffix: Frontier Outpost Lobby, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-frontier-outpost-lobby
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadFrontierOutpostSR
+  suffix: Frontier Outpost Station Rep, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-frontier-outpost-station-rep
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadTradeStationSTC
+  suffix: Trade Station STC, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-trade-station-stc
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadTradeStationCafeteria
+  suffix: Trade Station Cafeteria, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-trade-station-cafeteria
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadMedicalDispatch
+  suffix: Medical Dispatch, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-medical-dispatch
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadMedicalDispatchDoC
+  suffix: Medical Dispatch DoC, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-medical-dispatch-doc
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadNFSDReception
+  suffix: NFSD Reception, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-nfsd-reception
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadNFSDSheriff
+  suffix: NFSD Sheriff, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-nfsd-sheriff-office
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadNFSDLobby
+  suffix: NFSD Lobby, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-nfsd-lobby
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadEdisonReception
+  suffix: Edison Reception, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-edison-reception
+
+- type: entity
+  parent: NFHolopadPoiBase
+  id: NFHolopadTinnia
+  suffix: Tinnia's Rest, POI
+  components:
+  - type: Label
+    currentLabel: nf-holopad-general-tinnia
+
+# Intra-grid holopads - Departments
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridBridge
+  suffix: Bridge, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-bridge
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridCommand
+  suffix: Command, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-command
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridCaptain
+  suffix: Captain, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-captain
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridEngineering
+  suffix: Engineering, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-engineering
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridMedical
+  suffix: Medical, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-medical
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridCargo
+  suffix: Cargo, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-cargo
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridSecurity
+  suffix: Security, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-security
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridScience
+  suffix: Science, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-science
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridCommon
+  suffix: Common Area, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-common
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridBar
+  suffix: Bar, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-bar
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridKitchen
+  suffix: Kitchen, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-kitchen
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridJanitor
+  suffix: Janitor, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-janitor
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridCrew
+  suffix: Crew Quarters, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-crew
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridDocking
+  suffix: Docking Area, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-docking
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridHangar
+  suffix: Hangar Bay, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-hangar
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridSalvage
+  suffix: Salvage Bay, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-salvage
+
+# Intra-grid holopads - Position
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridFore
+  suffix: Fore, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-fore
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridAft
+  suffix: Aft, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-aft
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridPort
+  suffix: Port, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-port
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridStarboard
+  suffix: Starboard, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-starboard
+
+- type: entity
+  parent: NFHolopadGrid
+  id: NFHolopadGridAmidship
+  suffix: Amidships, Local
+  components:
+  - type: Label
+    currentLabel: nf-holopad-grid-amidship

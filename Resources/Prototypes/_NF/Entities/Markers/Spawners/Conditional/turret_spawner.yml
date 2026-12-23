@@ -1,0 +1,119 @@
+# Hostile
+- type: entity
+  id: NFSpawnMobWeaponTurretLaserSyndicate
+  parent: MarkerBase
+  name: syndicate laser turret spawner
+  suffix: Hostile, Frontier
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _NF/Objects/Weapons/Guns/Turrets/laser.rsi
+      state: base
+  - type: ConditionalSpawner
+    prototypes:
+    - NFWeaponTurretLaserSyndicate
+
+- type: entity
+  id: NFSpawnMobWeaponTurretLaserSyndicateMedium
+  parent: MarkerBase
+  name: syndicate laser turret spawner
+  suffix: Hostile, Frontier, 66
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _NF/Objects/Weapons/Guns/Turrets/laser.rsi
+      state: base
+  - type: RandomSpawner
+    prototypes:
+    - WeaponTurretSyndicateBroken
+    rarePrototypes:
+    - NFWeaponTurretLaserSyndicate
+    rareChance: 0.66
+
+- type: entity
+  id: NFSpawnMobWeaponTurretLaserSyndicateLow
+  parent: MarkerBase
+  name: syndicate laser turret spawner
+  suffix: Hostile, Frontier, 33
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: _NF/Objects/Weapons/Guns/Turrets/laser.rsi
+      state: base
+  - type: RandomSpawner
+    prototypes:
+    - WeaponTurretSyndicateBroken
+    rarePrototypes:
+    - NFWeaponTurretLaserSyndicate
+    rareChance: 0.33
+
+- type: entity
+  id: SpawnMobWeaponTurretSyndicate
+  parent: MarkerBase
+  name: syndicate ballistic turret spawner
+  suffix: Hostile, Frontier
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: Objects/Weapons/Guns/Turrets/turrets.rsi
+      state: syndie_lethal
+  - type: ConditionalSpawner
+    prototypes:
+    - WeaponTurretSyndicate
+
+- type: entity
+  id: SpawnMobWeaponTurretSyndicateMedium
+  parent: MarkerBase
+  name: syndicate ballistic turret spawner
+  suffix: Hostile, Frontier, 66
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: Objects/Weapons/Guns/Turrets/turrets.rsi
+      state: syndie_lethal
+  - type: RandomSpawner
+    prototypes:
+    - WeaponTurretSyndicateBroken
+    rarePrototypes:
+    - WeaponTurretSyndicate
+    rareChance: 0.66
+
+- type: entity
+  id: SpawnMobWeaponTurretSyndicateLow
+  parent: MarkerBase
+  name: syndicate ballistic turret spawner
+  suffix: Hostile, Frontier, 33
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: Objects/Weapons/Guns/Turrets/turrets.rsi
+      state: syndie_lethal
+  - type: RandomSpawner
+    prototypes:
+    - WeaponTurretSyndicateBroken
+    rarePrototypes:
+    - WeaponTurretSyndicate
+    rareChance: 0.33
+
+# NT
+- type: entity
+  id: SpawnMobWeaponTurretLaserNanoTrasenDeployed
+  parent: MarkerBase
+  name: SLAT spawner
+  suffix: NT, Frontier
+  components:
+  - type: Sprite
+    layers:
+    - state: green
+    - state: ai
+    - sprite: _NF/Objects/Weapons/Guns/Turrets/laser.rsi
+      state: base
+  - type: ConditionalSpawner
+    prototypes:
+    - WeaponTurretLaserNanoTrasenDeployed

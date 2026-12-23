@@ -1,0 +1,14 @@
+# Ported from Monolith-DS (AGPL-3.0): ship drill machine board.
+# OBSCUR adaptation: donor's GuideHelp (IndustryDrilling guide) dropped - guide absent in this fork.
+
+- type: entity
+  parent: BaseMachineCircuitboard
+  id: ShipDrillMachineCircuitboard
+  name: ship drill machine board
+  components:
+  - type: MachineBoard
+    prototype: MachineShipDrill
+    stackRequirements:
+      Steel: 7
+    requirements:
+      Capacitor: 2

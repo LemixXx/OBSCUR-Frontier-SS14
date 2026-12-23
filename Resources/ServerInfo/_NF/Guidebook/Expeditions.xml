@@ -1,0 +1,169 @@
+<Document>
+  # Экспедиции по утилизации
+  <Box>
+  <GuideEntityEmbed Entity="ComputerSalvageExpedition"/>
+  <GuideEntityEmbed Entity="TelecomServerFilledShuttle"/>
+  </Box>
+
+  Отправляясь в экспедицию, ваш шаттл прыгает на планету, где за ограниченное время нужно выполнить задание.
+  Когда время истекает, шаттл возвращается назад [bold]независимо от того, на борту вы или нет[/bold].
+
+  Шаттлы, купленные на Станции Фронтир, [bold]не могут[/bold] участвовать в экспедициях, а вот [italic]любые, купленные на [bold]Аванпосте Экспедиций[/bold], могут[/italic]. Для этого потребуется воспользоваться [color=#a4885c]консолью экспедиции[/color] на борту.
+
+  Как отправиться в экспедицию:
+  - Подведите шаттл так, чтобы вокруг было по 200 м свободного пространства.
+  - Используйте [color=#a4885c]консоль экспедиции[/color].
+  - Выберите одну из пяти доступных миссий.
+  - Обратите внимание на противников, условия, общее время и цели миссии.
+  - Пристегнитесь к креслу, чтобы не упасть при прыжке.
+
+  Советы по экспедициям:
+  - Начинайте с простых миссий и переходите к сложным по мере улучшения экипировки.
+  - Разные типы врагов имеют свои сильные и слабые стороны. Подбирайте снаряжение под конкретную угрозу.
+  - Если не уверены в победе — не вступайте в бой.
+
+  По прибытии на планету вам укажут направление к цели.
+  В той стороне будет здание — проникните внутрь и выполните задание.
+  Примечание: север — это верх экрана при стандартном повороте камеры ([color=#028ed9][keybind="CameraReset"/][/color]).
+
+  На планете вы не сможете связаться по радио с остальным сектором Фронтира, а без [color=#a4885c]телекоммуникационного сервера[/color] не сможете использовать радио даже для связи с экипажем экспедиции.
+
+  # Подготовка
+  <Box>
+  <GuideEntityEmbed Entity="MobBloodCultistZealotMelee"/>
+  <GuideEntityEmbed Entity="MobFleshGolemExpeditions"/>
+  <GuideEntityEmbed Entity="MobArgocyteEnforcerExpeditions"/>
+  <GuideEntityEmbed Entity="MobCarpHolo"/>
+  <GuideEntityEmbed Entity="MobRogueSiliconHunter"/>
+  </Box>
+  Во время миссий на планете вы столкнётесь с опасностями: от враждебной среды и дикой природы до кровожадных культистов и беспощадных автоматонов. Чтобы выжить и вернуться с добычей, нужно быть готовым к испытаниям: иметь подходящее снаряжение, знать, как и когда его использовать, и, главное, работать в команде.
+
+  # Снаряжение
+  ## Опасности окружающей среды
+  Первая угроза на планете — [italic]сама планета[/italic]. Атмосфера и температура могут быть разными и опасными. [color=#a4885c]Консоль экспедиции[/color] покажет примерные условия в разделе [color=#a4885c]Modifiers[/color] описания миссии. Это поможет понять, какое защитное снаряжение потребуется.
+
+  <Box>
+  <GuideEntityEmbed Entity="FloorLiquidPlasmaEntity"/>
+  <GuideEntityEmbed Entity="FloorLavaEntity"/>
+  </Box>
+  [bold][color=#a4885c]Биомы:[/color][/bold]
+  - [bold]Луга/Пещеры/Тени:[/bold] опасностей не обнаружено.
+  - [bold]Снега:[/bold] встречаются лужи жидкой плазмы. При контакте — загоритесь.
+  - [bold]Лава:[/bold] встречаются лавовые озёра. При контакте — загоритесь.
+
+Если вы всё же загорелись, [bold]кликните по [color=#ee0000]иконке огня[/color][/bold], чтобы лечь и кататься. Может потребоваться [bold]несколько попыток[/bold], чтобы потушиться.
+
+  <Box>
+  <GuideEntityEmbed Entity="ClothingMaskGas"/>
+  <GuideEntityEmbed Entity="AirTankFilled"/>
+  </Box>
+  [bold][color=#a4885c]Атмосферные условия:[/color][/bold]
+  - [bold]Нет:[/bold] воздух пригоден для дыхания без интерналов.
+  - [bold]Опасная атмосфера:[/bold] от токсичной до полного отсутствия. Интерналы обязательны, в крайних случаях — ЕВА-костюм или скафандр.
+  - [bold]Взрывоопасная атмосфера:[/bold] содержит газообразную плазму. Интерналы обязательны. В зависимости от других газов атмосфера может воспламениться и охватить всю планету.
+
+  <Box>
+  <GuideEntityEmbed Entity="ClothingOuterWinterMiner"/>
+  <GuideEntityEmbed Entity="ClothingOuterHardsuitEVA"/>
+  <GuideEntityEmbed Entity="ClothingOuterHardsuitSpatio"/>
+  </Box>
+  [bold][color=#a4885c]Температурные условия:[/color][/bold]
+  - [bold]Нет:[/bold] тепло, спецэкипировка не требуется.
+  - [bold]Низкая температура:[/bold] холодно, но терпимо. Рептилиям рекомендуется зимнее пальто или скафандр.
+  - [bold]Экстремальный холод:[/bold] почти абсолютный ноль, обязателен скафандр.
+  - [bold]Высокая температура:[/bold] жарко, около 150°C. Нужна термозащита или скафандр.
+  - [bold]Экстремальная жара:[/bold] очень высокие температуры, обязателен скафандр.
+
+  <Box>
+  <GuideEntityEmbed Entity="Flare"/>
+  <GuideEntityEmbed Entity="GlowstickBlue"/>
+  <GuideEntityEmbed Entity="FlashlightLantern"/>
+  <GuideEntityEmbed Entity="Floodlight"/>
+  </Box>
+  [bold][color=#a4885c]Время суток:[/color][/bold]
+  - [bold]Утро/День/Вечер:[/bold] света достаточно, источники света не нужны.
+  - [bold]Ночь:[/bold] полная темнота, необходимы источники света.
+
+  [bold][color=#a4885c]Ограничения по времени:[/color][/bold]
+  - [bold]Срочно:[/bold] времени на выполнение экспедиции меньше. Заранее расставьте приоритеты и не перегружайтесь тяжёлым снаряжением.
+
+  ## Инструменты
+  <Box>
+  <GuideEntityEmbed Entity="Pickaxe"/>
+  <GuideEntityEmbed Entity="Crowbar"/>
+  <GuideEntityEmbed Entity="Wrench"/>
+  <GuideEntityEmbed Entity="Screwdriver"/>
+  <GuideEntityEmbed Entity="Wirecutter"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ClothingEyesGlassesMeson"/>
+  <GuideEntityEmbed Entity="Welder"/>
+  <GuideEntityEmbed Entity="Multitool"/>
+  <GuideEntityEmbed Entity="RadioHandheld"/>
+  </Box>
+  Часто для утилизации нужно пробираться сквозь слои породы к заброшенным объектам, разбирать стены и окна, чтобы попасть внутрь. Иногда потребуется взламывать обесточенные шлюзы или разбирать ценные механизмы. Инструменты облегчают работу: лом быстрее открывает шлюзы, чем голыми руками, а бур позволяет пробиться сквозь камень. Портативная рация поможет поддерживать связь без телекоммуникационного сервера.
+
+  Подробнее см. разделы гайда по [textlink="Инженерии" link="Engineering"] и [textlink="Строительству" link="Construction"].
+
+  ## Медицина
+  <Box>
+  <GuideEntityEmbed Entity="EmergencyMedipen"/>
+  <GuideEntityEmbed Entity="Brutepack"/>
+  <GuideEntityEmbed Entity="Ointment"/>
+  <GuideEntityEmbed Entity="Gauze"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="MedicatedSuture"/>
+  <GuideEntityEmbed Entity="RegenerativeMesh"/>
+  <GuideEntityEmbed Entity="Tourniquet"/>
+  </Box>
+  Вы обязательно получите травмы. Знание основ медицины и наличие аптечки могут спасти жизнь вам и вашим товарищам.
+
+  Перед экспедицией купите медикаменты от наиболее вероятных повреждений ([color=red]удары[/color] и [color=#ffa500]ожоги[/color]), а также средства для остановки [color=red]кровотечения[/color] — например, [color=#a4885c]бинты[/color] или [color=#a4885c]эпинефрин[/color]. Базовые препараты можно купить в автоматах, более эффективные — у других игроков-медиков.
+
+  Помните: иметь аптечку — только половина дела! Не забудьте [textlink="изучить основы медицины" link="Medical Doctor"].
+
+  ## Броня
+  <Box>
+  <GuideEntityEmbed Entity="ClothingHeadHelmetBasic"/>
+  <GuideEntityEmbed Entity="ClothingOuterArmorBulletproof"/>
+  <GuideEntityEmbed Entity="ClothingOuterArmorReflective"/>
+  <GuideEntityEmbed Entity="RiotShield"/>
+  </Box>
+  Чаще всего избежать урона не получится. Броня снижает получаемый урон, позволяя дольше оставаться в строю и добраться до лечения. Разные враги наносят разный урон, поэтому подбирайте броню с умом.
+
+  Примеры:
+  - [textlink="Синдикат (флот)" link="MobsExpeditionGuideSyndicate"] использует огнестрел, наносящий [color=yellow]пронзающий[/color] урон. Лучше всего подойдёт бронежилет.
+  - [textlink="Бунтовавшие автоматы" link="MobsExpeditionGuideSilicons"] в основном наносят [color=#ffa500]тепловой[/color] урон: лучше всего отражающий жилет.
+
+  ## Командная работа
+  <Box>
+  <GuideEntityEmbed Entity="GuidebookMemeNpcGood" Caption="Добрый пацан,"/>
+  <GuideEntityEmbed Entity="GuidebookMemeNpcBad" Caption="Злой пацан,"/>
+  <GuideEntityEmbed Entity="GuidebookMemeNpcUgly" Caption="Уродливый пацан"/>
+  <GuideEntityEmbed Entity="GuidebookMemeNpcThatGuy" Caption="... и этот пацан"/>
+  </Box>
+  Ваш главный шанс выжить в экспедиции — это команда. Вы можете [italic]знать[/italic], как себя лечить, но не сможете этого сделать, если будете без сознания.
+
+  <Box>
+  <GuideEntityEmbed Entity="TelecomServerFilledShuttle"/>
+  <GuideEntityEmbed Entity="EncryptionKeyCommon"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ClothingHeadsetGrey" Caption="гарнитура"/>
+  <GuideEntityEmbed Entity="EncryptionKeyMedical"/>
+  <GuideEntityEmbed Entity="MedicalTrackingImplanter"/>
+  </Box>
+
+  Связь критически важна. Держите контакт с командой, чтобы знать, кто чем занят и кому нужна помощь. Для этого потребуется гарнитура и [color=#a4885c]телекоммуникационный сервер[/color] с установленными [color=#a4885c]ключами шифрования[/color], либо у каждого члена экипажа должна быть [color=#a4885c]портативная рация[/color] (убедитесь, что она включена!).
+
+  Если в вашей гарнитуре установлен [color=#a4885c]медицинский ключ шифрования[/color], вы получите уведомление, если кто-то с [color=#a4885c]медицинским имплантом отслеживания[/color] упадёт в бою. Не бросайте своих!
+
+  ## Знай врага
+  <Box>
+  <GuideEntityEmbed Entity="ClothingEyesHudMedical"/>
+  <GuideEntityEmbed Entity="ClothingEyesHudDiagnostic"/>
+  </Box>
+  Адаптивность — залог успеха: тактики против [textlink="ксеноморфов" link="MobsExpeditionGuideXenos"] могут не сработать против [textlink="наёмников" link="MobsExpeditionGuideMercenaries"], и наоборот. Гайд по враждебным существам даст общее представление о планетных угрозах, но ничто не заменит личного опыта. Спускайтесь на планету, собирайте трофеи и встречайте опасности лицом к лицу - сокровища не будут ждать вечно!
+
+</Document>

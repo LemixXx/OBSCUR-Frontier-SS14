@@ -1,0 +1,13 @@
+# Russian localization. Portions adapted from Frontier en-US and community ru-RU translations:
+# Corvax/Syndicate (MIT), Forge Station, Sector Frontier 14, Monolith-DS (AGPL 3.0); see LEGAL.md and ATTRIBUTION.txt.
+
+examine-system-entity-does-not-exist = Этой сущности не существует
+
+examine-system-cant-see-entity = Вам не удаётся это рассмотреть.
+
+examine-verb-name = Осмотреть
+
+examinable-anchored = Это [color=darkgreen]закреплено[/color] на полу.
+
+examinable-unanchored = Это [color=darkred]не закреплено[/color] на полу.
+

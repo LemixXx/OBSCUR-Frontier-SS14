@@ -1,0 +1,120 @@
+- type: entity
+  name: SRD
+  parent: BaseItem
+  id: ShipRepairDeviceBase
+  description: A Ship Repair Device that can reconstruct destroyed sections of ships.
+  abstract: true
+  components:
+  # Mono: GuideHelp (ColossusShipRepair guide) is not present in this fork, so it was removed
+  - type: ShipRepairTool
+  - type: Sprite
+    scale: 0.8, 0.8
+    sprite: _Mono/Objects/Tools/repair_device_item.rsi
+    state: item
+  - type: Item
+    sprite: _Mono/Objects/Tools/repair_device.rsi
+    size: Normal
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - Belt
+  - type: PhysicalComposition
+    materialComposition:
+      Steel: 800
+      Plastic: 400
+      Plasma: 200
+      Gold: 200
+  - type: StaticPrice
+    price: 1000
+    vendPrice: 15000
+  - type: Tag
+    tags:
+    - ShipRepairTool
+
+- type: entity
+  id: ShipRepairDevice
+  description: A Ship Repair Device that can reconstruct destroyed sections of ships. Holds 500 charges. # LuaM: 300 > 500
+  parent: ShipRepairDeviceBase
+  components:
+  - type: LimitedCharges
+    maxCharges: 500 # LuaM: 300 > 500
+    lastCharges: 100 # Mono: charges > lastCharges (Frontier LimitedChargesComponent)
+
+- type: entity
+  id: ShipRepairDeviceEmpty
+  parent: ShipRepairDevice
+  suffix: Empty
+  components:
+  - type: LimitedCharges
+    lastCharges: -1 # Mono: charges: 0 (Frontier maps -1 to 0 on map init)
+
+- type: entity
+  id: ShipRepairDeviceRecharging
+  description: A Ship Repair Device that can reconstruct destroyed sections of ships. Holds 300 charges and slowly recharges.
+  parent: ShipRepairDeviceBase
+  suffix: Recharging
+  components:
+  - type: LimitedCharges
+    maxCharges: 300
+    lastCharges: 50
+  - type: AutoRecharge
+    rechargeDuration: 5
+
+- type: entity
+  id: ShipRepairDeviceAdmin
+  parent: ShipRepairDeviceBase
+  suffix: Admin
+  components:
+  - type: ShipRepairTool
+    repairTimeMultiplier: 0
+    checkPreExistingEntities: false
+  - type: Tag
+    tags:
+    - ShipRepairTool
+    - ADSRepairTool
+
+- type: entity
+  id: ShipRepairDeviceRedacted
+  name: pre-fracture SRD
+  description: An arcane repair device that can repair ADS ships.
+  parent: ShipRepairDeviceRecharging
+  suffix: Recharging
+  components:
+  - type: Sprite
+    scale: 0.6, 0.6
+    sprite: _Mono/Objects/Tools/repair_device_item.rsi
+    state: prefracture
+  - type: LimitedCharges
+    maxCharges: 800
+    lastCharges: 50
+  - type: AutoRecharge
+    rechargeDuration: 1 # LuaM: 2 > 1
+  - type: Tag
+    tags:
+    - ShipRepairTool
+    - ADSRepairTool
+
+- type: entity
+  name: ship repair matter
+  parent: BaseItem
+  id: ShipRepairDeviceAmmo
+  description: Ammo cartridge for a ship repair device.
+  components:
+  # Mono: GuideHelp (ColossusShipRepair guide) is not present in this fork, so it was removed
+  - type: LimitedChargesAmmo
+    charges: 100
+    whitelist:
+      tags:
+      - ShipRepairTool
+  - type: Sprite
+    sprite: _NF/Objects/Tools/rcd.rsi
+    state: ammo-shipyard
+  - type: Item
+    heldPrefix: ammo-shipyard
+  - type: PhysicalComposition
+    materialComposition:
+      Steel: 100
+      Plastic: 100
+  - type: StaticPrice
+    price: 2000
+    vendPrice: 8000

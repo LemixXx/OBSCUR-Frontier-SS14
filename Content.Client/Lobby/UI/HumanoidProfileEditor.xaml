@@ -1,0 +1,422 @@
+<BoxContainer xmlns="https://spacestation14.io"
+         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+         xmlns:humanoid="clr-namespace:Content.Client.Humanoid"
+         xmlns:cc="clr-namespace:Content.Client.Administration.UI.CustomControls"
+         xmlns:ui="clr-namespace:Content.Client.Lobby.UI"
+         Orientation="Vertical"
+         HorizontalExpand="True">
+        <!-- Middle row: preview | editor | summary+actions -->
+        <BoxContainer Orientation="Horizontal" SeparationOverride="8" HorizontalExpand="True" VerticalExpand="True" Margin="8 6 8 6">
+            <!-- Left: preview in a dark round frame with name plate -->
+            <BoxContainer Orientation="Vertical" MinSize="236 0" SeparationOverride="6">
+                <PanelContainer StyleClasses="LuaMEditorPreview" VerticalExpand="True">
+                    <BoxContainer Orientation="Vertical" SeparationOverride="6">
+                        <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+                            <Button Name="SpriteRotateLeft" Text="{Loc 'hud-editor2-rotate-left'}" MinSize="84 28"
+                                    StyleClasses="LuaMLobbyButton" HorizontalExpand="True" />
+                            <Button Name="SpriteRotateRight" Text="{Loc 'hud-editor2-rotate-right'}" MinSize="84 28"
+                                    StyleClasses="LuaMLobbyButton" HorizontalExpand="True" />
+                        </BoxContainer>
+                        <SpriteView Name="SpriteView" Scale="8 8" Margin="4" MinSize="210 260" SizeFlagsStretchRatio="1" VerticalExpand="True" HorizontalExpand="True" />
+                        <PanelContainer StyleClasses="LuaMLobbyPanelDark">
+                            <!-- Name gets the full plate width, species/sex/age on its own line below:
+                                 side-by-side clipped the name («Хейден Элдерсо…»). -->
+                            <BoxContainer Orientation="Vertical" SeparationOverride="2">
+                                <Label Name="PreviewNameLabel" StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec"
+                                       HorizontalExpand="True" ClipText="True" VerticalAlignment="Center" />
+                                <Label Name="PreviewSubLabel" StyleClasses="LuaMLobbyDim" FontColorOverride="#967575"
+                                       ClipText="True" VerticalAlignment="Center" />
+                            </BoxContainer>
+                        </PanelContainer>
+                    </BoxContainer>
+                </PanelContainer>
+                <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+                    <Button Name="RandomizeEverythingButton" HorizontalExpand="True"
+                            Text="{Loc 'humanoid-profile-editor-randomize-everything-button'}"
+                            StyleClasses="LuaMLobbyButton" />
+                    <Button Name="ResetButton" Disabled="True" HorizontalExpand="True"
+                            Text="{Loc 'humanoid-profile-editor-reset-button'}"
+                            StyleClasses="LuaMLobbyButton" />
+                </BoxContainer>
+            </BoxContainer>
+            <!-- Center: name + tabs -->
+            <BoxContainer Orientation="Vertical" HorizontalExpand="True" SeparationOverride="6">
+                <!-- Name box-->
+                <ui:HighlightedContainer>
+                    <BoxContainer Orientation="Vertical" SeparationOverride="2">
+                        <BoxContainer Orientation="Horizontal" VerticalExpand="True">
+                            <Label Text="{Loc 'humanoid-profile-editor-name-label'}"
+                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" VerticalAlignment="Center" />
+                            <LineEdit Name="NameEdit" MinSize="180 0" HorizontalExpand="True" VerticalAlignment="Center" Margin="5 0 0 0" StyleClasses="LuaMEditorInput" />
+                            <Button Name="NameRandomize" Text="{Loc 'humanoid-profile-editor-name-random-button'}"
+                                    StyleClasses="LuaMLobbyButton" />
+                        </BoxContainer>
+                        <RichTextLabel Name="WarningLabel" HorizontalExpand="False"
+                                       VerticalExpand="True" MaxWidth="425"
+                                       HorizontalAlignment="Left" StyleClasses="LuaMLobbyBody" />
+                    </BoxContainer>
+                </ui:HighlightedContainer>
+                <!-- tabContainer -->
+                <TabContainer Name="TabContainer" VerticalExpand="True" HorizontalExpand="True" StyleClasses="LuaMEditorTabs LuaMEditorTabs2 LuaMEditorTabs5">
+                    <BoxContainer Orientation="Vertical">
+                        <ScrollContainer VerticalExpand="True" HScrollEnabled="False">
+                            <!-- appearanceList -->
+                            <BoxContainer Orientation="Vertical" SeparationOverride="8">
+                                <!-- Species/sex/age card -->
+                                <PanelContainer StyleClasses="LuaMLobbyPanel" Margin="6 6 6 0">
+                                    <BoxContainer Orientation="Vertical" SeparationOverride="6">
+                                        <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+                                            <Label Text="{Loc 'hud-editor2-sec-race'}"
+                                                   StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" VerticalAlignment="Center" />
+                                            <Control HorizontalExpand="True" />
+                                            <TextureButton Name="SpeciesInfoButton" Scale="0.3 0.3"
+                                                           VerticalAlignment="Center"
+                                                           ToolTip="{Loc 'humanoid-profile-editor-guidebook-button-tooltip'}"/>
+                                        </BoxContainer>
+                                        <GridContainer Name="SpeciesCards" Columns="3" HorizontalExpand="True" />
+                                        <OptionButton Name="SpeciesButton" Visible="False" StyleClasses="LuaMEditorOption" />
+                                        <Label Text="{Loc 'hud-editor2-sec-sex-age'}"
+                                               StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                                        <BoxContainer Name="SexCards" Orientation="Horizontal" SeparationOverride="6" HorizontalExpand="True" />
+                                        <OptionButton Name="SexButton" Visible="False" StyleClasses="LuaMEditorOption" />
+                                        <!-- Age -->
+                                        <BoxContainer Orientation="Horizontal" SeparationOverride="8" HorizontalExpand="True">
+                                            <Label Text="{Loc 'hud-editor2-age'}"
+                                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" VerticalAlignment="Center" MinSize="84 0" />
+                                            <Slider Name="AgeSlider" HorizontalExpand="True" MinValue="18" MaxValue="120" Value="30" VerticalAlignment="Center" StyleClasses="LuaMEditorSlider" />
+                                            <Label Name="AgeValueLabel" MinSize="36 0" HorizontalAlignment="Right" VerticalAlignment="Center"
+                                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                                            <LineEdit Name="AgeEdit" MinSize="50 0" Visible="False" StyleClasses="LuaMEditorInput" />
+                                        </BoxContainer>
+                                        <!-- Body proportions (hud-body): visual sprite multipliers x0.85-x1.15/x1.20 -->
+                                        <BoxContainer Orientation="Horizontal" SeparationOverride="8" HorizontalExpand="True">
+                                            <Label Text="{Loc 'hud-body-height'}"
+                                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" VerticalAlignment="Center" MinSize="84 0" />
+                                            <Slider Name="HeightSlider" HorizontalExpand="True" MinValue="0.85" MaxValue="1.15" Value="1" Rounded="True" RoundingDecimals="2" VerticalAlignment="Center" StyleClasses="LuaMEditorSlider" />
+                                            <Label Name="HeightValueLabel" MinSize="44 0" HorizontalAlignment="Right" VerticalAlignment="Center"
+                                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                                        </BoxContainer>
+                                        <BoxContainer Orientation="Horizontal" SeparationOverride="8" HorizontalExpand="True">
+                                            <Label Text="{Loc 'hud-body-width'}"
+                                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" VerticalAlignment="Center" MinSize="84 0" />
+                                            <Slider Name="WidthSlider" HorizontalExpand="True" MinValue="0.85" MaxValue="1.20" Value="1" Rounded="True" RoundingDecimals="2" VerticalAlignment="Center" StyleClasses="LuaMEditorSlider" />
+                                            <Label Name="WidthValueLabel" MinSize="44 0" HorizontalAlignment="Right" VerticalAlignment="Center"
+                                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                                        </BoxContainer>
+                                        <!-- Pronouns -->
+                                        <BoxContainer HorizontalExpand="True">
+                                            <Label Text="{Loc 'humanoid-profile-editor-pronouns-label'}"
+                                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" />
+                                            <Control HorizontalExpand="True"/>
+                                            <OptionButton Name="PronounsButton" HorizontalAlignment="Right" StyleClasses="LuaMEditorOption" />
+                                        </BoxContainer>
+                                        <!-- Show clothing -->
+                                        <BoxContainer HorizontalExpand="True">
+                                            <Label Text="{Loc 'humanoid-profile-editor-clothing'}"
+                                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" />
+                                            <Control HorizontalExpand="True"/>
+                                            <Button Name="ShowClothes" Pressed="True" ToggleMode="True" Text="{Loc 'humanoid-profile-editor-clothing-show'}" HorizontalAlignment="Right" StyleClasses="LuaMLobbyButton" />
+                                        </BoxContainer>
+                                        <!-- Spawn Priority -->
+                                        <BoxContainer HorizontalExpand="True">
+                                            <Label Text="{Loc 'humanoid-profile-editor-spawn-priority-label'}"
+                                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" />
+                                            <Control HorizontalExpand="True"/>
+                                            <OptionButton Name="SpawnPriorityButton" HorizontalAlignment="Right" StyleClasses="LuaMEditorOption" />
+                                        </BoxContainer>
+                                    </BoxContainer>
+                                </PanelContainer>
+                                <!-- Skin & eyes card -->
+                                <PanelContainer StyleClasses="LuaMLobbyPanel" Margin="6 0 6 0">
+                                    <BoxContainer Orientation="Vertical" SeparationOverride="6">
+                                        <Label Text="{Loc 'hud-editor2-sec-skin'}"
+                                               StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                                        <!-- Swatches stacked full-width in wrapping grids: side-by-side
+                                             half-width rows overflowed the center column at narrow widths. -->
+                                        <BoxContainer Orientation="Vertical" SeparationOverride="6" HorizontalExpand="True">
+                                            <BoxContainer Orientation="Vertical" SeparationOverride="4" HorizontalExpand="True">
+                                                <Label Text="{Loc 'humanoid-profile-editor-skin-color-label'}"
+                                                       StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" />
+                                                <GridContainer Name="SkinSwatches" Columns="6" HSeparationOverride="4" VSeparationOverride="4" HorizontalExpand="True" />
+                                            </BoxContainer>
+                                            <BoxContainer Orientation="Vertical" SeparationOverride="4" HorizontalExpand="True">
+                                                <Label Text="{Loc 'humanoid-profile-editor-eyes-label'}"
+                                                       StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" />
+                                                <GridContainer Name="EyeSwatches" Columns="8" HSeparationOverride="4" VSeparationOverride="4" HorizontalExpand="True" />
+                                            </BoxContainer>
+                                        </BoxContainer>
+                                        <BoxContainer Name="ExactSkinContainer" Orientation="Vertical" SeparationOverride="4" HorizontalExpand="True">
+                                            <Slider HorizontalExpand="True" Name="Skin" MinValue="0" MaxValue="100" Value="20" StyleClasses="LuaMEditorSlider" />
+                                            <BoxContainer Name="RgbSkinColorContainer" Visible="False" Orientation="Vertical" HorizontalExpand="True"></BoxContainer>
+                                            <humanoid:EyeColorPicker Name="EyeColorPicker" />
+                                        </BoxContainer>
+                                    </BoxContainer>
+                                </PanelContainer>
+                                <!-- Hair & beard card (hud-editor3): collapsible accordion sections
+                                     with sprite previews, search and compact RGB under each preset row. -->
+                                <PanelContainer StyleClasses="LuaMLobbyPanel" Margin="6 0 6 6">
+                                    <BoxContainer Orientation="Vertical" SeparationOverride="6">
+                                        <Button Name="HairSectionToggle" ToggleMode="True" Pressed="True"
+                                                StyleClasses="LuaMLobbyButton" HorizontalAlignment="Left" />
+                                        <BoxContainer Name="HairSectionBody" Orientation="Vertical" SeparationOverride="6" HorizontalExpand="True">
+                                            <LineEdit Name="HairSearch" PlaceHolder="{Loc 'hud-editor3-search-hair'}"
+                                                      StyleClasses="LuaMEditorInput" HorizontalExpand="True" />
+                                            <ScrollContainer MaxHeight="232" HScrollEnabled="False" VerticalExpand="False">
+                                                <GridContainer Name="HairCards" Columns="4" HSeparationOverride="4" VSeparationOverride="4" />
+                                            </ScrollContainer>
+                                            <Label Text="{Loc 'hud-editor3-hair-color'}"
+                                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" />
+                                            <GridContainer Name="HairSwatches" Columns="8" HSeparationOverride="4" VSeparationOverride="4" HorizontalExpand="True" />
+                                            <BoxContainer Orientation="Horizontal" SeparationOverride="4" HorizontalExpand="True">
+                                                <Label Text="R" StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" VerticalAlignment="Center" MinSize="14 0" />
+                                                <Slider Name="HairRgbR" MinValue="0" MaxValue="255" Value="0" HorizontalExpand="True" VerticalAlignment="Center" StyleClasses="LuaMEditorSlider" />
+                                                <Label Name="HairRgbRValue" MinSize="32 0" HorizontalAlignment="Right" VerticalAlignment="Center" StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                                            </BoxContainer>
+                                            <BoxContainer Orientation="Horizontal" SeparationOverride="4" HorizontalExpand="True">
+                                                <Label Text="G" StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" VerticalAlignment="Center" MinSize="14 0" />
+                                                <Slider Name="HairRgbG" MinValue="0" MaxValue="255" Value="0" HorizontalExpand="True" VerticalAlignment="Center" StyleClasses="LuaMEditorSlider" />
+                                                <Label Name="HairRgbGValue" MinSize="32 0" HorizontalAlignment="Right" VerticalAlignment="Center" StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                                            </BoxContainer>
+                                            <BoxContainer Orientation="Horizontal" SeparationOverride="4" HorizontalExpand="True">
+                                                <Label Text="B" StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" VerticalAlignment="Center" MinSize="14 0" />
+                                                <Slider Name="HairRgbB" MinValue="0" MaxValue="255" Value="0" HorizontalExpand="True" VerticalAlignment="Center" StyleClasses="LuaMEditorSlider" />
+                                                <Label Name="HairRgbBValue" MinSize="32 0" HorizontalAlignment="Right" VerticalAlignment="Center" StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                                            </BoxContainer>
+                                        </BoxContainer>
+                                        <Button Name="FacialHairSectionToggle" ToggleMode="True" Pressed="False"
+                                                StyleClasses="LuaMLobbyButton" HorizontalAlignment="Left" />
+                                        <BoxContainer Name="FacialHairSectionBody" Visible="False" Orientation="Vertical" SeparationOverride="6" HorizontalExpand="True">
+                                            <ScrollContainer MaxHeight="208" HScrollEnabled="False" VerticalExpand="False">
+                                                <GridContainer Name="FacialHairCards" Columns="4" HSeparationOverride="4" VSeparationOverride="4" />
+                                            </ScrollContainer>
+                                            <Label Text="{Loc 'hud-editor3-beard-color'}"
+                                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" />
+                                            <GridContainer Name="FacialHairSwatches" Columns="8" HSeparationOverride="4" VSeparationOverride="4" HorizontalExpand="True" />
+                                            <BoxContainer Orientation="Horizontal" SeparationOverride="4" HorizontalExpand="True">
+                                                <Label Text="R" StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" VerticalAlignment="Center" MinSize="14 0" />
+                                                <Slider Name="FacialRgbR" MinValue="0" MaxValue="255" Value="0" HorizontalExpand="True" VerticalAlignment="Center" StyleClasses="LuaMEditorSlider" />
+                                                <Label Name="FacialRgbRValue" MinSize="32 0" HorizontalAlignment="Right" VerticalAlignment="Center" StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                                            </BoxContainer>
+                                            <BoxContainer Orientation="Horizontal" SeparationOverride="4" HorizontalExpand="True">
+                                                <Label Text="G" StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" VerticalAlignment="Center" MinSize="14 0" />
+                                                <Slider Name="FacialRgbG" MinValue="0" MaxValue="255" Value="0" HorizontalExpand="True" VerticalAlignment="Center" StyleClasses="LuaMEditorSlider" />
+                                                <Label Name="FacialRgbGValue" MinSize="32 0" HorizontalAlignment="Right" VerticalAlignment="Center" StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                                            </BoxContainer>
+                                            <BoxContainer Orientation="Horizontal" SeparationOverride="4" HorizontalExpand="True">
+                                                <Label Text="B" StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" VerticalAlignment="Center" MinSize="14 0" />
+                                                <Slider Name="FacialRgbB" MinValue="0" MaxValue="255" Value="0" HorizontalExpand="True" VerticalAlignment="Center" StyleClasses="LuaMEditorSlider" />
+                                                <Label Name="FacialRgbBValue" MinSize="32 0" HorizontalAlignment="Right" VerticalAlignment="Center" StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                                            </BoxContainer>
+                                        </BoxContainer>
+                                    </BoxContainer>
+                                </PanelContainer>
+                            </BoxContainer>
+                        </ScrollContainer>
+                    </BoxContainer>
+                    <BoxContainer Orientation="Vertical" Margin="6" SeparationOverride="6" HorizontalExpand="True" VerticalExpand="True">
+                        <Label Text="{Loc 'hud-editor2-jobs-heading'}"
+                               StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                        <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+                            <Label Text="{Loc 'hud-editor4-pref-unavailable'}"
+                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" VerticalAlignment="Center" />
+                            <OptionButton Name="PreferenceUnavailableButton" StyleClasses="LuaMEditorOption" HorizontalExpand="True" />
+                        </BoxContainer>
+                        <LineEdit Name="JobSearch" PlaceHolder="{Loc 'hud-editor4-search-jobs'}"
+                                  StyleClasses="LuaMEditorInput" HorizontalExpand="True" />
+                        <!-- Jobs (hud-editor4): grouped list on the left, selected job card on the right.
+                             hud-editor7: the list has a FIXED width and no HorizontalExpand.
+                             With expand+MaxSize the layout clamped the list to 300px inside a
+                             wider share, leaving an empty gap before the (also expanding) card
+                             and making the list look centered. MaxSize.Y must stay large:
+                             "280 0" collapsed the list to height 0. -->
+                        <BoxContainer Orientation="Horizontal" SeparationOverride="6" HorizontalExpand="True" VerticalExpand="True">
+                            <ScrollContainer Name="JobListScroll" MinSize="280 0" MaxSize="280 9999" HScrollEnabled="False" HorizontalAlignment="Left" VerticalExpand="True">
+                                <BoxContainer Name="JobList" Orientation="Vertical" SeparationOverride="4" HorizontalExpand="True" />
+                            </ScrollContainer>
+                            <PanelContainer StyleClasses="LuaMLobbyPanel" HorizontalExpand="True" VerticalExpand="True">
+                                <BoxContainer Orientation="Vertical" SeparationOverride="4">
+                                    <!-- Long job names/descriptions must not resize the columns:
+                                         names clip with a tooltip, texts live in height-capped
+                                         scroll areas that always wrap to the panel width. -->
+                                    <Label Name="JobDetailName" HorizontalExpand="True"
+                                           StyleClasses="LuaMLobbyHeading" FontColorOverride="#FFEcec" ClipText="True" />
+                                    <Label Name="JobDetailDept" HorizontalExpand="True"
+                                           StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" ClipText="True" />
+                                    <ScrollContainer Name="JobDetailDescScroll" MaxHeight="132" HScrollEnabled="False" HorizontalExpand="True" VerticalExpand="False">
+                                        <RichTextLabel Name="JobDetailDesc" StyleClasses="LuaMLobbyBody" HorizontalExpand="True" />
+                                    </ScrollContainer>
+                                    <ScrollContainer Name="JobDetailLockScroll" MaxHeight="90" HScrollEnabled="False" HorizontalExpand="True" VerticalExpand="False" Visible="False">
+                                        <RichTextLabel Name="JobDetailLock" StyleClasses="LuaMLobbyBody" HorizontalExpand="True" />
+                                    </ScrollContainer>
+                                    <Label Text="{Loc 'hud-editor4-priority'}"
+                                           StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" Margin="0 4 0 0" />
+                                    <BoxContainer Name="JobPrioritySegment" Orientation="Horizontal" SeparationOverride="4" HorizontalExpand="True" />
+                                    <Button Name="JobLoadoutButton" Text="{Loc 'hud-editor4-loadout-button'}"
+                                            StyleClasses="LuaMLobbyPrimary" Margin="0 4 0 0" />
+                                </BoxContainer>
+                            </PanelContainer>
+                        </BoxContainer>
+                    </BoxContainer>
+                    <BoxContainer Orientation="Vertical" Margin="6" SeparationOverride="6" HorizontalExpand="True" VerticalExpand="True">
+                        <!-- Skills balance (hud-editor4): 7 starting points, negatives refund -->
+                        <PanelContainer StyleClasses="LuaMLobbyPanel">
+                            <BoxContainer Orientation="Vertical" SeparationOverride="2">
+                                <Label Name="SkillsBalanceLabel" StyleClasses="LuaMLobbyHeading" FontColorOverride="#FFEcec" />
+                                <Label Name="SkillsBalanceDetail" StyleClasses="LuaMLobbyBody" FontColorOverride="#FFB3B3" />
+                                <Label Name="SkillsHintLabel" Text="{Loc 'hud-editor3-skills-hint'}"
+                                       StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" />
+                                <Label Text="{Loc 'hud-editor-waveL-trait-click-hint'}"
+                                       StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" />
+                                <Label Text="{Loc 'hud-editor4-skills-points-hint'}"
+                                       StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" />
+                            </BoxContainer>
+                        </PanelContainer>
+                        <!-- Traits (hud-editor4): positive traits left, negative traits right.
+                             hud-editor7: a horizontal BoxContainer does NOT split 50/50 here —
+                             its layout demotes a stretch column whose DesiredSize exceeds its
+                             share to a fixed width, so the left (positive) column ate the whole
+                             tab and pushed the negative column off-screen. GridContainer with
+                             two expanding columns always allocates exactly half the width to
+                             each cell, and each cell's own ScrollContainer re-measures its
+                             cards at the real cell width (ScrollContainer re-measures on
+                             Arrange), so descriptions wrap inside their column. -->
+                        <GridContainer Columns="2" HorizontalExpand="True" VerticalExpand="True" HSeparationOverride="6" VSeparationOverride="4">
+                            <BoxContainer Orientation="Vertical" SeparationOverride="4" HorizontalExpand="True" VerticalExpand="True" MinSize="0 0">
+                                <Label Text="{Loc 'hud-editor4-traits-positive'}"
+                                       StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                                <ScrollContainer VerticalExpand="True" HorizontalExpand="True" HScrollEnabled="False" MinSize="0 0">
+                                    <BoxContainer Name="PositiveTraitsList" Orientation="Vertical" SeparationOverride="4" HorizontalExpand="True" MinSize="0 0" />
+                                </ScrollContainer>
+                            </BoxContainer>
+                            <BoxContainer Orientation="Vertical" SeparationOverride="4" HorizontalExpand="True" VerticalExpand="True" MinSize="0 0">
+                                <Label Text="{Loc 'hud-editor4-traits-negative'}"
+                                       StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                                <ScrollContainer VerticalExpand="True" HorizontalExpand="True" HScrollEnabled="False" MinSize="0 0">
+                                    <BoxContainer Name="NegativeTraitsList" Orientation="Vertical" SeparationOverride="4" HorizontalExpand="True" MinSize="0 0" />
+                                </ScrollContainer>
+                            </BoxContainer>
+                        </GridContainer>
+                    </BoxContainer>
+                    <BoxContainer Name="MarkingsTab" Orientation="Vertical" Margin="6" SeparationOverride="6" HorizontalExpand="True" VerticalExpand="True">
+                        <!-- Wave L: traits live in the Skills tab, not here — link instead of leaving players searching the Profile tab. -->
+                        <Button Name="ProfileEditTraitsButton" Text="{Loc 'hud-editor-waveL-edit-traits'}"
+                                StyleClasses="LuaMLobbyButton" HorizontalExpand="True" />
+                        <Label Text="{Loc 'hud-editor-waveL-traits-hint-skills'}"
+                                StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" />
+                        <Label Text="{Loc 'hud-editor2-markings-heading'}"
+                               StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                        <!-- Markings -->
+                        <ScrollContainer VerticalExpand="True" HorizontalExpand="True" HScrollEnabled="False">
+                            <humanoid:MarkingPicker Name="Markings" IgnoreCategories="Hair,FacialHair" HorizontalExpand="True" />
+                        </ScrollContainer>
+                        <!-- Flavor text (hud-editor4): dark editor panel hosted in the Profile tab,
+                             red border while focused (wired in RefreshFlavorText). -->
+                        <PanelContainer Name="FlavorPanel" StyleClasses="LuaMLobbyPanelDark">
+                            <BoxContainer Orientation="Vertical" SeparationOverride="4">
+                                <Label Text="{Loc 'hud-editor4-flavor-heading'}"
+                                       StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                                <BoxContainer Name="FlavorHost" Orientation="Vertical" MinSize="0 118" HorizontalExpand="True">
+                                    <Label Name="FlavorDisabledLabel" Text="{Loc 'hud-editor4-flavor-disabled'}"
+                                           StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" Visible="False" />
+                                </BoxContainer>
+                            </BoxContainer>
+                        </PanelContainer>
+                        <PanelContainer StyleClasses="LuaMLobbyPanel">
+                            <BoxContainer Orientation="Vertical" SeparationOverride="4">
+                                <Label Text="{Loc 'hud-editor4-profile-files'}"
+                                       StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                                <BoxContainer Orientation="Horizontal" SeparationOverride="4">
+                                    <Button Name="ImportButton" HorizontalExpand="True" Text="{Loc 'humanoid-profile-editor-import-button'}"
+                                            StyleClasses="LuaMLobbyButton" />
+                                    <Button Name="ExportButton" HorizontalExpand="True" Text="{Loc 'humanoid-profile-editor-export-button'}"
+                                            StyleClasses="LuaMLobbyButton" />
+                                    <Button Name="ExportImageButton" HorizontalExpand="True" Text="{Loc 'humanoid-profile-editor-export-image-button'}"
+                                            StyleClasses="LuaMLobbyButton" />
+                                    <Button Name="OpenImagesButton" HorizontalExpand="True" Text="{Loc 'humanoid-profile-editor-open-image-button'}"
+                                            StyleClasses="LuaMLobbyButton" />
+                                </BoxContainer>
+                                <Label Text="{Loc 'hud-editor4-profile-files-hint'}"
+                                       StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" />
+                                <RichTextLabel Name="ProfileFileStatus" HorizontalExpand="True" Visible="False"
+                                               StyleClasses="LuaMLobbyBody" />
+                            </BoxContainer>
+                        </PanelContainer>
+                    </BoxContainer>
+                </TabContainer>
+            </BoxContainer>
+            <!-- Right: summary + traits + clothing + save/cancel/random -->
+            <BoxContainer Orientation="Vertical" MinSize="236 0" SeparationOverride="6">
+                <PanelContainer StyleClasses="LuaMLobbyPanel">
+                    <BoxContainer Orientation="Vertical" SeparationOverride="3">
+                        <Label Text="{Loc 'hud-editor-summary-heading'}"
+                               StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                        <BoxContainer Orientation="Horizontal">
+                            <Label Text="{Loc 'hud-editor-summary-name'}"
+                                   StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" HorizontalExpand="True" />
+                            <Label Name="SummaryName" ClipText="True" MaxWidth="150"
+                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                        </BoxContainer>
+                        <BoxContainer Orientation="Horizontal">
+                            <Label Text="{Loc 'hud-editor-summary-species'}"
+                                   StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" HorizontalExpand="True" />
+                            <Label Name="SummarySpecies" ClipText="True" MaxWidth="150"
+                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                        </BoxContainer>
+                        <BoxContainer Orientation="Horizontal">
+                            <Label Text="{Loc 'hud-editor-summary-sex'}"
+                                   StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" HorizontalExpand="True" />
+                            <Label Name="SummarySex" ClipText="True" MaxWidth="150"
+                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                        </BoxContainer>
+                        <BoxContainer Orientation="Horizontal">
+                            <Label Text="{Loc 'hud-editor-summary-age'}"
+                                   StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" HorizontalExpand="True" />
+                            <Label Name="SummaryAge"
+                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                        </BoxContainer>
+                        <BoxContainer Orientation="Horizontal">
+                            <Label Text="{Loc 'hud-editor-summary-role'}"
+                                   StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" HorizontalExpand="True" />
+                            <Label Name="SummaryRole" ClipText="True" MaxWidth="150"
+                                   StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                        </BoxContainer>
+                        <Button Name="ChangeRoleButton" Margin="0 6 0 0"
+                                Text="{Loc 'hud-editor2-change-role'}"
+                                StyleClasses="LuaMLobbyButton" />
+                    </BoxContainer>
+                </PanelContainer>
+                <PanelContainer StyleClasses="LuaMLobbyPanel" Name="ProfileHighlight">
+                    <BoxContainer Orientation="Vertical" SeparationOverride="4">
+                        <Label Text="{Loc 'hud-editor2-summary-traits'}"
+                               StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                        <Button Name="EditTraitsButton" Text="{Loc 'hud-editor-waveL-edit-traits'}"
+                                StyleClasses="LuaMLobbyButton" HorizontalExpand="True" />
+                        <GridContainer Name="TraitsChips" Columns="1" HSeparationOverride="4" VSeparationOverride="4" HorizontalExpand="True" />
+                    </BoxContainer>
+                </PanelContainer>
+                <PanelContainer StyleClasses="LuaMLobbyPanel">
+                    <BoxContainer Orientation="Vertical" SeparationOverride="3">
+                        <Label Text="{Loc 'hud-editor3-summary-jobs'}"
+                               StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                        <BoxContainer Name="LoadoutSummary" Orientation="Vertical" SeparationOverride="2" />
+                    </BoxContainer>
+                </PanelContainer>
+                <Control VerticalExpand="True" />
+                <Button Name="SaveButton" Text="{Loc 'hud-editor-save-character'}"
+                        StyleClasses="LuaMLobbyPrimary" MinSize="0 38" />
+                <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+                    <Button Name="CancelButton" HorizontalExpand="True"
+                            Text="{Loc 'hud-editor2-cancel'}"
+                            StyleClasses="LuaMLobbyButton" />
+                    <Button Name="RandomizeBottomButton" HorizontalExpand="True"
+                            Text="{Loc 'hud-editor2-randomize'}"
+                            StyleClasses="LuaMLobbyButton" />
+                </BoxContainer>
+            </BoxContainer>
+        </BoxContainer>
+        <!-- Key hints -->
+        <PanelContainer StyleClasses="LuaMLobbyPanelDark" Margin="8 0 8 8">
+            <Label Text="{Loc 'hud-editor-hints'}"
+                   StyleClasses="LuaMLobbyMark" FontColorOverride="#967575" HorizontalAlignment="Center" />
+        </PanelContainer>
+</BoxContainer>

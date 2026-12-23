@@ -1,0 +1,28 @@
+- type: entity
+  parent: BaseWallmountMetallic
+  id: BaseSign
+  name: base sign
+  abstract: true
+  components:
+  - type: WallMount
+    arc: 360
+  - type: Rotatable
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 5
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: Sprite
+    sprite: Structures/Wallmounts/signs.rsi
+    snapCardinals: true
+  - type: StaticPrice
+    price: 20
+  - type: Transform
+    anchored: false
+  # Frontier: suppress "<sign> is unanchored from the floor!" text on examine
+  - type: Anchorable
+    flags: None
+  # End Frontier

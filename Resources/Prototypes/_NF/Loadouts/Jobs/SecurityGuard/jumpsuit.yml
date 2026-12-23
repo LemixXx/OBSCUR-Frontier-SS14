@@ -1,0 +1,11 @@
+- type: loadout
+  id: SecurityGuardJumpsuit
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSecGuard
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: SecurityGuardJumpskirt
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtSecGuard
+  groupBy: "UniformJumpskirts"

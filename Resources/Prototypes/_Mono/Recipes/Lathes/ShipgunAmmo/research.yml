@@ -1,0 +1,93 @@
+- type: latheRecipe
+  id: CharonSlugUniversal
+  parent: BaseRailgunSlugRecipe
+  result: CharonSlugAmmo
+
+- type: latheRecipe
+  id: CharonApheSlugUniversal
+  parent: BaseRailgunSlugRecipe
+  result: CharonApheSlugAmmo
+
+- type: latheRecipe
+  id: CharonEmpSlugUniversal
+  parent: BaseRailgunSlugRecipe
+  result: CharonEmpSlugAmmo
+
+- type: latheRecipe
+  id: CharonSubnuclearSlugUniversal
+  parent: BaseRailgunSlugRecipe
+  result: CharonSubnuclearSlugAmmo
+  materials:
+    Steel: 3000
+    Plasteel: 4000
+    Plasma: 3000
+    Uranium: 200
+
+- type: latheRecipe
+  id: ASM220TorpedoHEUniversal
+  parent: BaseTorpedoRecipe
+  result: Asm220TorpedoHE
+
+- type: latheRecipe
+  id: ASM220TorpedoHESACLOSUniversal
+  parent: BaseTorpedoRecipe
+  result: Asm220TorpedoHESACLOS
+
+- type: latheRecipe
+  id: ASM220TorpedoECMUniversal
+  parent: BaseTorpedoRecipe
+  result: Asm220TorpedoECM
+
+- type: latheRecipe
+  id: ASM220TorpedoLOSATUniversal
+  parent: BaseTorpedoRecipe
+  result: Asm220TorpedoLOSAT
+  materials:
+    Steel: 2400
+    Plasteel: 1500
+    Glass: 400
+    Gold: 200
+    Silver: 200
+    Plastic: 600
+- type: latheRecipe
+  id: SandboxHEMissileUniversal
+  parent: BaseTorpedoRecipe
+  result: SandboxHEMissile
+  materials: # You will fucking feel it when you launch this and it misses.
+    Steel: 2000
+    Plasteel: 3000
+    Gold: 500
+    Silver: 500
+    Plastic: 1600
+  reagents:
+    ChlorineTrifluoride: 20
+
+- type: latheRecipe
+  id: 150mmApShellUniversal
+  parent: Base150mmShellAmmoRecipe
+  result: 150mmApShell
+
+- type: latheRecipe
+  id: 150mmApheShellUniversal
+  parent: Base150mmShellAmmoRecipe
+  result: 150mmApheShell
+
+- type: latheRecipe
+  id: 150mmEmpShellUniversal
+  parent: Base150mmShellAmmoRecipe
+  result: 150mmEmpShell
+
+- type: latheRecipe
+  id: GPOL50BombUniversal
+  parent: BaseLightOrdinanceAmmoRecipe
+  result: LightFighterOrdinanceGPOItem
+
+- type: latheRecipe
+  id: ZenithRocketUniversal
+  parent: BaseLightOrdinanceAmmoRecipe
+  result: LightFighterOrdinanceZenithItem
+
+- type: latheRecipe
+  id: QuasarAcceleratorUniversal
+  parent: BaseLightOrdinanceAdvancedAmmoRecipe
+  result: LightFighterOrdinanceQuasarItem

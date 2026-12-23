@@ -1,0 +1,39 @@
+# Generic class placeholders, plus the named stars actually used by systems.
+
+- type: starType
+  id: TypeMStar
+  name: Арктур # LuaM
+  shader: MainSequenceStar
+  solarMass: 0.26
+  color: '#E62A10'
+
+- type: starType
+  id: TypeKStar
+  name: Поллукс # LuaM
+  shader: MainSequenceStar
+  solarMass: 0.62
+  color: '#FF8A1C'
+
+- type: starType
+  id: TypeGStar
+  name: Центаври # LuaM
+  shader: MainSequenceStar
+  solarMass: 0.92
+  color: '#FFD13B'
+
+- type: starType
+  id: TypeFStar
+  name: Эридани # LuaM
+  shader: MainSequenceStar
+  solarMass: 1.22
+  color: '#B8A078' # LuaM: muted, darker beige
+
+# LuaM: unused white and blue star prototypes removed.
+- type: starType
+  id: StarKyphrus
+  name: Кипрус # LuaM
+  shader: MainSequenceStar
+  solarMass: 0.62
+  color: '#FFD2A1'
+  rotation: 0.6
+  rings: StandardRings

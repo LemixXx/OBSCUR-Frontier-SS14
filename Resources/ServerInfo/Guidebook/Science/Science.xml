@@ -1,0 +1,43 @@
+<Document>
+# Наука
+[color=#c96dbf]Наука[/color], также известная как Исследования и разработки, занимается генерацией очков исследований для открытия новых технологий и использованием этих технологий для печати новых предметов на станках, чтобы помогать сектору.
+
+## Технологии
+  <Box>
+    <GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/>
+    <GuideEntityEmbed Entity="ResearchAndDevelopmentServer"/>
+  </Box>
+Самое важное в отделе — сервер R&D, который хранит открытые технологии, и компьютер R&D, через который можно открывать [color=#a4885c]технологии[/color].
+
+Каждая технология стоит [color=#a4885c]очков исследований[/color] и открывает рецепты на станках. У некоторых технологий есть предварительные требования, которые нужно выполнить перед изучением.
+
+[textlink="Список технологий смотрите здесь." link="Technologies"].
+
+## Дисциплины
+Технологии распределены по 4 дисциплинам:
+  <Box>
+    <GuideEntityEmbed Entity="Wrench" Caption="Промышленность"/>
+    <GuideEntityEmbed Entity="WeaponTetherGun" Caption="Экспериментальная"/>
+    <GuideEntityEmbed Entity="ComputerTelevision" Caption="Гражданские службы"/>
+    <GuideEntityEmbed Entity="WeaponXrayCannon" Caption="Арсенал"/>
+  </Box>
+<GuideEntityEmbed Entity="ComputerResearchAndDevelopment"/> Используйте ближайшую консоль РнД, чтобы понять, какие исследования закреплены за каждым древом дисциплины.
+
+## Тиры
+У каждого древа дисциплины — до 3 тиров технологий. Вначале открыт только тир 1.
+
+Чтобы продвигаться дальше, нужно изучить не менее [color=brown]75%[/color] текущего тира, чтобы перейти к следующему. То есть, чтобы открыть исследования T2, нужно исследовать 75% T1.
+
+## Станки
+  <Box>
+    <GuideEntityEmbed Entity="Protolathe"/>
+    <GuideEntityEmbed Entity="CircuitImprinter"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ExosuitFabricator"/>
+    <GuideEntityEmbed Entity="MedicalTechFab"/>
+    <GuideEntityEmbed Entity="SecurityTechFab"/>
+  </Box>
+На станке можно выбрать сервер, чтобы разрешить печать открытых рецептов. Рецепты требуют материалы (сталь, стекло, пластик, золото, плазма), которые поставляют шахтёры или утилизаторы.
+
+</Document>

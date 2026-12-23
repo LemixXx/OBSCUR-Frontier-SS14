@@ -1,0 +1,42 @@
+# Author Info
+# GitHub: MagnusCrowe
+# Discord: MagnusCrowe
+
+# Maintainer Info
+# GitHub: MagnusCrowe
+# Discord: MagnusCrowe
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Hypnos
+  parent: BaseVessel
+  name: NSF Hypnos
+  description: Легкий средний корабль с рекомендуемым экипажем от 2 до 3 офицеров. «Гипнос» представляет собой специализированное судно-заградитель, оснащенное мощным ЭМИ-устройством для борьбы с убегающими судами.
+  price: 35500
+  category: Medium
+  group: Security
+  access: Sergeant
+  shuttlePath: /Maps/_NF/Shuttles/Nfsd/hypnos.yml
+  guidebookPage: ShipyardHypnos
+  class:
+  - Pursuit
+  engine:
+  - Uranium
+
+- type: gameMap
+  id: Hypnos
+  mapName: 'NSF Hypnos'
+  mapPath: /Maps/_NF/Shuttles/Nfsd/hypnos.yml
+  minPlayers: 0
+  stations:
+    Hypnos:
+      stationProto: StandardFrontierSecurityVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Hypnos {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs: {}

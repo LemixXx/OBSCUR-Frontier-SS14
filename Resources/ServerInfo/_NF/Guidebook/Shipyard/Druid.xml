@@ -1,0 +1,54 @@
+<Document>
+# БОТАНИЧЕСКИЙ ШАТЛОН КЛАССА ДРУИД
+<Box>
+  <GuideEntityEmbed Entity="hydroponicsTray" Caption="Produce"/>
+  <GuideEntityEmbed Entity="NFPosterContrabandFsbLogo" Caption="Research"/>
+  <GuideEntityEmbed Entity="ChemMaster" Caption="Refine"/>
+</Box>
+<Box>
+  <GuideEntityEmbed Entity="ShuttleMapDruid" Caption=""/>
+</Box>
+
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-3
+
+  [color=#a4885c]Тип генератора энергии:[/color] Солнечная/Урановая
+
+  # Краткое описание трансфера
+
+  «Шаттл для производства гидропоники. «Друид» — это глубококосмическое ботаническое исследовательское судно компании Far Star Biotech. Созданное для экспериментов, производства и усовершенствования обычных и экзотических растений в условиях, предназначенных для отвода подозрений или беспокойства».
+
+  # Функции корабля
+
+  <Box>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Bolt Exterior Airlocks"/>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Thrusters"/>
+  <GuideEntityEmbed Entity="ButtonFrameGrey" Caption="Actuate Shutters"/>
+</Box>
+
+# Медицинский
+
+[textlink="Chemistry" link="Chemist"/]
+
+[textlink="Chemicals" link="Chemicals"/]
+
+[textlink="Botany" link="Botany"/]
+
+# Пилотирование
+
+[textlink="Piloting" link="Piloting"/]
+
+[textlink="Sector Topology" link="SectorTopology"/]
+
+# Набираем команду
+
+[textlink="Hiring" link="Hiring"/]
+
+Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+# ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+[textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

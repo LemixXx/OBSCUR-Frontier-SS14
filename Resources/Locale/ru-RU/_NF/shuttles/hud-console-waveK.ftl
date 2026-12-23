@@ -1,0 +1,13 @@
+shuttle-console-wavek-bss-jump-button = БСС-прыжок
+shuttle-console-wavek-bss-jump-tooltip = Режим БСС-прыжка: кликните точку в радиусе 10 км от шаттла
+shuttle-console-wavek-bss-range-label = Радиус БСС: 10 км
+shuttle-console-wavek-bss-mode-on = БСС-режим: кликните точку в радиусе 10 км от шаттла
+shuttle-console-wavek-bss-out-of-range = Вне радиуса БСС: точка дальше {$range} м от шаттла
+shuttle-console-wavek-bss-no-beacon = На этой карте прыжок возможен только к маяку — кликните маяк
+shuttle-console-wavek-bss-unavailable = БСС недоступен: FTL ещё не готов
+shuttle-console-wavek-ftl-out-of-range = Цель прыжка дальше {$range} м от шаттла
+shuttle-console-wavek-toast-marker-set = Метка установлена
+shuttle-console-wavek-toast-marker-cleared = Метка убрана
+shuttle-console-wavek-hint-map = ЛКМ-тянуть — карта · Клик по объекту — цель · Двойной ЛКМ — метка · ПКМ по метке — убрать метку · ПКМ — снять цель · Колесо — масштаб · БСС-прыжок — кнопка выше
+shuttle-console-wavek-hint-radar = ЛКМ-тянуть — панорама · Клик по объекту — цель · Пустой клик — цель курса · Двойной ЛКМ — метка · ПКМ по метке — убрать метку · ПКМ — снять цель · Колесо — масштаб · Пробел — центр
+shuttle-console-wavek-hint-radar-fire = ЛКМ — огонь по курсору · Shift+ЛКМ — цель курса · Двойной Shift+ЛКМ — метка · ПКМ-тянуть — панорама · Колесо — масштаб · Пробел — центрировать

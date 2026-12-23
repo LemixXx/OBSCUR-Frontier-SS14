@@ -1,0 +1,43 @@
+# Author Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Maintainer Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Kilderkin
+  parent: BaseVessel
+  name: LVHI Kilderkin
+  description: "Просторный бар/микропивоварня со всем необходимым, чтобы облегчить неправильный жизненный выбор: много выпивки, курения и нехватки еды. Производитель Langstad-Voigt Heavy Industries."
+  price: 49000 # 44560 0.1 49016
+  category: Medium
+  group: Shipyard
+  shuttlePath: /Maps/_NF/Shuttles/kilderkin.yml
+  guidebookPage: ShipyardKilderkin
+  class:
+  - Kitchen
+  engine:
+  - Uranium
+
+- type: gameMap
+  id: Kilderkin
+  mapName: 'Kilderkin'
+  mapPath: /Maps/_NF/Shuttles/kilderkin.yml
+  minPlayers: 0
+  stations:
+    Kilderkin:
+      stationProto: StandardFrontierVessel
+      components:
+      - type: StationNameSetup
+        mapNameTemplate: 'Kilderkin {1}'
+        nameGenerator: !type:NanotrasenNameGenerator
+          prefixCreator: '14'
+      - type: StationJobs
+        availableJobs:
+          ContractorInterview: [ 0, 0 ]
+          PilotInterview: [ 0, 0 ]
+          MercenaryInterview: [ 0, 0 ]

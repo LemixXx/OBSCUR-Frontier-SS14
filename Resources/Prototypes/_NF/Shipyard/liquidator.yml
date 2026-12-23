@@ -1,0 +1,45 @@
+# Author Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Maintainer Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Liquidator
+  parent: BaseVessel
+  name: LVHI Liquidator
+  description: Небольшое судно-спасатель, оснащенное всем, что нужно небольшому экипажу для продолжительной рабочей смены в глубоком космосе. Производитель Langstad-Voigt Heavy Industries.
+  price: 26000 # 23321 0.1 25653.1
+  category: Small
+  group: Shipyard
+  shuttlePath: /Maps/_NF/Shuttles/liquidator.yml
+  guidebookPage: ShipyardLiquidator
+  class:
+  - Salvage
+  - Cargo
+  engine:
+  - Uranium
+
+- type: gameMap
+  id: Liquidator
+  mapName: 'Liquidator'
+  mapPath: /Maps/_NF/Shuttles/liquidator.yml
+  minPlayers: 0
+  stations:
+    Liquidator:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Liquidator {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

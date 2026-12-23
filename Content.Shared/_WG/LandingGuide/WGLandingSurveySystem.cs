@@ -1,0 +1,238 @@
+using System.Numerics;
+using Content.Shared._CE.ZLevels.Core.Components;
+using Content.Shared._CE.ZLevels.Core.EntitySystems;
+using Content.Shared._WG.Caverns;
+using Content.Shared._WG.PlanetCities; // LuaM
+using Content.Shared._WG.Planets;
+using Content.Shared.Doors.Components;
+using Content.Shared.Mining.Components;
+using Content.Shared.Physics;
+using Content.Shared.Shuttles.Components;
+using Content.Shared.Tag;
+using Robust.Shared.Map;
+using Robust.Shared.Map.Components;
+using Robust.Shared.Physics;
+using Robust.Shared.Prototypes;
+
+namespace Content.Shared._WG.LandingGuide;
+
+/// <summary>
+/// Reads the ground under a hull flying a planet's air the way a gentle set-down does. The server's set-down refusal
+/// and the pilot's landing guide both ask this, so the guide shows exactly what would hold a hull off.
+/// </summary>
+public sealed partial class WGLandingSurveySystem : EntitySystem
+{
+    [Dependency] private SharedMapSystem _map = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private CESharedZLevelsSystem _zLevels = default!;
+    [Dependency] private TagSystem _tags = default!;
+
+    private static readonly ProtoId<TagPrototype> WallTag = "Wall";
+    private static readonly ProtoId<TagPrototype> WindowTag = "Window";
+    private static readonly ProtoId<TagPrototype> DiagonalTag = "Diagonal";
+
+    /// <summary>Half the side, in tiles, of the box round an obstacle that counts as under a hull: just inside its own tile.</summary>
+    public const float ObstacleHalfExtent = 0.45f;
+
+    private EntityQuery<DoorComponent> _doorQuery;
+    private EntityQuery<FTLSmashImmuneComponent> _immuneQuery;
+    private EntityQuery<FixturesComponent> _fixturesQuery;
+    private EntityQuery<MapGridComponent> _gridQuery;
+    private List<Entity<MapGridComponent>> _otherGrids = new();
+
+    public override void Initialize()
+    {
+        base.Initialize();
+        _doorQuery = GetEntityQuery<DoorComponent>();
+        _immuneQuery = GetEntityQuery<FTLSmashImmuneComponent>();
+        _fixturesQuery = GetEntityQuery<FixturesComponent>();
+        _gridQuery = GetEntityQuery<MapGridComponent>();
+    }
+
+    /// <summary>Whether any of an entity's fixtures is hard and impassable: what a hull can't rest on.</summary>
+    public static bool IsSolid(FixturesComponent fixtures)
+    {
+        foreach (var fixture in fixtures.Fixtures.Values)
+        {
+            if (fixture.Hard && (fixture.CollisionLayer & (int) CollisionGroup.Impassable) != 0)
+                return true;
+        }
+
+        return false;
+    }
+
+    /// <summary>
+    /// Whether a solid thing is one a landing hull flattens, as an FTL arrival does: trees, rocks and rock walls,
+    /// furniture, machines, tables and grilles. Built walls, windows, doors and what is immune to the smash are not.
+    /// </summary>
+    public bool IsCrushable(EntityUid uid)
+    {
+        return !_immuneQuery.HasComp(uid) && !_doorQuery.HasComp(uid)
+               && (HasComp<MiningScannerViewableComponent>(uid) || !_tags.HasAnyTag(uid, WallTag, WindowTag, DiagonalTag));
+    }
+
+    /// <summary>Whether an entity is still there, solid and not something a landing hull crushes: it holds a hull off.</summary>
+    public bool IsBlockingObstacle(EntityUid uid)
+    {
+        return !TerminatingOrDeleted(uid) && _fixturesQuery.TryComp(uid, out var fixtures) && IsSolid(fixtures)
+               && !IsCrushable(uid);
+    }
+
+    /// <summary>Whether a map is a planet's ground layer.</summary>
+    public bool IsGroundLayer(EntityUid map)
+    {
+        return HasComp<CEZGroundLayerComponent>(map) || TryComp<CEZMapComponent>(map, out var zMap) && zMap.Depth == 0;
+    }
+
+    /// <summary>
+    /// The ground a hull would set down on while it flies a planet's air: on an air layer, or in the gap between two
+    /// layers above the ground. False in space, in orbit, on the ground and below it.
+    /// </summary>
+    public bool TryGetLandingGround(EntityUid hull, out EntityUid ground)
+    {
+        ground = EntityUid.Invalid;
+
+        if (Transform(hull).MapUid is not { } map)
+            return false;
+
+        var level = map;
+        if (TryComp<CEZTransitMapComponent>(map, out var transit))
+        {
+            if (transit.LowerMap is not { } lower)
+                return false;
+            level = lower;
+        }
+        else if (IsGroundUnder(hull, map)) // LuaM: on a city floor as on the ground, the hull has landed
+        {
+            return false;
+        }
+
+        if (!HasComp<WGPlanetLayerComponent>(level) || HasComp<WGOrbitLayerComponent>(level)
+            || HasComp<WGCavernLayerComponent>(level))
+            return false;
+
+        for (var i = 0; i <= CESharedZLevelsSystem.MaxZLevelsBelowRendering; i++)
+        {
+            if (IsGroundUnder(hull, level)) // LuaM: the first layer with ground under the hull
+            {
+                ground = level;
+                return _gridQuery.HasComp(level);
+            }
+
+            if (!_zLevels.TryMapOffset(level, -1, out var below))
+                return false;
+
+            level = below;
+        }
+
+        return false;
+    }
+
+    // LuaM-start
+    /// <summary>
+    /// Whether a hull has ground under it on a map: the planet's ground layer, or a layer a city's floor was merged into
+    /// with that floor holding the hull up (<see cref="CityFloorHolds"/>). A hull settles on either the same way.
+    /// </summary>
+    public bool IsGroundUnder(EntityUid hull, EntityUid map)
+    {
+        if (IsGroundLayer(map))
+            return true;
+
+        return HasComp<WGPlanetCityGridComponent>(map) && CityFloorHolds(hull, map);
+    }
+
+    /// <summary>
+    /// Whether a city floor lies under the hull's own deck: a floor tile under any of the hull's tiles holds it up and
+    /// keeps it from sinking or climbing through. The hull's bounding box is not enough there, unlike on the ground,
+    /// which has no edge: a turned hull's box reaches well past its deck, and a corner of a neighbouring roof inside it
+    /// held the hull in the air over the street. Only the floor inside the box is walked, so open air costs nothing.
+    /// </summary>
+    public bool CityFloorHolds(EntityUid hull, EntityUid map)
+    {
+        if (!_gridQuery.TryComp(map, out var mapGrid) || !_gridQuery.TryComp(hull, out var hullGrid))
+            return false;
+
+        var box = _transform.GetWorldMatrix(hull).TransformBox(hullGrid.LocalAABB);
+        var floors = _map.GetTilesIntersecting(map, mapGrid, box);
+        foreach (var floor in floors)
+        {
+            var centre = _map.GridTileToWorldPos(map, mapGrid, floor.GridIndices);
+            if (_map.TryGetTileRef(hull, hullGrid, _map.WorldToTile(hull, hullGrid, centre), out var deck) && !deck.Tile.IsEmpty)
+                return true;
+        }
+
+        return false;
+    }
+    // LuaM-end
+
+    /// <summary>Whether anything hard and anchored on the ground stands under one of the hull's real tiles.</summary>
+    public bool ObstacleUnder(Entity<MapGridComponent> hull, Entity<MapGridComponent> ground)
+    {
+        var bounds = _transform.GetWorldMatrix(hull).TransformBox(hull.Comp.LocalAABB);
+        foreach (var obstacle in _map.GetAnchoredEntities(ground, ground.Comp, new Box2Rotated(bounds, Angle.Zero)))
+        {
+            if (!IsBlockingObstacle(obstacle))
+                continue;
+
+            if (UnderHull(hull, _transform.GetWorldPosition(obstacle), ground.Comp.TileSize))
+                return true;
+        }
+
+        return false;
+    }
+
+    /// <summary>
+    /// The ground tiles under a hull's real tiles: every tile an obstacle anchored on would hold the hull off from,
+    /// found the way <see cref="ObstacleUnder"/> looks, so the two always agree.
+    /// </summary>
+    public void GetFootprint(Entity<MapGridComponent> hull, Entity<MapGridComponent> ground, HashSet<Vector2i> footprint)
+    {
+        footprint.Clear();
+
+        var bounds = _transform.GetWorldMatrix(hull).TransformBox(hull.Comp.LocalAABB);
+        var tiles = _map.GetTilesIntersecting(ground, ground.Comp, new Box2Rotated(bounds, Angle.Zero), ignoreEmpty: false);
+        foreach (var tile in tiles)
+        {
+            if (UnderHull(hull, _map.GridTileToWorldPos(ground, ground.Comp, tile.GridIndices), ground.Comp.TileSize))
+                footprint.Add(tile.GridIndices);
+        }
+    }
+
+    /// <summary>What one ground tile holds for a hull setting down on it.</summary>
+    public WGLandingTile Classify(Entity<MapGridComponent> ground, Vector2i index)
+    {
+        var centre = _map.GridTileToWorldPos(ground, ground.Comp, index);
+        var half = new Vector2(ground.Comp.TileSize * ObstacleHalfExtent);
+
+        _otherGrids.Clear();
+        _map.FindGridsIntersecting(ground, new Box2(centre - half, centre + half), ref _otherGrids, approx: false,
+            includeMap: false);
+        if (_otherGrids.Count > 0)
+            return WGLandingTile.Grid;
+
+        var anchored = _map.GetAnchoredEntities(ground, ground.Comp, index);
+        foreach (var uid in anchored)
+        {
+            if (IsBlockingObstacle(uid))
+                return WGLandingTile.Blocked;
+        }
+
+        if (!_map.TryGetTileRef(ground, ground.Comp, index, out var tile) || tile.Tile.IsEmpty)
+            return WGLandingTile.NoGround;
+
+        return WGLandingTile.Clear;
+    }
+
+    /// <summary>Whether the obstacle box round a point on the ground reaches one of the hull's real tiles.</summary>
+    private bool UnderHull(Entity<MapGridComponent> hull, Vector2 position, float groundTileSize)
+    {
+        var half = new Vector2(groundTileSize * ObstacleHalfExtent);
+        foreach (var tile in _map.GetTilesIntersecting(hull, hull.Comp, new Box2(position - half, position + half)))
+        {
+            if (!tile.Tile.IsEmpty)
+                return true;
+        }
+
+        return false;
+    }
+}

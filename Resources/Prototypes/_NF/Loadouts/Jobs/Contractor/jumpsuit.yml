@@ -1,0 +1,2200 @@
+# groupBy: "UniformJumpsuits", "UniformJumpskirts", "ColorJumpsuits", "ColorJumpskirts", "CasualJumpsuits",
+# "CasualJumpskirts", "dresses", "militaryJumpsuit", "punkJumpsuit", "FormalJumpsuits", "FormalJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitAtmos
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitAtmos
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtAtmos
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtAtmos
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitBartender
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitBartender
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtBartender
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtBartender
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitCargo
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCargo
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtCargo
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtCargo
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitSalvageSpecialist
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSalvageSpecialist
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitChef
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitChef
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtChef
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtChef
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitEngineering
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitEngineering
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtEngineering
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtEngineering
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitHydroponics
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHydroponics
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtHydroponics
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtHydroponics
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMedicalDoctor
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMedicalDoctor
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtMedicalDoctor
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtMedicalDoctor
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitScientist
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitScientist
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtScientist
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtScientist
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorGrey
+  price: 0
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorGrey
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorGrey
+  price: 0
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorGrey
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorWhite
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorWhite
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorWhite
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorWhite
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorBlack
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorBlack
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorBlack
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorBlack
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorBlue
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorBlue
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorBlue
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorBlue
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorYellow
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorYellow
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorYellow
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorYellow
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorGreen
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorGreen
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorGreen
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorGreen
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorOrange
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorOrange
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorOrange
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorOrange
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorRed
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorRed
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorRed
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorRed
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorMaroon
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorMaroon
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorMaroon
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorMaroon
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorPurple
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorPurple
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorPurple
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorPurple
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorLightBrown
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorLightBrown
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorLightBrown
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorLightBrown
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorBrown
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorBrown
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorBrown
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorBrown
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorPink
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorPink
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorPink
+  price: 200
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorPink
+  groupBy: "ColorJumpskirts"
+
+#T1
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorDarkBlue
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorDarkBlue
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorDarkBlue
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorDarkBlue
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorDarkGreen
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorDarkGreen
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorDarkGreen
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorDarkGreen
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitColorTeal
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitColorTeal
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorTeal
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorTeal
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformColorRainbow
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformColorRainbow
+  groupBy: "ColorJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtColorRainbow
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtColorRainbow
+  groupBy: "ColorJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitHawaiBlack
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHawaiBlack
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitHawaiBlue
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHawaiBlue
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitHawaiRed
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHawaiRed
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitHawaiYellow
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitHawaiYellow
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitFlannel
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitFlannel
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitCasualBlue
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCasualBlue
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtCasualBlue
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtCasualBlue
+  groupBy: "CasualJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitCasualPurple
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCasualPurple
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtCasualPurple
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtCasualPurple
+  groupBy: "CasualJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitCasualRed
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCasualRed
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtCasualRed
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtCasualRed
+  groupBy: "CasualJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMNKUnderGarment
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKUnderGarment
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMNKGymBra
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKGymBra
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMNKBlackOveralls
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKBlackOveralls
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMNKTracksuitBlack
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKTracksuitBlack
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitBartenderPurple
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitBartenderPurple
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitEngineeringHazard
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitEngineeringHazard
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitAtmosCasual
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitAtmosCasual
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformOveralls
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformOveralls
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitChaplain
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitChaplain
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtChaplain
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtChaplain
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitCurator
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCurator
+  groupBy: "FormalJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtCurator
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtCurator
+  groupBy: "FormalJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitLibrarian
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitLibrarian
+  groupBy: "FormalJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtLibrarian
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtLibrarian
+  groupBy: "FormalJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitReporter
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitReporter
+  groupBy: "FormalJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitBH
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitBH
+  groupBy: "FormalJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtBH
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtBH
+  groupBy: "FormalJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitBHGrey
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitBHGrey
+  groupBy: "FormalJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtBHGrey
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtBHGrey
+  groupBy: "FormalJumpskirts"
+
+- type: loadout
+  id: ContractorUniformScrubsColorGreen
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: UniformScrubsColorGreen
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorUniformScrubsColorBlue
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: UniformScrubsColorBlue
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorUniformScrubsColorPurple
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: UniformScrubsColorPurple
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitParamedic
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitParamedic
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtParamedic
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtParamedic
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitVirology
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitVirology
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtVirology
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtVirology
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitChemistry
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitChemistry
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtChemistry
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtChemistry
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitGenetics
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitGenetics
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtGenetics
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtGenetics
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitPsychologist
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitPsychologist
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtPsychologist
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtPsychologist
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitScientistFormal
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitScientistFormal
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitRoboticist
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitRoboticist
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtRoboticist
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtRoboticist
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtMNKOfficeSkirt
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKOfficeSkirt
+  groupBy: "FormalJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitLawyerBlue
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitLawyerBlue
+  groupBy: "FormalJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtLawyerBlue
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtLawyerBlue
+  groupBy: "FormalJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitLawyerPurple
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitLawyerPurple
+  groupBy: "FormalJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtLawyerPurple
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtLawyerPurple
+  groupBy: "FormalJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitLawyerRed
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitLawyerRed
+  groupBy: "FormalJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtLawyerRed
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtLawyerRed
+  groupBy: "FormalJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitLawyerBlack
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitLawyerBlack
+  groupBy: "FormalJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtLawyerBlack
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtLawyerBlack
+  groupBy: "FormalJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitLawyerGood
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitLawyerGood
+  groupBy: "FormalJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtLawyerGood
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtLawyerGood
+  groupBy: "FormalJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtBlackElegantDress
+  name: черное элегантное платье
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtBlackElegantDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtRedElegantDress
+  name: красное элегантное платье
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtRedElegantDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtGreenElegantDress
+  name: зеленое элегантное платье
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtGreenElegantDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtBlueElegantDress
+  name: синее элегантное платье
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtBlueElegantDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtPurpleElegantDress
+  name: фиолетовое элегантное платье
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtPurpleElegantDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtCyanStripedDress
+  name: голубое полосатое платье
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtCyanStripedDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtRedStripedDress
+  name: красное полосатое платье
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtRedStripedDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtGreenStripedDress
+  name: зеленое полосатое платье
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtGreenStripedDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtPinkStripedDress
+  name: розовое полосатое платье
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtPinkStripedDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtOrangeStripedDress
+  name: оранжевое полосатое платье
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtOrangeStripedDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtPurpleTurtleneckDress
+  name: фиолетовое платье с высоким воротником
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtPurpleTurtleneckDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtRedTurtleneckDress
+  name: красное платье с высоким воротником
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtRedTurtleneckDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtGreenTurtleneckDress
+  name: зеленое платье с высоким воротником
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtGreenTurtleneckDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtBlueTurtleneckDress
+  name: синее платье с высоким воротником
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtBlueTurtleneckDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtYellowTurtleneckDress
+  name: желтое платье с высоким воротником
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtYellowTurtleneckDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtYellowOldDress
+  name: желтое старое платье
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtYellowOldDress
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtMNKDressBlack
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKDressBlack
+  groupBy: "dresses"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtMNKBlackShoulder
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformMNKBlackShoulder
+  groupBy: "dresses"
+
+# Punk stuff
+- type: loadout
+  id: ContractorClothingUniformRandomPunkCroptop
+  name: укороченный комбинезон в стиле панк (случайный)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformRandomPunkCroptop
+  groupBy: "punkJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformRandomPunkTanktop
+  name: комбинезон в стиле панк (случайный)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformRandomPunkTanktop
+  groupBy: "punkJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformRandomPunkCroptopShorts
+  name: кроп-топ в стиле панк с шортами (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformRandomPunkCroptopShorts
+  groupBy: "punkJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformRandomPunkTanktopShorts
+  name: панк-майка с шортами (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformRandomPunkTanktopShorts
+  groupBy: "punkJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformRandomPunkPantsOnly
+  name: панк-штаны (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformRandomPunkPantsOnly
+  groupBy: "punkJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformRandomPunkShortsOnly
+  name: панк-шорты (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformRandomPunkShortsOnly
+  groupBy: "punkJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformRandomArmlessNoSkirt
+  name: комбинезон без рукавов (случайный)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformRandomArmlessNoSkirt
+  groupBy: "colorfulJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformRandomArmless
+  name: красочный топ без рукавов и брюки (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformRandomArmless
+  groupBy: "colorfulJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformRandomStandard
+  name: разноцветный топ и брюки (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformRandomStandard
+  groupBy: "colorfulJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformRandomShorts
+  name: разноцветные штаны (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformRandomShorts
+  groupBy: "colorfulJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformRandomShirt
+  name: топ и брюки с ярким рисунком (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingUniformRandomShirt
+  groupBy: "colorfulJumpsuit"
+
+- type: loadout
+  id: ContractorClothingSkirtUniformRandomArmless
+  name: красочный топ без рукавов и юбка (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingSkirtUniformRandomArmless
+  groupBy: "colorfulJumpsuit"
+
+- type: loadout
+  id: ContractorClothingSkirtUniformRandomStandard
+  name: разноцветный топ и юбка (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingSkirtUniformRandomStandard
+  groupBy: "colorfulJumpsuit"
+
+- type: loadout
+  id: ContractorClothingSkirtUniformRandomBra
+  name: разноцветный бюстгальтер и юбка (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingSkirtUniformRandomBra
+  groupBy: "colorfulJumpsuit"
+
+- type: loadout
+  id: ContractorClothingSkirtUniformRandomShorts
+  name: разноцветная юбка (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingSkirtUniformRandomShorts
+  groupBy: "colorfulJumpsuit"
+
+- type: loadout
+  id: ContractorClothingSkirtUniformRandomShirt
+  name: топ и юбка с ярким рисунком (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 500
+  equipment:
+    jumpsuit: ClothingSkirtUniformRandomShirt
+  groupBy: "colorfulJumpsuit"
+
+#T2 Head and Senior drip, theater and elite service drip
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMonasticRobeDark
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMonasticRobeDark
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMonasticRobeLight
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMonasticRobeLight
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitChaplainPilgrimVest
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitChaplainPilgrimVest
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitQMTurtleneck
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitQMTurtleneck
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtQMTurtleneck
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtQMTurtleneck
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitSeniorPhysician
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSeniorPhysician
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtSeniorPhysician
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtSeniorPhysician
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitCMO
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCMO
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtCMO
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtCMO
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformTurtleneckCMO
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCMOTurtle
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformTurtleskirtCMO
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtCMOTurtle
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitSeniorResearcher
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSeniorResearcher
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtSeniorResearcher
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtSeniorResearcher
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitResearchDirector
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitResearchDirector
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtResearchDirector
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtResearchDirector
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitSeniorEngineer
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSeniorEngineer
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtSeniorEngineer
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtSeniorEngineer
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitChiefEngineer
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitChiefEngineer
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtChiefEngineer
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtChiefEngineer
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitChiefEngineerTurtle
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitChiefEngineerTurtle
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtChiefEngineerTurtle
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtChiefEngineerTurtle
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitJester
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitJester
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitJesterAlt
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitJesterAlt
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitKilt
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitKilt
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitDameDane
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitDameDane
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitKimono
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitKimono
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingKimonoPink
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingKimonoPink
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingKimonoBlue
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingKimonoBlue
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingKimonoPurple
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingKimonoPurple
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingKimonoSky
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingKimonoSky
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingKimonoGreen
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingKimonoGreen
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingKimonoCallestia
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingKimonoCallestia
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingKimonoAutumnal
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingKimonoAutumnal
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingKimonoScales
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingKimonoScales
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingKimonoFineprint
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingKimonoFineprint
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingKimonoSunflower
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingKimonoSunflower
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitGladiator
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitGladiator
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtPerformer
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtPerformer
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtJanimaid
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtJanimaid
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitSafari
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSafari
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorUniformShortsRed
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: UniformShortsRed
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorUniformShortsRedWithTop
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: UniformShortsRedWithTop
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitClown
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitClown
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtClown
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtClown
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMime
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMime
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtMime
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtMime
+  groupBy: "CasualJumpskirts"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitTshirtJeans
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitTshirtJeans
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitTshirtJeansGray
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitTshirtJeansGray
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitTshirtJeansPeach
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitTshirtJeansPeach
+  groupBy: "CasualJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitCaptain
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCaptain
+  groupBy: "FormalJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtCaptain
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 1000
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtCaptain
+  groupBy: "FormalJumpskirts"
+
+# T3
+- type: loadout
+  id: ContractorClothingUniformJumpsuitCapFormal
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1500
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCapFormal
+  groupBy: "FormalJumpsuits"
+
+- type: loadout
+  id: ContractorClothingUniformJumpskirtCapFormalDress
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1500
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtCapFormalDress
+  groupBy: "FormalJumpskirts"
+
+# T3 "Military"
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryContractor
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 675
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryContractor
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryContractorTac
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 675
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryContractorTac
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryCaptain
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryCaptain
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryAtmospherics
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryAtmospherics
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryEngineering
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryEngineering
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryEngineeringChief
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryEngineeringChief
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitarySalvageSpecialist
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitarySalvageSpecialist
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryCargo
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryCargo
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryQM
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryQM
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryParamedic
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryParamedic
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryMedicalDoctor
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryMedicalDoctor
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryChemistry
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryChemistry
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryVirology
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryVirology
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryGenetics
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryGenetics
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryCMO
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryCMO
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryScientist
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryScientist
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryResearchDirector
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryResearchDirector
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryService
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryService
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryHydroponics
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryHydroponics
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorGrey
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorGrey
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorBlack
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorBlack
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorBlue
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorBlue
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorDarkBlue
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorDarkBlue
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorTeal
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorTeal
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorGreen
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorGreen
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorDarkGreen
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorDarkGreen
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorOrange
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorOrange
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorPink
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorPink
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorRed
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorRed
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorYellow
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorYellow
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorPurple
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorPurple
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorLightBrown
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorLightBrown
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorBrown
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorBrown
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: ContractorClothingUniformJumpsuitMilitaryColorMaroon
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryColorMaroon
+  groupBy: "militaryJumpsuit"

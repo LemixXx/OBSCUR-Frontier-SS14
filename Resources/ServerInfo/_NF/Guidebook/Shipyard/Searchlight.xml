@@ -1,0 +1,35 @@
+<Document>
+  # ПРОЖЕКТОР-КЛАСС EMS SHUTTLE
+  <Box>
+  <GuideEntityEmbed Entity="NFPosterContrabandLvhiSpace" Caption=""/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapSearchlight" Caption=""/>
+  </Box>
+
+  [color=#a4885c]Размер корабля:[/color] Маленький
+
+	[color=#a4885c]Рекомендуемый экипаж:[/color] 2+
+
+	[color=#a4885c]Тип генератора энергии:[/color] Уран
+
+	[color=#a4885c]Экспедиции:[/color] Нет
+
+	[color=#a4885c]Консоль IFF:[/color] Нет
+
+  «Хороший небольшой шаттл для оказания медицинской помощи по всему сектору. Произведен компанией Langstad-Voigt Heavy Industries».
+
+  # Советы по использованию шаттлов LVHI Searchlight
+  - Оптимальная [bold]Заданная мощность[/bold] (кВт) для генераторного агрегата составляет [color=#a4885c]24 [bold]кВт[/bold][/color]. Если вы добавили дополнительные машины, проверьте шаттл [bold]Бюро БТР[/bold], чтобы отслеживать потребляемую мощность шаттла и соответствующим образом отрегулировать [bold]Заданную мощность[/bold] генератора. Более общую информацию об электросети и других системах жизнеобеспечения см. в статьях справочника [textlink="Power" link="Power"] и [textlink="Preflight Checklist" link="PreflightChecklist"/].
+  - По всему шаттлу можно найти ряд кнопок: кнопка с желто-черной рамкой управляет ставнями окон; кнопка с серой рамкой включает подруливающие устройства и гироскоп (находится в Инженерном отсеке); кнопка с красно-черной рамкой управляет доступом в открытый космос.
+  <Box>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="EVA Access"/>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Shutters"/>
+  <GuideEntityEmbed Entity="ButtonFrameGrey" Caption="Toggle Thrusters"/>
+  </Box>
+  - Основы медицинской помощи см. [textlink="Medical Doctor" link="Medical Doctor"].
+  - Основы химического смешивания см. в [textlink="Chemist" link="Chemist"] и [textlink="List of Chemicals" link="Chemicals"].
+  - Основы [bold]пилотирования шаттла[/bold] см. в [textlink="Piloting" link="Piloting"] и [textlink="Sector Topology" link="SectorTopology"/].
+  - Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или повышать в должности членов экипажа по своему желанию. Для получения дополнительной информации см. [textlink="Hiring" link="Hiring"].
+
+</Document>

@@ -1,0 +1,9 @@
+hud-editor3-tab-jobs = Jobs
+hud-editor3-tab-skills = Skills
+hud-editor3-search-hair = Search hairstyle…
+hud-editor3-hair-color = Hair color
+hud-editor3-beard-color = Beard color
+hud-editor3-summary-jobs = Jobs and loadout
+hud-editor3-skills-remaining = Points left: {$remaining} · spent: {$spent} of {$budget}
+hud-editor3-skills-hint = Skills cost points: positive traits spend points, negative ones refund them. Starting balance — 7 points.
+hud-editor3-savepanel-name = Character: {$name}

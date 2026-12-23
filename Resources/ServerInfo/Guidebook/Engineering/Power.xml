@@ -1,0 +1,32 @@
+<Document>
+  # Электроснабжение
+  Электричество — [color=#a4885c]кровеносная система[/color] станции.
+  Без него всё быстро скатится в хаос. Инженеры отвечают за поддержание энергосети: генерацию, распределение и стабильное питание отделов.
+
+  <Box>
+    <GuideEntityEmbed Entity="SingularityGenerator" Caption=""/>
+    <GuideEntityEmbed Entity="TeslaGenerator" Caption=""/>
+    <GuideEntityEmbed Entity="AmeController" Caption=""/>
+    <GuideEntityEmbed Entity="SMESBasic" Caption=""/>
+    <GuideEntityEmbed Entity="SubstationBasic" Caption=""/>
+    <GuideEntityEmbed Entity="APCBasic" Caption=""/>
+  </Box>
+
+  В SS14 у энергосистемы много аспектов — как симуляции, так и геймплея инженерии. Важно помнить:
+  - [textlink="Генераторы" link="Generators"] имеют уровни: чем ниже уровень, тем проще запустить, но тем хуже долгосрочная устойчивость. Высокоуровневые сложнее в запуске, но [color=#a4885c]стабильнее[/color].
+  - Существуют [textlink="сети напряжений" link="VoltageNetworks"], распределяющие мощность по станции. Машины понижают напряжение ступенчато для питания оборудования.
+  - У [textlink="генераторов" link="Generators"] есть [textlink="раскачивание" link="Ramping"] — нужно время, чтобы выйти на требуемую нагрузку.
+
+  ## Старт смены
+  В начале смены станция живёт только на [textlink="батареях" link="PowerStorage"].
+  Этого хватит на [color=orange]5–10 минут[/color] в зависимости от потребления.
+
+  Чтобы продлить время, запустите [textlink="антивещественный двигатель" link="AME"] ([textlink="AME" link="AME"]).
+  Это значительно увеличит «дыхание» батарей и даст вам время подготовить генераторы [textlink="высшего уровня" link="Generators"].
+  Дополнительно подключите [textlink="солнечные панели" link="SolarPanels"] — бесплатная энергия.
+
+  После запуска [textlink="AME" link="AME"] и [textlink="солнечных" link="SolarPanels"] вы получите приемлемую выработку.
+
+  Используйте это время, чтобы развернуть генераторы высокого уровня, вроде [textlink="сингулярного двигателя" link="SingularityEngine"], который способен покрыть потребности станции на всю смену.
+
+</Document>

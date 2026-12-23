@@ -1,0 +1,5 @@
+- type: loadout
+  id: LawyerClothingNeckLawyerbadge
+  equipment:
+    neck: ClothingNeckLawyerbadge
+  groupBy: "NeckMisc"

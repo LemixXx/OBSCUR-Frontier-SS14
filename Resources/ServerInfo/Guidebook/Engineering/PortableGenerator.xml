@@ -1,0 +1,46 @@
+<Document>
+  # Переносные генераторы
+
+  Линейка переносных генераторов "P.A.C.M.A.N." используется для аварийного или дополнительного питания ключевых комнат, зон и целых отделов.
+  Их легко развернуть и обслуживать; они выручают при отключениях электричества.
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N."/>
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N."/>
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="S.U.P.E.R.P.A.C.M.A.N."/>
+  </Box>
+
+  # Младшая модель
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N."/>
+    <GuideEntityEmbed Entity="WeldingFuelTank"/>
+  </Box>
+
+  J.R.P.A.C.M.A.N. часто встречается в тоннелях обслуживания и идеально подходит для экипажа: поставить при проблемах с питанием.
+  Отдача до [color=orange][protodata="PortableGeneratorJrPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] Вт[/color] хватит на одну-две комнаты - бесценно для меда или химии.
+
+  Развёртывание очень простое: закрепите над [color=green]LV[/color]-кабелем, залейте топливо для сварки и запустите.
+
+  В качестве топлива J.R.P.A.C.M.A.N. использует только сварочное горючее; его можно найти в баках по станции, чаще в техтоннелях.
+
+  # Старшие модели
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N."/>
+    <GuideEntityEmbed Entity="SheetPlasma"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption="S.U.P.E.R.P.A.C.M.A.N."/>
+    <GuideEntityEmbed Entity="SheetUranium"/>
+  </Box>
+
+  P.A.C.M.A.N. и S.U.P.E.R.P.A.C.M.A.N. предназначены для инженерии: крупные отключения, подстраховка при дефиците мощности, «подъём» больших [textlink="двигателей" link="SingularityTeslaEngine"], питание отделов.
+
+  S.U.P.E.R.P.A.C.M.A.N. даёт больше мощности (до [color=orange][protodata="PortableGeneratorSuperPacman" comp="FuelGenerator" member="MaxTargetPower" format="N0"/] Вт[/color]) и дольше держит максимум, но хуже масштабируется на низких нагрузках.
+
+  Подключаются напрямую к [color=yellow]MV[/color] или [color=orange]HV[/color] [textlink="кабелям питания" link="VoltageNetworks"] и умеют переключаться между ними.
+
+  Топливо: S.U.P.E.R.P.A.C.M.A.N - урановые листы; P.A.C.M.A.N - плазменные листы.
+</Document>

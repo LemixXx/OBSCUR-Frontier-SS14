@@ -1,0 +1,53 @@
+<Document>
+    # МЕДИЦИНСКИЙ ШАТЛОН ОРЕЛ-КЛАССА
+    <Box>
+      <GuideEntityEmbed Entity="ComputerCrewMonitoring" Caption="Crew Monitor"/>
+      <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption="Cryo Pods"/>
+      <GuideEntityEmbed Entity="EngineeringTechFab" Caption="EngineeringFab"/>
+      <GuideEntityEmbed Entity="MedicalTechFab" Caption="MedicalFab"/>
+      <GuideEntityEmbed Entity="ChemMaster" Caption="ChemMaster"/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="ShuttleMapEagle" Caption=""/>
+    </Box>
+
+    [color=#a4885c]Размер корабля:[/color] Средний
+
+    [color=#a4885c]Рекомендуемый экипаж:[/color] 2-4.
+
+    [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  # Краткое описание трансфера
+
+  «Инженерно-медицинское судно среднего размера. Ориентируясь на реагирование на бедствие шаттла, «Орел» оборудован всем необходимым для восстановления здоровья большинства членов экипажа и шаттлов».
+
+  # Функции корабля
+  ## Кнопки корабля
+  <Box>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Thrusters and Searchlight"/>
+  </Box>
+
+  # Медицинский
+
+  [textlink="Medicine" link="Medical Doctor"/]
+
+  [textlink="Chemistry" link="Chemist"/]
+
+  [textlink="Chemicals" link="Chemicals"/]
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+</Document>

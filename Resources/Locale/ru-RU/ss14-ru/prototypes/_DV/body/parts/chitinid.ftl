@@ -1,0 +1,23 @@
+# Russian localization. Portions adapted from Monolith-DS (AGPL 3.0) community translations; see LEGAL.md and ATTRIBUTION.txt.
+ent-PartChitinidBase = часть тела хитинида
+    .desc = Под жёстким хитином скрываются мягкие ткани.
+ent-TorsoChitinid = туловище хитинида
+    .desc = Прочные пластины защищают внутренние органы.
+ent-HeadChitinid = голова хитинида
+    .desc = По бокам рта выступают жвалы.
+ent-LeftArmChitinid = левая рука хитинида
+    .desc = Левая рука хитинида от плеча до запястья.
+ent-RightArmChitinid = правая рука хитинида
+    .desc = Правая рука хитинида от плеча до запястья.
+ent-LeftHandChitinid = левая кисть хитинида
+    .desc = Левая кисть хитинида. На ладони видны складки у основания пальцев.
+ent-RightHandChitinid = правая кисть хитинида
+    .desc = Правая кисть хитинида. На ладони видны складки у основания пальцев.
+ent-LeftLegChitinid = левая нога хитинида
+    .desc = Левая нога хитинида от бедра до щиколотки.
+ent-RightLegChitinid = правая нога хитинида
+    .desc = Правая нога хитинида от бедра до щиколотки.
+ent-LeftFootChitinid = левая стопа хитинида
+    .desc = Левая стопа хитинида. На подошве заметны следы нагрузки.
+ent-RightFootChitinid = правая стопа хитинида
+    .desc = Правая стопа хитинида. На подошве заметны следы нагрузки.

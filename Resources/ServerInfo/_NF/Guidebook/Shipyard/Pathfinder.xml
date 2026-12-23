@@ -1,0 +1,37 @@
+<Document>
+  # Экспедиционный шаттл класса «Следопыт»
+  <Box>
+  <GuideEntityEmbed Entity="ClothingMaskGasExplorer"/>
+  <GuideEntityEmbed Entity="MechEmuCargo"/>
+  <GuideEntityEmbed Entity="CrateStorageRack"/>
+  <GuideEntityEmbed Entity="MobRandomCargoCorpse"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapPathfinder" Caption=""/>
+  </Box>
+    [color=#a4885c]Размер корабля:[/color] Средний
+
+	[color=#a4885c]Рекомендуемый экипаж:[/color] 2-4.
+
+	[color=#a4885c]Тип генератора энергии:[/color] AME
+
+	[color=#a4885c]Экспедиции:[/color] Да
+
+	[color=#a4885c]Консоль IFF:[/color] Нет
+
+  «Когда-то это разведывательный корабль, служивший в экспедиционных силах морской пехоты Нанотрасен, теперь списанный и отремонтированный, способный к экспедициям корабль может стать вашим!»
+
+  # Советы по эксплуатации шаттлов KC Pathfinder
+  - Оптимальная [bold]Заданная мощность[/bold] (кВт) для генераторного агрегата составляет [color=#a4885c]27 [bold]кВт[/bold][/color]. Если вы добавили дополнительные машины, проверьте шаттл [bold]Бюро БТР[/bold], чтобы отслеживать потребляемую мощность шаттла и соответствующим образом отрегулировать [bold]Заданную мощность[/bold] генератора. Более общую информацию об электросети и других системах жизнеобеспечения см. в статьях справочника [textlink="Power" link="Power"] и [textlink="Preflight Checklist" link="PreflightChecklist"/].
+  - В кабине есть две кнопки: та, что в желто-черной рамке, управляет оконными ставнями, включая все жалюзи по всему шаттлу, за исключением тех, что в общежитиях и над внешними шлюзами у доков. Кнопка в серой рамке управляет подруливающими устройствами.
+  <Box>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="EVA Access"/>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Shutters"/>
+  <GuideEntityEmbed Entity="ButtonFrameGrey" Caption="Power Down Thrusters"/>
+  </Box>
+  - Основы [bold]пилотирования шаттла[/bold] см. в [textlink="Piloting" link="Piloting"] и [textlink="Sector Topology" link="SectorTopology"/].
+  - Основы [bold]перевозки грузов[/bold] см. в [textlink="Cargo Hauling" link="CargoHauling"].
+  - Основы [bold]экспедиционного дайвинга[/bold] см. в [textlink="Expeditions" link="Expeditions"].
+  - Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или повышать в должности членов экипажа по своему желанию. Для получения дополнительной информации см. [textlink="Hiring" link="Hiring"].
+
+</Document>

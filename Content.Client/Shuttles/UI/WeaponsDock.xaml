@@ -1,0 +1,69 @@
+<controls:PanelContainer xmlns="https://spacestation14.io"
+                         xmlns:controls="https://spacestation14.io"
+                         xmlns:ui="clr-namespace:Content.Client.Shuttles.UI"
+                         xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+                         xmlns:shields="clr-namespace:Content.Client._Crescent.ShipShields.UI"
+                         HorizontalExpand="True"
+                         MinHeight="150"
+                         Margin="0 4 0 0">
+    <controls:PanelContainer.PanelOverride>
+        <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+    </controls:PanelContainer.PanelOverride>
+    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="10 8">
+        <!-- Left: title, shield, selection tools -->
+        <controls:BoxContainer Orientation="Vertical" MinWidth="244" Margin="0 0 10 0">
+            <controls:Label Name="DockTitleLabel"
+                            Text="{controls:Loc 'shuttle-console-v2-weapons-title'}"
+                            FontColorOverride="#FFBE55"/>
+            <controls:Label Name="DockFireControlLabel"
+                            Text="{controls:Loc 'shuttle-console-v2-weapons-fire-control'}"
+                            FontColorOverride="#52E0CF"
+                            Margin="0 0 0 4"/>
+            <controls:BoxContainer Name="DockShieldBox" Orientation="Vertical" HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:Label Name="DockShieldTitle" Text="{controls:Loc 'shuttle-console-v2-shield'}" FontColorOverride="#8098A8"/>
+                <shields:ShipShieldBar Name="DockShieldBar" HorizontalExpand="True" MinHeight="16"/>
+            </controls:BoxContainer>
+            <!-- Fix3: selection tools get readable widths (no squeezed/clipped buttons). -->
+            <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+                <controls:Button Name="DockSelectAllButton"
+                                 Text="{controls:Loc 'shuttle-console-v2-weapons-select-all'}"
+                                 TextAlign="Center" HorizontalExpand="True" MinWidth="104" MinHeight="28" Margin="0 0 4 0"/>
+                <controls:Button Name="DockUnselectAllButton"
+                                 Text="{controls:Loc 'shuttle-console-v2-weapons-select-none'}"
+                                 TextAlign="Center" HorizontalExpand="True" MinWidth="76" MinHeight="28" Margin="0 0 4 0"/>
+                <controls:Button Name="DockRefreshButton"
+                                 Text="{controls:Loc 'shuttle-console-v2-weapons-refresh'}"
+                                 TextAlign="Center" ToolTip="{controls:Loc 'shuttle-console-v2-weapons-refresh'}"
+                                 MinWidth="36" MinHeight="28" Margin="0"/>
+            </controls:BoxContainer>
+        </controls:BoxContainer>
+        <!-- Center: weapon groups + detailed list -->
+        <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="0 0 10 0">
+            <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:Button Name="DockBallisticButton"
+                                 Text="{controls:Loc 'shuttle-console-v2-weapons-group-ballistic'}"
+                                 TextAlign="Center" HorizontalExpand="True" ClipText="True" Margin="0 0 4 0"/>
+                <controls:Button Name="DockEnergyButton"
+                                 Text="{controls:Loc 'shuttle-console-v2-weapons-group-energy'}"
+                                 TextAlign="Center" HorizontalExpand="True" ClipText="True" Margin="0 0 4 0"/>
+                <controls:Button Name="DockMissileButton"
+                                 Text="{controls:Loc 'shuttle-console-v2-weapons-group-missiles'}"
+                                 TextAlign="Center" HorizontalExpand="True" ClipText="True" Margin="0"/>
+            </controls:BoxContainer>
+            <controls:Label Name="DockGroupsStatusLabel" FontColorOverride="#8098A8" ClipText="True" Margin="0 0 0 2"/>
+            <controls:ScrollContainer HScrollEnabled="False" VerticalExpand="True">
+                <controls:GridContainer Name="DockWeaponsBox" Columns="2" HorizontalExpand="True"/>
+            </controls:ScrollContainer>
+        </controls:BoxContainer>
+        <!-- Right: summary + hints -->
+        <controls:BoxContainer Orientation="Vertical" MinWidth="200" VerticalAlignment="Center">
+            <controls:Label Name="DockSummaryLabel" FontColorOverride="#E8F4F8" ClipText="True" HorizontalAlignment="Right"/>
+            <controls:Label Name="DockHintFireLabel"
+                            Text="{controls:Loc 'shuttle-console-v2-weapons-hint-fire'}"
+                            FontColorOverride="#8098A8" HorizontalAlignment="Right" ClipText="True" Margin="0 4 0 0"/>
+            <controls:Label Name="DockHintTargetLabel"
+                            Text="{controls:Loc 'shuttle-console-v2-weapons-hint-target'}"
+                            FontColorOverride="#526A78" HorizontalAlignment="Right" ClipText="True"/>
+        </controls:BoxContainer>
+    </controls:BoxContainer>
+</controls:PanelContainer>

@@ -1,0 +1,44 @@
+# Author Info
+# GitHub: SurfinNinja1
+# Discord: ???
+
+# Maintainer Info
+# GitHub: the-hivequeen
+# Discord: thehivequeen
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Loader
+  parent: BaseVessel
+  name: NC Loader
+  description: Компактное грузовое судно, предназначенное для перевозки грузов.
+  price: 21000 # 19614 0.05 20594
+  category: Small
+  group: Shipyard
+  shuttlePath: /Maps/_NF/Shuttles/loader.yml
+  guidebookPage: ShipyardLoader
+  class:
+  - Cargo
+  engine:
+  - Plasma
+
+- type: gameMap
+  id: Loader
+  mapName: 'NC Loader'
+  mapPath: /Maps/_NF/Shuttles/loader.yml
+  minPlayers: 0
+  stations:
+    Loader:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Loader {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

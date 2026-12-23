@@ -1,0 +1,9 @@
+hud-editor3-tab-jobs = Должности
+hud-editor3-tab-skills = Навыки
+hud-editor3-search-hair = Поиск причёски…
+hud-editor3-hair-color = Цвет волос
+hud-editor3-beard-color = Цвет бороды
+hud-editor3-summary-jobs = Должности и снаряжение
+hud-editor3-skills-remaining = Осталось баллов: {$remaining} · потрачено: {$spent} из {$budget}
+hud-editor3-skills-hint = Навыки за баллы: положительные тратят баллы, негативные возвращают. Стартовый баланс — 7 баллов.
+hud-editor3-savepanel-name = Персонаж: {$name}

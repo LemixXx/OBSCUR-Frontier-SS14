@@ -1,0 +1,41 @@
+- type: entity
+  id: ComputerShuttleParking
+  name: shuttle parking console
+  parent: [BaseStructureDisableToolUse, BaseStructureIndestructible, BaseComputer]
+  description: Used to park and retrieve purchased shuttles.
+  components:
+  - type: Sprite
+    sprite: _NF/Structures/Machines/computers.rsi
+    layers:
+    - map: ["computerLayerBody"]
+      state: computer
+    - map: ["computerLayerKeyboard"]
+      state: generic_keyboard
+    - map: ["computerLayerScreen"]
+      state: shipyard
+    - map: ["computerLayerKeys"]
+      state: telesci_key
+  - type: ShuttleParkingConsole
+    targetIdSlot:
+      name: id-card-console-target-id
+      ejectSound: /Audio/Machines/id_swipe.ogg
+      insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
+      ejectOnBreak: true
+      swap: true
+      whitelist:
+        components:
+        - IdCard
+  - type: ActivatableUI
+    singleUser: true
+    key: enum.ShuttleParkingConsoleUiKey.Parking
+  - type: UserInterface
+    interfaces:
+      enum.ShuttleParkingConsoleUiKey.Parking:
+        type: ShuttleParkingConsoleBoundUserInterface
+  - type: ItemSlots
+  - type: ContainerContainer
+    containers:
+      board: !type:Container
+      ParkingConsole-targetId: !type:ContainerSlot
+  - type: Computer
+    board: Null

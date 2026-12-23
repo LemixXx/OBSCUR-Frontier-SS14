@@ -1,0 +1,24 @@
+// Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+using Content.Shared.Humanoid;
+using Content.Shared.Humanoid.Prototypes;
+using Robust.Shared.Prototypes;
+using Robust.Shared.Serialization;
+
+namespace Content.Shared._LuaM.RpPanel.Requirements;
+
+[Serializable, NetSerializable]
+public sealed partial class SpeciesRequirement : InvertableRpRequirement
+{
+    [DataField(required: true)]
+    public HashSet<ProtoId<SpeciesPrototype>> Species = new();
+
+    public override bool IsAvailable(EntityUid uid, IEntityManager entityManager)
+    {
+        if (!entityManager.TryGetComponent<HumanoidAppearanceComponent>(uid, out var humanoid))
+            return false;
+
+        var hasSpecies = Species.Contains(humanoid.Species);
+
+        return Inverted ? !hasSpecies : hasSpecies;
+    }
+}

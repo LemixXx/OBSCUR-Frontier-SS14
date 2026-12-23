@@ -1,0 +1,132 @@
+# Ported from CrystalEdge
+- type: entity
+  id: CEWater
+  name: water
+  description: You're definitely going to get your feet wet.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: PlacementReplacement
+    key: floorTile
+  - type: Transform
+    anchored: true
+#  - type: FloorOccluder # LuaM
+  # LuaM-start
+  - type: FTLSmashImmune # LuaM
+  - type: LuaMWater
+    depth: 7
+    vehicleSpeedFactors:
+      Weak: 0.4
+      Light: 0.55
+      Medium: 0.7
+      Heavy: 0.85
+  # LuaM-end
+  - type: Clickable
+  - type: SyncSprite
+  # LuaM-start: CE water takes its shores from CE tiles, which our worlds don't have; it smooths its own corners instead
+  - type: Sprite
+    sprite: _WG/Resprites/Wizden/Tiles/TileEntities/liquid-water.rsi
+    drawdepth: Puddles
+    layers:
+    - state: full
+      visible: false
+  - type: IconSmooth
+    key: water
+    base: water
+  - type: Icon
+    sprite: _WG/Resprites/Wizden/Tiles/TileEntities/liquid-water.rsi
+    state: full
+#  - type: CEIconSmooth
+#    key: floorTile
+  # LuaM-end
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.5,-0.5,0.5,0.5"
+        layer:
+        - SlipLayer
+        mask:
+        - ItemMask
+        density: 1000
+        hard: false
+      # LuaM-start: | fishing
+      fishing:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.4
+        layer:
+        - ItemMask
+        mask:
+        - HighImpassable
+        density: 1000
+        hard: false
+      # LuaM-end
+  - type: SolutionContainerManager
+    solutions:
+      pool:
+        maxVol: 9999999
+        reagents:
+        - ReagentId: Water
+          Quantity: 9999999
+  # LuaM-start: WOLFGATE(Performance)
+  # - type: SolutionRegeneration
+  #   solution: pool
+  #   generated:
+  #     reagents:
+  #     - ReagentId: Water
+  #       Quantity: 100
+  # LuaM-end
+  - type: DrainableSolution
+    solution: pool
+  - type: StepTrigger
+    requiredTriggeredSpeed: 0
+    intersectRatio: 0.1
+    blacklist:
+      tags:
+      - Catwalk
+  - type: TileEntityEffect
+    effects:
+    - !type:ExtinguishReaction
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.5
+    sprintSpeedModifier: 0.5
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: FootstepWater
+      params:
+        volume: 8
+    priority: -1 # LuaM: catwalks, carpets and tables over the water are heard instead
+    barefoot: true # LuaM: splashes under bare feet too
+  - type: CESafeFalling
+  - type: WGFreezableWater # LuaM: lakes freeze in cold air, as the Mono water did
+  - type: AmbientSound
+    volume: 5
+    range: 4
+    sound:
+      path: /Audio/_CE/Ambience/water.ogg
+
+- type: entity
+  parent: CEWater
+  id: CEWaterMoving
+  suffix: Moving
+#  components:
+#  - type: Sprite # LuaM: same smoothed water as CEWater
+#    state: moving
+#    snapCardinals: false
+
+- type: entity
+  parent: CEWater
+  id: CEWaterCrocus
+  suffix: Crocus
+  components:
+  - type: SpeedModifierContacts
+    walkSpeedModifier: 0.2
+    sprintSpeedModifier: 0.2
+  - type: DamageContacts
+    damage:
+      types:
+        Asphyxiation: 5 # Dont leave me yo

@@ -1,0 +1,39 @@
+<Document>
+  # ШАТТЛ КОНСТРУКТ-КЛАССА
+  <Box>
+  <GuideEntityEmbed Entity="Wrench"/>
+  <GuideEntityEmbed Entity="ClothingHeadHelmetEVALarge"/>
+  <GuideEntityEmbed Entity="ClothingOuterHardsuitEVA"/>
+  <GuideEntityEmbed Entity="SheetSteel"/>
+  </Box>  
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapConstruct" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Маленький (микро)
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] Юридически мы не можем никому рекомендовать использовать этот шаттл.
+
+  [color=#a4885c]Тип генератора энергии:[/color] Плазма
+
+  # Краткое описание трансфера
+
+  «Технически это космический корабль. Никакой окраски. Идеально подходит для инженеров, желающих построить собственный шаттл*».
+
+  # Функции корабля
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+</Document>

@@ -1,0 +1,30 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+- type: localizedDataset
+  id: NamesAvaliMale
+  values:
+    prefix: names-avali-first-male-dataset-
+    count: 17
+
+- type: localizedDataset
+  id: NamesAvaliFemale
+  values:
+    prefix: names-avali-first-female-dataset-
+    count: 17
+
+- type: localizedDataset
+  id: NamesAriralMale
+  values:
+    prefix: names-ariral-first-male-dataset-
+    count: 16
+
+- type: localizedDataset
+  id: NamesAriralFemale
+  values:
+    prefix: names-ariral-first-female-dataset-
+    count: 19
+
+- type: localizedDataset
+  id: NamesAriralLast
+  values:
+    prefix: names-ariral-last-dataset-
+    count: 20

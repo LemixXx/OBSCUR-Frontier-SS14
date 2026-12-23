@@ -1,0 +1,38 @@
+<Document>
+# Апгрейд машин
+
+Машины помогают станции работать, а вы, как учёный, можете помочь им работать ещё лучше!
+
+## Запчасти
+<Box>Стоковые части:</Box>
+<Box>
+<GuideEntityEmbed Entity="CapacitorStockPart"/>
+<GuideEntityEmbed Entity="MatterBinStockPart"/>
+<GuideEntityEmbed Entity="MicroManipulatorStockPart"/>
+</Box>
+Осматривайте каждую часть, чтобы увидеть тип и рейтинг (от 1 до 4).
+
+Продвинутые части можно исследовать, а также найти в артефактах или на утилизации.
+<Box>
+<GuideEntityEmbed Entity="AdvancedMatterBinStockPart"/>
+<GuideEntityEmbed Entity="SuperMatterBinStockPart"/>
+<GuideEntityEmbed Entity="BluespaceMatterBinStockPart"/>
+</Box>
+Части используются для сборки множества машин.
+
+## Апгрейд
+Если машину можно улучшить, при осмотре появится иконка [color=#a4885c]молнии[/color] в правом нижнем углу. Кликните, чтобы увидеть доступные улучшения.
+
+Чтобы узнать, какие части нужны машине, осмотрите её плату. Попробуйте здесь:
+<Box Orientation="Vertical">
+<GuideEntityEmbed Entity="ProtolatheMachineCircuitboard"/>
+<GuideEntityEmbed Entity="CloningPodMachineCircuitboard"/>
+<GuideEntityEmbed Entity="ThermomachineFreezerMachineCircuitBoard"/>
+</Box>
+Можно ставить часть любого рейтинга на соответствующее место. Чем выше рейтинг, тем эффективнее машина.
+
+Чтобы улучшить существующую машину, разберите её отвёрткой и ломом и замените части на более высокий уровень.
+
+Быстро апгрейдить помогает RPED: зарядите его частями и кликните по машине — она обновится доступными деталями.
+<GuideEntityEmbed Entity="RPED"/>
+</Document>

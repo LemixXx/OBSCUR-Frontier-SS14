@@ -1,0 +1,87 @@
+<Document>
+  # Солнечные панели
+  Солнечные панели — пассивный источник энергии с низким обслуживанием, преобразуют солнечный свет в электричество.
+
+  Это возобновляемый источник, который дополняет генераторы в энергосети станции. Большинство генераторов расходуют топливо, а панели дают энергию бесплатно.
+
+  <Box>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+    <GuideEntityEmbed Entity="SolarPanel"/>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+  </Box>
+
+  ## Генерация
+  Мощность зависит от угла к солнцу и затенения объектами.
+  Поэтому часть панелей может показывать 0 Вт, а другие — много. Станция может заслонять часть панелей — это нормально. Обычно массивы стоят по сторонам станции, так что энергия идёт всегда.
+
+  При идеальном положении без затенения обычная панель выдаёт до [color=orange][protodata="SolarPanel" comp="SolarPanel" member="MaxSupply" format="N0"] Вт[/color].
+
+  Панели выдают [color=orange]HV[/color], под ними нужен [color=orange]HV-кабель[/color] для подключения к сети.
+    <!-- When directly facing the sun with no object occlusion, regular solar panels can generate [color=orange][protodata="SolarPanel" comp="SolarPanel" member="MaxSupply" format="N0"] W[/color] of power. -->
+
+  ## Зачем панели
+  Часто их ставят вместе с [textlink="AME" link="AME"]:
+  - Активные панели вместе с [textlink="AME" link="AME"] заметно продлевают «жизнь» батарей — больше времени на развёртывание крупных источников.
+  - Панели разгружают другие источники — если они покрывают половину потребления, это снижает нагрузку на двигатели и расход топлива.
+
+  ## Настройка панелей
+  Из-за движения станции вокруг звезды положение солнца меняется. Панелям нужно смотреть на солнце, и угол надо корректировать со временем.
+
+  Угол настраивается через компьютер управления панелями.
+  <Box>
+    <GuideEntityEmbed Entity="ComputerSolarControl"/>
+  </Box>
+
+  Можно менять и скорость поворота.
+  Скорость движения солнца меняется каждую смену — замерьте и подстройте.
+  Компьютер также показывает суммарную генерацию панелей.
+
+  ## Постройка
+  Панель собирается из сборки панели и двух листов стекла.
+  <Box>
+    <GuideEntityEmbed Entity="SolarAssembly" Caption=""/>
+    <GuideEntityEmbed Entity="SheetGlass10" Caption=""/>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+  </Box>
+
+  Сборки можно заказать в Карго.
+
+  ## Ремонт
+  Панели могут ломаться и требовать ремонта.
+  <Box>
+    <GuideEntityEmbed Entity="SolarPanelBroken"/>
+  </Box>
+  Подденьте обломки фомкой, спаяйте их в стеклянные листы и соберите новую панель.
+  <Box>
+    <GuideEntityEmbed Entity="SolarPanelBroken" Caption=""/>
+    <GuideEntityEmbed Entity="Crowbar" Caption=""/>
+    <GuideEntityEmbed Entity="ShardGlass" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="Welder" Caption=""/>
+    <GuideEntityEmbed Entity="SheetGlass10" Caption=""/>
+    <GuideEntityEmbed Entity="SolarAssembly" Caption=""/>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+  </Box>
+
+  ## Массивы панелей
+  Обычно расположены снаружи станции и обеспечивают большую бесплатную мощность.
+  Добраться можно снаружи в скафандре или провести петлю туннелей техобслуживания изнутри. Машинные комнаты массивов отмечены табличками и требуют инженерного доступа.
+  <Box>
+    <GuideEntityEmbed Entity="SignDirectionalSolar"/>
+    <GuideEntityEmbed Entity="AirlockEngineering"/>
+  </Box>
+
+  В начале смены панели рассинхронизированы и отключены от сети — их нужно подключить и выровнять.
+  Обычно это: протянуть [color=orange]HV-кабель[/color] от машинной, затем выровнять через компьютер.
+  В машинной часто есть и [textlink="SMES" link="PowerStorage"] для буферизации выработки.
+
+  ## Апгрейды
+  Панели можно улучшать для большей мощности.
+  <Box>
+    <GuideEntityEmbed Entity="SolarPanelPlasma"/>
+    <GuideEntityEmbed Entity="SolarPanelUranium"/>
+  </Box>
+  Достаточно заменить стекло в сборке на плазменное или урановое.
+  Такие панели выдают до [color=orange]<!--[protodata="SolarPanelPlasma" comp="SolarPanel" member="MaxSupply" format="N0"]--> Вт[/color] и [color=orange]<!--[protodata="SolarPanelUranium" comp="SolarPanel" member="MaxSupply" format="N0"]--> Вт[/color] соответственно и прочнее обычных.
+</Document>

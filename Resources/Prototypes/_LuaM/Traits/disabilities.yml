@@ -1,0 +1,24 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Frontier adaptation: speciesBlacklist (IPC) is not supported by this fork's trait prototype and IPC species is not ported.
+- type: trait
+  id: Deafness
+  name: trait-luam-deafness-name
+  description: trait-luam-deafness-desc
+  category: Physical
+  cost: -2
+  traitGear: ClothingNeckHearingAid
+  components:
+  - type: DeafTrait
+
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Frontier adaptation: speciesBlacklist (IPC) dropped; the trait picks a random brewable medicine/narcotic/toxin.
+- type: trait
+  id: ChemicalDependency
+  name: trait-luam-chemical-dependency-name
+  description: trait-luam-chemical-dependency-desc
+  category: Physical
+  cost: -4
+  components:
+  - type: ChemicalDependency
+    blacklist:
+    - Naltrexone # the cure for addictions

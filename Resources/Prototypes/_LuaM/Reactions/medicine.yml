@@ -1,0 +1,12 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+- type: reaction
+  id: Naltrexone
+  reactants:
+    Haloperidol:
+      amount: 1
+    Dylovene:
+      amount: 1
+    Charcoal:
+      amount: 1
+  products:
+    Naltrexone: 3

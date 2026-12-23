@@ -1,0 +1,48 @@
+<Document>
+  # МЕДИЦИНСКИЙ ШАТТЛ «ХАСТЛ-КЛАСС»
+  <Box>
+    <GuideEntityEmbed Entity="CryoPod" Caption="крио-капсула"/>
+    <GuideEntityEmbed Entity="ChemDispenser" Caption="химия"/>
+    <GuideEntityEmbed Entity="hydroponicsTray" Caption="ботаника"/>
+    <GuideEntityEmbed Entity="ComputerCrewMonitoring" Caption="мед-монитор"/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-4
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  # Краткое описание трансфера
+
+  Hastle — это средний медицинский шаттл, созданный для парамедиков и врачей, которым нужно всё необходимое под рукой: криогенный отсек с двумя капсулами, химическая лаборатория с полным набором оборудования, ботаника на четыре грядки и уютная кают-компания с кухней. Также на борту есть инженерный отсек, атмосферный контур и стыковочный шлюз для приёма пациентов.
+
+  # Функции корабля
+
+  # Медицинский
+
+  [textlink="Medicine" link="Medical Doctor"/]
+
+  [textlink="Chemistry" link="Chemist"/]
+
+  [textlink="Chemicals" link="Chemicals"/]
+
+  [textlink="Cryogenics" link="Cryogenics"/]
+
+  [textlink="Botany" link="Botany"/]
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+</Document>

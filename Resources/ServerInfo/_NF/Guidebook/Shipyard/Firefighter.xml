@@ -1,0 +1,45 @@
+<Document>
+  # ИНЖЕНЕРНЫЙ Шаттл КЛАССА ПОЖАРНЫЙ
+  <Box>
+  <GuideEntityEmbed Entity="FireAxe"/>
+  <GuideEntityEmbed Entity="MedkitBurn"/>
+  <GuideEntityEmbed Entity="EngineeringTechFab"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapFirefighter" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-3
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  # Краткое описание трансфера
+
+  «Пожарный» — это маневренное инженерное судно, предназначенное для быстрого ремонта и оказания помощи при сильных пожарах на шаттлах».
+
+  # Функции корабля
+
+<Box>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Power Down Thrusters"/>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Bolt Airlocks"/>
+  <GuideEntityEmbed Entity="ButtonFrameGrey" Caption="Toggle Shutters"/>
+  <GuideEntityEmbed Entity="ButtonFrameExit" Caption="Toggle Blast Doors"/>
+</Box>
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+</Document>

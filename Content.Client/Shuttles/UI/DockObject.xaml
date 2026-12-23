@@ -1,0 +1,14 @@
+<controls:PanelContainer HorizontalExpand="True"
+                         xmlns:controls="https://spacestation14.io"
+                         Margin="0 3">
+    <controls:BoxContainer Name="Contents" Orientation="Vertical"
+                           Margin="3">
+        <controls:Label Name="DockedLabel"
+                        FontColorOverride="#FF7A7A"
+                        HorizontalAlignment="Center"
+                        HorizontalExpand="True"
+                        ClipText="True"
+                        Margin="3 5"/>
+        <controls:BoxContainer Orientation="Vertical" Name="DockContainer"/>
+    </controls:BoxContainer>
+</controls:PanelContainer>

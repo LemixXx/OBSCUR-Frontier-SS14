@@ -1,0 +1,74 @@
+<Document>
+  # Генераторы
+  Генераторы производят энергию для станции. Они различаются размером, мощностью и особенностями запуска/эксплуатации.
+
+  На старте инженерам стоит поднять генераторы нижнего уровня — солнечные панели и AME — чтобы выиграть время на подготовку «тяжёлых» систем вроде синги.
+
+  <Box>
+    <GuideEntityEmbed Entity="SingularityGenerator" Caption=""/>
+    <GuideEntityEmbed Entity="TeslaGenerator" Caption=""/>
+  </Box>
+  <Box>
+    ## Сингулярный и Тесла‑двигатель
+  </Box>
+  <Box>
+    [color=#999999][italic]Потенциально «бесконечная» энергия — и разрушительная сила[/italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="AmeController" Caption=""/>
+    <GuideEntityEmbed Entity="AmePartFlatpack" Caption=""/>
+  </Box>
+  <Box>
+    ## Антивещественный двигатель (AME)
+  </Box>
+  <Box>
+    [color=#999999][italic]Кратковременная поддержка энергосети в начале смены[/italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="TegCirculator" Rotation="180" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TegCenter" Rotation="90" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TegCirculator" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    ## Термоэлектрогенератор (TEG)
+  </Box>
+  <Box>
+    [color=#999999][italic]Продвинутая атмосферная установка, извлекающая энергию из газов[/italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+    <GuideEntityEmbed Entity="SolarPanel" Caption=""/>
+  </Box>
+  <Box>
+    ## Солнечные панели
+  </Box>
+  <Box>
+    [color=#999999][italic]Пассивный источник, почти не требует обслуживания[/italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption=""/>
+    <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption=""/>
+    <GuideEntityEmbed Entity="PortableGeneratorSuperPacman" Caption=""/>
+  </Box>
+  <Box>
+    ## Переносные генераторы
+  </Box>
+  <Box>
+    [color=#999999][italic]Для нужд экипажа и аварийного питания[/italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="GeneratorRTG" Caption=""/>
+  </Box>
+  <Box>
+    ## Радиоизотопный термоэлектрогенератор (RTG)
+  </Box>
+  <Box>
+    [color=#999999][italic]Пассивный источник, не требует обслуживания[/italic][/color]
+  </Box>
+</Document>

@@ -1,0 +1,44 @@
+# Author Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Maintainer Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Gasbender
+  parent: BaseVessel
+  name: LVHI Gasbender
+  description: «Газбендер» — инженерное судно среднего размера, предназначенное для строительных проектов в дальнем космосе. Имеет атмосферную установку с камерой смешивания/зажигания. Предназначен для работы в паре с меньшим спасательным судном. Производитель Langstad-Voigt Heavy Industries.
+  price: 83000 # ~74935 0.1 82428.5
+  category: Medium
+  group: Shipyard
+  shuttlePath: /Maps/_NF/Shuttles/gasbender.yml
+  guidebookPage: ShipyardGasbender
+  class:
+  - Atmospherics
+  engine:
+  - Bananium
+
+- type: gameMap
+  id: Gasbender
+  mapName: 'Gasbender'
+  mapPath: /Maps/_NF/Shuttles/gasbender.yml
+  minPlayers: 0
+  stations:
+    Gasbender:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Gasbender {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

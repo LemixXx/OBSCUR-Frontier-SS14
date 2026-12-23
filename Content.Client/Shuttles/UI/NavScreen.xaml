@@ -1,0 +1,601 @@
+<controls:BoxContainer Visible="False"
+              HorizontalExpand="True"
+              VerticalExpand="True"
+              VerticalAlignment="Stretch"
+              Orientation="Horizontal"
+              xmlns:controls="https://spacestation14.io"
+              xmlns:ui="clr-namespace:Content.Client.Shuttles.UI"
+              xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+              xmlns:shields="clr-namespace:Content.Client._Crescent.ShipShields.UI"
+              xmlns:controls1="clr-namespace:Content.Client.UserInterface.Controls">
+    <!-- Left column: comms card only. Weapons moved to the combat dock under the radar (console v2). -->
+    <!-- Console v2 fix: the old left comms column is gone from the mockup (HoloComms lives in the
+         shell status strip now). Kept invisible so HoloCommsButton/HudRefreshButton wiring stays. -->
+    <controls:ScrollContainer Visible="False" HScrollEnabled="False" VerticalExpand="True" MinWidth="222" MaxWidth="246" Margin="0 0 6 0">
+        <controls:BoxContainer Name="LeftDisplayNav"
+              VerticalAlignment="Top"
+              HorizontalExpand="True"
+              VerticalExpand="True"
+              Orientation="Vertical"
+              Margin="0 0 2 0">
+            <controls:PanelContainer HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:Label Text="{controls:Loc 'hud-nav-connection'}"
+                           FontColorOverride="#52E0CF"
+                           HorizontalAlignment="Center"
+                           Margin="0 0 0 2"/>
+                    <!-- LuaM: opens the holographic comms of the console -->
+                    <controls:Button Name="HoloCommsButton" Text="{controls:Loc 'holo-comms-button'}"
+                                     Visible="False" Margin="0 0 0 2"/>
+                    <controls:Label Name="HudCommsStatus"
+                                    Text="{controls:Loc 'hud-nav-disconnected'}"
+                                    FontColorOverride="#647E8F"
+                                    HorizontalAlignment="Center"
+                                    HorizontalExpand="True"
+                                    ClipText="True"
+                                    Margin="0 0 0 2"/>
+                    <controls:Button Name="HudRefreshButton"
+                                     Text="{controls:Loc 'hud-nav-refresh'}"
+                                     TextAlign="Center"
+                                     HorizontalExpand="True"
+                                     Margin="0"/>
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+        </controls:BoxContainer>
+    </controls:ScrollContainer>
+    <!-- Center column: layer chips + context bar + radar + combat dock + view buttons -->
+    <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True" Margin="0 0 6 0">
+        <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 4">
+            <controls:Label Name="RadarTitleLabel" Text="{controls:Loc 'shuttle-console-v2-radar-title'}" FontColorOverride="#8098A8" VerticalAlignment="Center" MinWidth="230" Margin="0 0 8 0"/>
+            <controls:Button Name="LayerDocksButton" Text="{controls:Loc 'shuttle-console-v2-layer-docks'}" TextAlign="Center" ToggleMode="True" Pressed="True" MinWidth="82" MinHeight="24" Margin="0 0 4 0"/>
+            <controls:Button Name="LayerShipsButton" Text="{controls:Loc 'shuttle-console-v2-layer-ships'}" TextAlign="Center" ToggleMode="True" Pressed="True" MinWidth="62" MinHeight="24" Margin="0 0 4 0"/>
+            <controls:Button Name="LayerBeaconsButton" Text="{controls:Loc 'shuttle-console-v2-layer-beacons'}" TextAlign="Center" ToggleMode="True" Pressed="True" MinHeight="24" MinWidth="66" Margin="0 0 4 0"/>
+            <controls:Button Name="LayerDebrisButton" Text="{controls:Loc 'shuttle-console-v2-layer-debris'}" TextAlign="Center" ToggleMode="True" Pressed="True" MinHeight="24" MinWidth="78" Margin="0 0 8 0"/>
+            <controls:Label Name="RadarZoomSpacer" HorizontalExpand="True"/>
+            <controls:Button Name="RadarZoomOutButton" Text="{controls:Loc 'shuttle-console-v2-zoom-out'}" TextAlign="Center" MinWidth="32" MinHeight="24" Margin="0 0 4 0"/>
+            <controls:Label Name="RadarZoomLabel" Text="100%" FontColorOverride="#8098A8" VerticalAlignment="Center" Margin="0 0 4 0"/>
+            <controls:Button Name="RadarZoomInButton" Text="{controls:Loc 'shuttle-console-v2-zoom-in'}" TextAlign="Center" MinWidth="32" MinHeight="24" Margin="0 0 4 0"/>
+            <controls:Button Name="RadarCenterButton" Text="{controls:Loc 'shuttle-console-v2-zoom-center'}" TextAlign="Center" MinHeight="24" Margin="0"/>
+        </controls:BoxContainer>
+        <ui:ShuttleNavControl Name="NavRadar"
+                         MouseFilter="Stop"
+                         VerticalAlignment="Stretch"
+                         VerticalExpand="True"
+                         HorizontalExpand="True"
+                         MinHeight="280"
+                         Margin="0"/>
+        <ui:WeaponsDock Name="WeaponsDockControl" Visible="False"/>
+        <!-- Console v2 fix: rotate/reset/compass row under the radar is not in the mockup;
+             kept invisible (code still binds HudRotateButton/HudResetViewButton/HudCompassLabel). -->
+        <controls:BoxContainer Visible="False" Orientation="Horizontal" HorizontalExpand="True" Margin="0 4 0 0">
+            <controls:Button Name="HudRotateButton"
+                             Text="{controls:Loc 'hud-nav-rotate'}"
+                             TextAlign="Center"
+                             ToggleMode="True"
+                             Pressed="True"/>
+            <!-- HUD-FIX: HudAnchorButton removed (duplicate of the AnchorOn dampener
+                 segment in the right card; the segment is the single anchor control). -->
+            <controls:Button Name="HudResetViewButton"
+                             Text="{controls:Loc 'hud-nav-reset-view'}"
+                             TextAlign="Center"
+                             Margin="4 0 0 0"/>
+            <controls:Label Name="HudCompassLabel"
+                            Text="↑ 0°"
+                            FontColorOverride="#8098A8"
+                            HorizontalExpand="True"
+                            Align="Right"
+                            VerticalAlignment="Center"
+                            ClipText="True"
+                            Margin="8 0 0 0"/>
+        </controls:BoxContainer>
+    </controls:BoxContainer>
+    <!-- Right column (inspector, 344px): telemetry / target / autopilot / marker / display / filters.
+         HoloCommsButton and WeaponsPanel are in the left column now (see above). -->
+    <controls:ScrollContainer HScrollEnabled="False" VerticalExpand="True" MinWidth="344" MaxWidth="344" Margin="0">
+        <controls:BoxContainer Name="RightDisplayNav"
+              VerticalAlignment="Top"
+              HorizontalExpand="True"
+              VerticalExpand="True"
+              Orientation="Vertical"
+              Margin="0 0 2 0">
+            <!-- Console v2 inspector header (mockup-nav) -->
+            <controls:Label Text="{controls:Loc 'shuttle-console-v2-inspector-nav'}"
+                            FontColorOverride="#52E0CF"
+                            Margin="2 2 0 0"/>
+            <controls:Label Text="{controls:Loc 'shuttle-console-v2-inspector-nav-sub'}"
+                            FontColorOverride="#E8F4F8"
+                            Margin="2 0 0 6"/>
+            <!-- Target + autopilot card -->
+            <controls:PanelContainer HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0E1A23" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <!-- Selected sector object (console v2 card 1) -->
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 2">
+                        <controls:Label Text="{controls:Loc 'shuttle-console-v2-target-title'}"
+                                        FontColorOverride="#E8F4F8"
+                                        VerticalAlignment="Center"
+                                        HorizontalExpand="True"/>
+                        <controls:Label Name="NavTargetBadge" Text="{controls:Loc 'shuttle-console-v2-target-badge-off'}" FontColorOverride="#8098A8" VerticalAlignment="Center" MinWidth="86" Align="Right"/>
+                        <controls:Button Name="HudFilterStationsButton" Visible="False"
+                                         Text="{controls:Loc 'hud-nav-target-filter-stations'}"
+                                         TextAlign="Center"
+                                         ToggleMode="True"
+                                         ToolTip="{controls:Loc 'hud-nav-target-filter-stations'}"
+                                         Margin="0"/>
+                    </controls:BoxContainer>
+                    <controls:Label Name="HudTargetEmpty"
+                                    Text="{controls:Loc 'hud-nav-target-none'}"
+                                    FontColorOverride="#647E8F"
+                                    HorizontalExpand="True"
+                                    ClipText="True"
+                                    Margin="0 0 0 3"/>
+                    <controls:BoxContainer Name="HudTargetDetails"
+                                           Orientation="Vertical"
+                                           HorizontalExpand="True"
+                                           Visible="False"
+                                           Margin="0 0 0 3">
+                        <controls:Label Name="HudTargetName"
+                                        Text="—"
+                                        FontColorOverride="#66E88F"
+                                        HorizontalAlignment="Center"
+                                        HorizontalExpand="True"
+                                        ClipText="True"/>
+                        <controls:Label Name="HudTargetInfo"
+                                        Text=""
+                                        FontColorOverride="#8098A8"
+                                        HorizontalAlignment="Center"
+                                        HorizontalExpand="True"
+                                        ClipText="True"/>
+                        <controls:Label Name="HudTargetDistance"
+                                        Text=""
+                                        HorizontalAlignment="Center"
+                                        HorizontalExpand="True"
+                                        ClipText="True"/>
+                        <controls:Label Name="HudTargetCoords"
+                                        Text=""
+                                        FontColorOverride="#8098A8"
+                                        HorizontalAlignment="Center"
+                                        HorizontalExpand="True"
+                                        ClipText="True"/>
+                        <controls:Label Name="HudTargetVelocity"
+                                        Text=""
+                                        FontColorOverride="#8098A8"
+                                        HorizontalAlignment="Center"
+                                        HorizontalExpand="True"
+                                        ClipText="True"
+                                        Margin="0 0 0 2"/>
+                        <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Align="Center">
+                            <controls:Button Name="HudTargetFollowButton" Visible="False"
+                                             Text="{controls:Loc 'hud-nav-target-follow'}"
+                                             TextAlign="Center"
+                                             HorizontalExpand="True"
+                                             StyleClasses="OpenRight"
+                                             Margin="0"/>
+                            <controls:Button Name="TargetShow"
+                                             Text="{controls:Loc 'shuttle-console-v2-hide-marker'}"
+                                             TextAlign="Center"
+                                             ToggleMode="True"
+                                             HorizontalExpand="True"
+                                             ToolTip="{controls:Loc 'shuttle-console-hide-target-description'}"
+                                             StyleClasses="OpenRight"
+                                             Margin="0 0 4 0"/>
+                            <controls:Button Name="HudClearTargetButton"
+                                             Text="{controls:Loc 'shuttle-console-v2-clear-target'}"
+                                             TextAlign="Center"
+                                             HorizontalExpand="True"
+                                             ToolTip="{controls:Loc 'hud-nav-target-clear-tooltip'}"
+                                             StyleClasses="OpenLeft"
+                                             Margin="0"/>
+                        </controls:BoxContainer>
+                    </controls:BoxContainer>
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+            <!-- Movement card (was the telemetry card): dampener segment + 2x2 readouts -->
+            <controls:PanelContainer HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 4">
+                        <controls:Label Text="{controls:Loc 'shuttle-console-v2-move-title'}"
+                                        FontColorOverride="#E8F4F8"
+                                        VerticalAlignment="Center"/>
+                        <controls:Label HorizontalExpand="True"/>
+                        <controls:Label Name="NavMoveBadge" Text="—" FontColorOverride="#8098A8" VerticalAlignment="Center" MinWidth="70" Align="Right"/>
+                    </controls:BoxContainer>
+                    <!-- Legacy telemetry labels kept for existing code paths, not shown in the mockup. -->
+                    <controls:Label Name="NavDisplayLabel" Visible="False" Text="{controls:Loc 'shuttle-console-display-label'}"
+                           FontColorOverride="#52E0CF"
+                           HorizontalAlignment="Center"
+                           HorizontalExpand="True"
+                           Margin="0 0 0 2"/>
+                    <controls:Label Name="ShuttleDesignation" Visible="False"
+                           Text="{controls:Loc 'shuttle-console-designation-unknown'}"/>
+                    <controls:Label Name="GridLinearVelocity" Visible="False" Text="0.0, 0.0"/>
+                    <!-- Inertia dampener segment: ВЫКЛ/ГАШЕНИЕ/ЯКОРЬ (moved from the autopilot box). -->
+                    <controls:BoxContainer Name="DampenerModeButtons"
+                              Orientation="Horizontal"
+                              HorizontalAlignment="Stretch"
+                              HorizontalExpand="True"
+                              Align="Center"
+                              Margin="0 0 0 6">
+                        <controls:Button Name="DampenerOff"
+                                         Text="{controls:Loc 'shuttle-console-inertia-dampener-off'}"
+                                         TextAlign="Center"
+                                         ToggleMode="True"
+                                         HorizontalExpand="True"
+                                         StyleClasses="OpenRight"
+                                         Margin="0"/>
+                        <controls:Button Name="DampenerOn"
+                                         Text="{controls:Loc 'shuttle-console-inertia-dampener-dampen'}"
+                                         TextAlign="Center"
+                                         ToggleMode="True"
+                                         HorizontalExpand="True"
+                                         StyleClasses="OpenBoth"
+                                         Margin="0"/>
+                        <controls:Button Name="AnchorOn"
+                                         Text="{controls:Loc 'shuttle-console-inertia-dampener-anchor'}"
+                                         TextAlign="Center"
+                                         ToggleMode="True"
+                                         HorizontalExpand="True"
+                                         StyleClasses="OpenLeft"
+                                         Margin="0"/>
+                    </controls:BoxContainer>
+                    <controls:GridContainer Columns="2"
+                                   HorizontalAlignment="Stretch"
+                                   VerticalAlignment="Top"
+                                   HorizontalExpand="True"
+                                   Name="ReadonlyDisplay">
+                        <controls:Label Text="{controls:Loc 'shuttle-console-position'}" FontColorOverride="#8098A8"/>
+                        <controls:Label Name="GridPosition"
+                               Text="0.0, 0.0"
+                               HorizontalExpand="True"
+                               Align="Right"/>
+                        <controls:Label Text="{controls:Loc 'shuttle-console-orientation'}" FontColorOverride="#8098A8"/>
+                        <controls:Label Name="GridOrientation"
+                               Text="0.0"
+                               HorizontalExpand="True"
+                               Align="Right"/>
+                        <controls:Label Text="{controls:Loc 'shuttle-console-linear-velocity'}" FontColorOverride="#8098A8"/>
+                        <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+                            <controls:Label Name="HudSpeedValue"
+                                            Text="0,0"
+                                            FontColorOverride="#66E88F"/>
+                            <controls:Label Text="{controls:Loc 'hud-nav-speed-unit'}"
+                                            FontColorOverride="#66E88F"
+                                            Margin="4 0 0 0"/>
+                        </controls:BoxContainer>
+                        <controls:Label Text="{controls:Loc 'shuttle-console-angular-velocity'}" FontColorOverride="#8098A8"/>
+                        <controls:Label Name="GridAngularVelocity"
+                               Text="0.0"
+                               HorizontalExpand="True"
+                               Align="Right"/>
+                    </controls:GridContainer>
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+            <!-- Manual coordinates card (console v2 card 3) -->
+            <controls:PanelContainer HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 4">
+                        <controls:Label Text="{controls:Loc 'shuttle-console-v2-manual-title'}"
+                                        FontColorOverride="#E8F4F8"
+                                        VerticalAlignment="Center"
+                                        HorizontalExpand="True"/>
+                        <controls:Label Text="{controls:Loc 'shuttle-console-v2-iff-accuracy'}" FontColorOverride="#8098A8" VerticalAlignment="Center"/>
+                    </controls:BoxContainer>
+                    <!-- Frontier - settable target -->
+                    <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Name="TargetCoordsBox" Margin="0 2 0 0">
+                        <!-- HUD-FIX: duplicate 'target' header removed (same card already headed above). -->
+                        <controls:BoxContainer Orientation="Horizontal"
+                                               HorizontalExpand="True"
+                                               Align="Center"
+                                               Margin="0 0 0 4">
+                            <controls:LineEdit Name="TargetX" Access="Public" HorizontalExpand="True"/>
+                            <controls:LineEdit Name="TargetY" Access="Public" HorizontalExpand="True"/>
+                            <controls:Button Name="TargetSet"
+                                             Text="{controls:Loc 'shuttle-console-v2-set-coords'}"
+                                             TextAlign="Center"
+                                             MinWidth="64"
+                                             ToolTip="{controls:Loc 'shuttle-console-set-target-description'}"
+                                             StyleClasses="OpenRight"
+                                             Margin="4 0 0 0"/>
+                        </controls:BoxContainer>
+                    </controls:BoxContainer>
+                    <!-- End Frontier - settable target -->
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+            <!-- Fix2: autopilot box is visible again (status + engage/stop); logic untouched. -->
+            <controls:PanelContainer HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <!-- OBSCUR autopilot -->
+                    <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Name="AutopilotBox">
+                        <controls:Label Text="{controls:Loc 'shuttle-autopilot-title'}" FontColorOverride="#52E0CF" Margin="0 0 0 2"/>
+                        <controls:Label Name="AutopilotStatus"
+                                        Text="{controls:Loc 'shuttle-autopilot-status-idle'}"
+                                        FontColorOverride="#8098A8"
+                                        HorizontalAlignment="Center"
+                                        HorizontalExpand="True"
+                                        ClipText="True"
+                                        Margin="0 0 0 1"/>
+                        <controls:Label Name="AutopilotDistance"
+                                        Text="{controls:Loc 'shuttle-autopilot-no-target'}"
+                                        FontColorOverride="#8098A8"
+                                        HorizontalAlignment="Center"
+                                        HorizontalExpand="True"
+                                        ClipText="True"
+                                        Margin="0 0 0 1"/>
+                        <controls:Label Name="HudAutopilotReason"
+                                        Text=""
+                                        Visible="False"
+                                        FontColorOverride="#FF6464"
+                                        HorizontalAlignment="Center"
+                                        HorizontalExpand="True"
+                                        ClipText="True"
+                                        Margin="0 0 0 2"/>
+                        <!-- HUD-FIX: HudAutopilotFollowButton removed (duplicate of HudTargetFollowButton in the target card). -->
+                        <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Align="Center" Margin="0 0 0 2">
+                            <controls:Button Name="HudAutopilotToObjectButton"
+                                             Text="{controls:Loc 'hud-nav-autopilot-to-object'}"
+                                             TextAlign="Center"
+                                             HorizontalExpand="True"
+                                             StyleClasses="OpenLeft"
+                                             Margin="0"/>
+                        </controls:BoxContainer>
+                        <controls:BoxContainer Orientation="Horizontal"
+                                               HorizontalExpand="True"
+                                               Align="Center">
+                            <controls:Button Name="AutopilotEngage"
+                                             Text="{controls:Loc 'hud-nav-autopilot-engage'}"
+                                             TextAlign="Center"
+                                             HorizontalExpand="True"
+                                             StyleClasses="OpenRight"
+                                             Margin="0"/>
+                            <controls:Button Name="AutopilotStop"
+                                             Text="{controls:Loc 'shuttle-autopilot-stop'}"
+                                             TextAlign="Center"
+                                             HorizontalExpand="True"
+                                             StyleClasses="OpenLeft"
+                                             Margin="0"/>
+                        </controls:BoxContainer>
+                    </controls:BoxContainer>
+                    <!-- End OBSCUR autopilot -->
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+
+            <!-- Radar marker card (legacy, hidden: not in the mockup) -->
+            <controls:PanelContainer Visible="False" HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:Label Text="{controls:Loc 'hud-nav-marker'}"
+                                    FontColorOverride="#52E0CF"
+                                    HorizontalAlignment="Center"
+                                    Margin="0 0 0 2"/>
+                    <controls:Label Name="HudMarkerDistance"
+                                    Text="{controls:Loc 'hud-nav-marker-none'}"
+                                    FontColorOverride="#647E8F"
+                                    HorizontalAlignment="Center"
+                                    HorizontalExpand="True"
+                                    ClipText="True"
+                                    Margin="0 0 0 2"/>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 2">
+                        <controls:LineEdit Name="HudMarkerX" HorizontalExpand="True"/>
+                        <controls:LineEdit Name="HudMarkerY" HorizontalExpand="True" Margin="4 0 0 0"/>
+                        <controls:Button Name="HudMarkerSetButton"
+                                         Text="{controls:Loc 'hud-nav-marker-set'}"
+                                         TextAlign="Center"
+                                         ToolTip="{controls:Loc 'hud-nav-marker-set-tooltip'}"
+                                         Margin="4 0 0 0"/>
+                    </controls:BoxContainer>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Align="Center">
+                        <controls:Button Name="HudMarkerShowButton"
+                                         Text="{controls:Loc 'hud-nav-marker-show'}"
+                                         TextAlign="Center"
+                                         ToggleMode="True"
+                                         Pressed="True"
+                                         HorizontalExpand="True"
+                                         StyleClasses="OpenRight"
+                                         Margin="0"/>
+                        <controls:Button Name="HudMarkerClearButton"
+                                         Text="{controls:Loc 'hud-nav-marker-clear'}"
+                                         TextAlign="Center"
+                                         HorizontalExpand="True"
+                                         StyleClasses="OpenLeft"
+                                         Margin="0"/>
+                    </controls:BoxContainer>
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+
+            <!-- Navigation settings / display card (legacy, hidden: not in the mockup) -->
+            <controls:PanelContainer Visible="False" HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:Label Name="NavSettingsLabel" Text="{controls:Loc 'shuttle-console-nav-settings'}"
+                           FontColorOverride="#52E0CF"
+                           HorizontalExpand="True"
+                           ClipText="True"
+                           Margin="0 0 0 3"/>
+                    <!-- Collapsible display section -->
+                    <controls:Button Name="HudDisplayHeaderButton"
+                                     Text="{controls:Loc 'hud-nav-display'}"
+                                     TextAlign="Center"
+                                     ToggleMode="True"
+                                     Pressed="True"
+                                     HorizontalExpand="True"
+                                     Margin="0 0 0 2"/>
+                    <controls:BoxContainer Name="HudDisplayBox" Orientation="Vertical" HorizontalExpand="True" Margin="0 0 0 3">
+                        <controls:GridContainer Columns="2" HorizontalExpand="True" Margin="0 0 0 2">
+                            <controls:Button Name="HudShowNamesButton" Text="{controls:Loc 'hud-nav-show-names'}" TextAlign="Center" ToggleMode="True" HorizontalExpand="True" Margin="0 0 2 2"/>
+                            <controls:Button Name="HudShowDistancesButton" Text="{controls:Loc 'hud-nav-show-distances'}" TextAlign="Center" ToggleMode="True" HorizontalExpand="True" Margin="0 0 0 2"/>
+                            <controls:Button Name="HudShowIconsButton" Text="{controls:Loc 'hud-nav-show-icons'}" TextAlign="Center" ToggleMode="True" HorizontalExpand="True" Margin="0 0 2 2"/>
+                            <controls:Button Name="HudShowGridButton" Text="{controls:Loc 'hud-nav-show-grid'}" TextAlign="Center" ToggleMode="True" HorizontalExpand="True" Margin="0 0 0 2"/>
+                            <controls:Button Name="HudShowRingsButton" Text="{controls:Loc 'hud-nav-show-rings'}" TextAlign="Center" ToggleMode="True" HorizontalExpand="True" Margin="0 0 2 2"/>
+                            <controls:Button Name="HudShowNebulaButton" Text="{controls:Loc 'hud-nav-show-nebula'}" TextAlign="Center" ToggleMode="True" HorizontalExpand="True" Margin="0 0 0 2"/>
+                            <controls:Button Name="HudShowOwnButton" Text="{controls:Loc 'hud-nav-show-own'}" TextAlign="Center" ToggleMode="True" HorizontalExpand="True" Margin="0 0 2 2"/>
+                            <controls:Button Name="HudShowOthersButton" Text="{controls:Loc 'hud-nav-show-others'}" TextAlign="Center" ToggleMode="True" HorizontalExpand="True" Margin="0 0 0 2"/>
+                            <controls:Button Name="HudShowTrailsButton" Text="{controls:Loc 'hud-nav-show-trails'}" TextAlign="Center" ToggleMode="True" HorizontalExpand="True" Margin="0 0 2 2"/>
+                            <controls:Button Name="HudBssSyncButton" Text="{controls:Loc 'hud-nav-bss-sync'}" TextAlign="Center" ToggleMode="True" HorizontalExpand="True" Margin="0 0 0 2"/>
+                        </controls:GridContainer>
+                    <!-- Frontier: formatting adjustments / hide player shuttles -->
+                    <controls:Button Name="IFFToggle"
+                            Text="{controls:Loc 'shuttle-console-iff-toggle'}"
+                            TextAlign="Center"
+                            Margin="0 0 0 2"
+                            ToggleMode="True"/>
+                    <controls:Button Name="IFFShuttleToggle"
+                             Text="{controls:Loc 'shuttle-console-iffshuttles-toggle'}"
+                             TextAlign="Center"
+                             Margin="0 0 0 2"
+                             ToggleMode="True"/>
+                    <controls:Button Name="DockToggle"
+                            Text="{controls:Loc 'shuttle-console-dock-toggle'}"
+                            TextAlign="Center"
+                            Margin="0 0 0 3"
+                            ToggleMode="True"/>
+                    <!-- End Frontier: formatting adjustments / hide player shuttles -->
+                    </controls:BoxContainer>
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+
+            <!-- Limits & search card -->
+            <controls:PanelContainer HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0E1A23" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 2">
+                        <controls:Button Name="HudFiltersHeaderButton"
+                                         Text="{controls:Loc 'shuttle-console-v2-iff-title'}"
+                                         TextAlign="Left"
+                                         ToggleMode="True"
+                                         HorizontalExpand="True"
+                                         Margin="0"/>
+                        <controls:Label Name="NavIffBadge" Text="{controls:Loc 'shuttle-console-v2-iff-badge-on'}" FontColorOverride="#66E88F" VerticalAlignment="Center" MinWidth="70" Align="Right"/>
+                    </controls:BoxContainer>
+                    <controls:BoxContainer Name="HudFiltersBox" Orientation="Vertical" HorizontalExpand="True">
+                        <controls:Button Name="HudFilterKindButton" Visible="False"
+                                         Text="{controls:Loc 'hud-nav-filter-kind-all'}"
+                                         TextAlign="Center"
+                                         HorizontalExpand="True"
+                                         Margin="0 0 0 2"/>
+                        <controls:Button Name="HudFilterRelationButton" Visible="False"
+                                         Text="{controls:Loc 'hud-nav-filter-relation-all'}"
+                                         TextAlign="Center"
+                                         HorizontalExpand="True"
+                                         Margin="0 0 0 3"/>
+
+                    <!-- Frontier - IFF search -->
+                    <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Name="IffSearchBox" Margin="0 0 0 3">
+                        <controls:Label Text="{controls:Loc 'shuttle-console-iff-search'}" FontColorOverride="#8098A8" Margin="0 0 0 2"/>
+                        <controls:LineEdit Name="IffSearchCriteria" Access="Public" HorizontalExpand="True"/>
+                    </controls:BoxContainer>
+                    <!-- End Frontier - IFF search -->
+
+                    <!-- Frontier - Maximum IFF Distance -->
+                    <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Name="MaximumIFFDistanceBox" Margin="0 0 0 3">
+                        <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 2">
+                            <controls:Label Text="{controls:Loc 'shuttle-console-maximum-iff-distance'}" FontColorOverride="#8098A8" HorizontalExpand="True"/>
+                            <controls:Label Name="NavMaxIffValue" Text="3000 м" FontColorOverride="#E8F4F8"/>
+                        </controls:BoxContainer>
+                        <controls:SliderIntInput Name="MaximumIFFDistanceValue"
+                                                 Access="Public"
+                                                 MinValue="0"
+                                                 MaxValue="3000"
+                                                 Value="3000"
+                                                 HorizontalExpand="True"/>
+                    </controls:BoxContainer>
+                    <!-- End Frontier - Maximum IFF Distance -->
+
+                    <!-- Frontier - Service Flags -->
+                    <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Name="ServiceFlagsBox">
+                        <controls:Label Text="{controls:Loc 'shuttle-console-service-flags'}" FontColorOverride="#8098A8" Margin="0 0 0 2"/>
+                        <controls:BoxContainer Orientation="Horizontal"
+                                               HorizontalExpand="True"
+                                               Align="Center">
+                            <controls:Button Name="ServiceFlagServices"
+                                             Text="{controls:Loc 'shuttle-console-service-flag-Services-label'}"
+                                             TextAlign="Center"
+                                             ToggleMode="True"
+                                             HorizontalExpand="True"
+                                             ToolTip="{controls:Loc 'shuttle-console-service-flag-Services-description'}"
+                                             StyleClasses="OpenRight"
+                                             Margin="0"/>
+                            <controls:Button Name="ServiceFlagTrade"
+                                             Text="{controls:Loc 'shuttle-console-service-flag-Trade-label'}"
+                                             TextAlign="Center"
+                                             ToggleMode="True"
+                                             HorizontalExpand="True"
+                                             ToolTip="{controls:Loc 'shuttle-console-service-flag-Trade-description'}"
+                                             StyleClasses="OpenBoth"
+                                             Margin="0"/>
+                            <controls:Button Name="ServiceFlagSocial"
+                                             Text="{controls:Loc 'shuttle-console-service-flag-Social-label'}"
+                                             TextAlign="Center"
+                                             ToggleMode="True"
+                                             HorizontalExpand="True"
+                                             ToolTip="{controls:Loc 'shuttle-console-service-flag-Social-description'}"
+                                             StyleClasses="OpenLeft"
+                                             Margin="0"/>
+                        </controls:BoxContainer>
+                    </controls:BoxContainer>
+                    <!-- End Frontier - Service Flags -->
+                    </controls:BoxContainer>
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+
+            <!-- HUD-FIX: linked-ports card removed from NAV (all docking ports live in the
+                 DOCK tab; BUI dock data is untouched, NAV simply no longer lists them). -->
+
+        </controls:BoxContainer>
+    </controls:ScrollContainer>
+
+</controls:BoxContainer>

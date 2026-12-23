@@ -1,0 +1,45 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Frontier adaptation: action data lives on the Action component, charges use the vanilla
+# LimitedCharges + AutoRecharge components instead of the donor's InstantAction charges field.
+
+- type: entity
+  parent: BaseAction
+  id: ActionActivateCombatMedipenImplant
+  name: Inject Combat Medipen
+  description: Injects a dose of the combat medipen. Each charge recharges in 40 seconds.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: LimitedCharges
+    maxCharges: 3
+  - type: AutoRecharge
+    rechargeDuration: 40
+  - type: Action
+    checkCanInteract: false
+    itemIconStyle: BigAction
+    priority: -20
+    icon:
+      sprite: Objects/Specific/Medical/medipen.rsi
+      state: morphen
+  - type: InstantAction
+    event: !type:UseInjectorImplantEvent
+
+- type: entity
+  parent: BaseAction
+  id: ActionActivateStimulantImplant
+  name: Inject Stimulants
+  description: Injects a dose of stimulants. Each charge recharges in 40 seconds.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: LimitedCharges
+    maxCharges: 3
+  - type: AutoRecharge
+    rechargeDuration: 40
+  - type: Action
+    checkCanInteract: false
+    itemIconStyle: BigAction
+    priority: -20
+    icon:
+      sprite: Objects/Specific/Medical/medipen.rsi
+      state: stimpen
+  - type: InstantAction
+    event: !type:UseInjectorImplantEvent

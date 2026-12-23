@@ -1,0 +1,28 @@
+<ContainerButton xmlns="https://spacestation14.io"
+         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+         StyleClasses="LuaMEditorCard">
+    <BoxContainer Orientation="Horizontal"
+                  SeparationOverride="2"
+                  Name="InternalHBox">
+        <SpriteView Scale="2 2"
+                    Margin="0 2 2 2"
+                    OverrideDirection="South"
+                    Name="View"
+                    SetSize="36 36"/>
+        <Label Name="DescriptionLabel"
+               ClipText="True"
+               VerticalAlignment="Center"
+               StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec"/>
+        <Button Name="DeleteButton"
+                Text="✕"
+                ToolTip="{Loc 'character-setup-gui-character-picker-button-delete-button'}"
+                StyleClasses="LuaMLobbyButton"
+                VerticalAlignment="Center"/>
+        <Button Name="ConfirmDeleteButton"
+                Text="{Loc 'character-setup-gui-character-picker-button-confirm-delete-button'}"
+                VerticalAlignment="Center"
+                Visible="False"
+                StyleClasses="LuaMLobbyPrimary"/>
+
+    </BoxContainer>
+</ContainerButton>

@@ -1,0 +1,1396 @@
+# 14x97mm - L85
+
+- type: entity
+  id: 20mmBulletBase
+  parent: BaseBullet
+  abstract: true
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 10
+        Blunt: 25
+        Piercing: 25
+  - type: ShipWeaponProjectile
+  - type: TimedDespawn
+    lifetime: 2
+  - type: PointLight
+    castShadows: false # LuaM
+    radius: 3.5
+    energy: 0.5
+  - type: RadarBlip
+    scale: 0.4
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: Fixtures
+    fixtures:
+      projectile:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.15,-0.15,0.15,0.15" # Slightly larger hitbox
+        hard: false
+        mask:
+        - Impassable
+        - BulletImpassable
+
+- type: entity
+  id: 20mmBullet
+  name: 14x97mm bullet
+  parent: 20mmBulletBase
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 75
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/50_armorpiercing_machinegun_casing.rsi
+    layers:
+    - state: base-projectile
+  - type: PointLight
+    castShadows: false # LuaM
+    color: orange
+
+- type: entity
+  id: 20mmBulletAS # Antishield
+  name: 14x97mm bullet (AS)
+  parent: 20mmBulletBase
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 25
+        Radiation: 600
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/50_armorpiercing_machinegun_casing.rsi
+    layers:
+    - state: base-projectile
+  - type: PointLight
+    castShadows: false # LuaM
+    color: orange
+
+
+# 30mm - Draupnir
+
+- type: entity
+  id: 30mmBullet
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 220
+  - type: ShipWeaponProjectile
+  - type: TimedDespawn
+    lifetime: 3
+  - type: PointLight
+    castShadows: false # LuaM
+    radius: 3.5
+    energy: 0.5
+  - type: RadarBlip
+    scale: 0.5
+    shape: Circle
+    radarColor: "#FFFFFF"
+- type: entity
+  id: 30mmBulletHE
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 120
+  - type: ShipWeaponProjectile
+  - type: TimedDespawn
+    lifetime: 3
+  - type: PointLight
+    castShadows: false # LuaM
+    radius: 3.5
+    energy: 0.5
+  - type: RadarBlip
+    scale: 0.5
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 2
+    intensitySlope: 2
+    maxIntensity: 1
+    tileBreakScale: 3
+
+# 25x170mm - AC-35
+
+- type: entity
+  id: 35mmBulletAP
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 300
+  - type: ShipWeaponProjectile
+  - type: TimedDespawn
+    lifetime: 2.2
+  - type: PointLight
+    castShadows: false # LuaM
+    radius: 3.5
+    energy: 0.5
+  - type: RadarBlip
+    scale: 1.15
+    shape: Arrow
+    radarColor: "#1df1f5"
+- type: entity
+  id: 35mmBulletHE
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 160
+  - type: ShipWeaponProjectile
+  - type: TimedDespawn
+    lifetime: 2.2
+  - type: PointLight
+    castShadows: false # LuaM
+    radius: 3.5
+    energy: 0.5
+  - type: RadarBlip
+    scale: 0.5
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 2
+    intensitySlope: 2
+    maxIntensity: 1
+    tileBreakScale: 3
+
+# 40x360mm
+# 57mm
+
+- type: entity
+  id: 57mmBulletHE
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Blunt: 65
+        Piercing: 75
+  - type: Ammo
+    muzzleFlash: MuzzleFlashEffectAk570
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 57mmHE
+    scale: 1, 1
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 0.7
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 4.5
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#FCBA03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 18 # totalIntensity goes first, please.
+    intensitySlope: 2
+    maxIntensity: 2
+    maxTileBreak: 1
+    tileBreakScale: 3
+
+- type: entity
+  id: 57mmBulletSmart
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Blunt: 55
+        Piercing: 65
+  - type: Ammo
+    muzzleFlash: MuzzleFlashEffectAk570
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 57mmHMNG
+    scale: 1, 1
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 0.7
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 7
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#FCBA03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 18 # totalIntensity goes first, please.
+    intensitySlope: 5
+    maxIntensity: 6
+    maxTileBreak: 1
+    tileBreakScale: 3
+  - type: TargetSeeking
+    acceleration: 350
+    detectionRange: 1000
+    scanArc: 20
+    launchSpeed: 204
+    maxSpeed: 250
+    trackDelay: 0.1
+    trackingAlgorithm: Direct
+
+- type: entity
+  id: 57mmBulletSACLOS
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Blunt: 55
+        Piercing: 60
+  - type: Ammo
+    muzzleFlash: MuzzleFlashEffectAk570
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 57mmSACLOS
+    scale: 1, 1
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 0.7
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 7
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#FCBA03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 18 # totalIntensity goes first, please.
+    intensitySlope: 5
+    maxIntensity: 6
+    maxTileBreak: 1
+    tileBreakScale: 3
+  - type: TargetGuided
+    turnRate: 15
+    acceleration: 30
+    launchSpeed: 220
+    maxSpeed: 250
+    maxLifetime: 7
+    fallbackTime: 5
+
+# 90mm
+
+- type: entity
+  id: 90mmBulletBase
+  name: shell
+  parent: BaseBulletTrigger
+  abstract: true
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TimedDespawn
+    lifetime: 4.2
+  - type: PointLight
+    castShadows: false # LuaM
+    radius: 3.5
+    energy: 0.5
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 0.8
+    shape: Circle
+    radarColor: "#FFFFFF"
+- type: entity
+  id: 90mmBulletHE
+  parent: 90mmBulletBase
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 25
+        Structural: 20
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 90mmHE
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 45
+    intensitySlope: 4
+    maxIntensity: 3
+    maxTileBreak: 1
+    tileBreakScale: 3
+  - type: PointLight
+    castShadows: false # LuaM
+    color: orange
+
+- type: entity
+  id: 90mmBulletAP
+  parent: 90mmBulletBase
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 70
+        Structural: 600
+    penetrationThreshold: 1000
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 90mmAP
+  - type: PointLight
+    castShadows: false # LuaM
+    color: orange
+
+- type: entity
+  id: 90mmBulletFlak
+  parent: 90mmBulletBase
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 70
+        Structural: 100
+    penetrationThreshold: 500
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 90mmFLAK
+  - type: PointLight
+    castShadows: false # LuaM
+    color: orange
+  - type: RadarBlip
+    scale: 2.5
+    shape: Triangle
+    radarColor: "#1df5cd"
+  - type: ProjectileGrenade
+    fillPrototype: Shrapnel90mmFlak
+    capacity: 12 # lag!
+    minVelocity: 8
+    maxVelocity: 8
+    randomAngle: true
+  - type: TriggerOnProximity
+    requiresAnchored: false
+    enabled: true
+    shape:
+      !type:PhysShapeCircle
+      radius: 5
+      mask:
+      - BulletImpassable
+      - Opaque
+  - type: ContainerContainer
+    containers:
+      cluster-payload: !type:Container
+
+- type: entity
+  id: 90mmBulletMinelayer
+  name: 57x460mm mine-laying projectile
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 70
+        Structural: 100
+    penetrationThreshold: 500
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 90mmMINE
+  - type: PointLight
+    castShadows: false # LuaM
+    color: orange
+  - type: RadarBlip
+    scale: 2.5
+    shape: Triangle
+    radarColor: "#1df5cd"
+  - type: TriggerOnSpawn
+    timerOnly: true
+  - type: TimedDespawn
+    lifetime: 1.2 # LuaM: 1 > 1.2
+  - type: ProjectileGrenade
+    fillPrototype: NavalMine90mm
+    capacity: 3
+    minVelocity: 2
+    maxVelocity: 2
+    randomAngle: true
+  - type: ContainerContainer
+    containers:
+      cluster-payload: !type:Container
+
+- type: entity
+  id: NavalMine90mm
+  name: naval mine
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    noRot: false
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: mine
+    scale: 0.1, 0.1
+  - type: Clickable
+  - type: LagCompensation
+  - type: Projectile
+    deleteOnCollide: true
+    damage:
+      types:
+        Blunt: 5
+    armorPenetration: 0
+    penetrationThreshold: 5
+  - type: Physics
+    bodyStatus: InAir
+    angularDamping: 50
+    linearDamping: 50
+    fixedRotation: False
+    bodyType: Dynamic
+  - type: TileFrictionModifier
+    modifier: 100000
+  - type: Fixtures
+    fixtures:
+      projectile:
+        shape:
+          !type:PhysShapeCircle
+          radius: 2
+        mask:
+        - ItemMask # BulletImpassable
+  - type: TriggerOnCollide
+    fixtureID: projectile
+  - type: TriggerOnProximity
+    requiresAnchored: false
+    enabled: true
+    shape:
+      !type:PhysShapeCircle
+      radius: 5
+      mask:
+      - Impassable
+      - Opaque
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: HardBomb
+    totalIntensity: 50
+    intensitySlope: 5
+    maxIntensity: 400
+    tileBreakScale: 3
+  - type: RadarBlip
+    scale: 0.7
+    shape: Circle
+    radarColor: "#1df5cd"
+  - type: TimedDespawn
+    lifetime: 1800
+  - type: TargetSeeking # This is ultra-giga jank, it's the only way I could get it to slow down instead of going on forever.
+    arcLines: false
+    scanArc: 0
+    launchSpeed: 0
+    maxSpeed: 3
+
+# 85x680mm
+
+- type: entity
+  id: 140mmBulletAPHE
+  name: 85x680mm APHE projectile
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 250
+        Piercing: 75
+    penetrationThreshold: 1500
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 150mmAP
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 1.1
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 2.58 # LuaM: 4 > 2.58, same range at the faster muzzle speed
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#FCBA03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    deleteAfterExplosion: false
+    explosionType: Default
+    totalIntensity: 40
+    intensitySlope: 5
+    maxIntensity: 25
+    maxTileBreak: 2
+    tileBreakScale: 3
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+
+- type: entity
+  id: Shrapnel90mmFlak
+  name: shrapnel
+  categories: [ HideSpawnMenu ]
+  parent: BaseBullet
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles2.rsi
+    state: buckshot
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 5
+        Slash: 10 # worry not. missiles take 1 million slash.
+    armorPenetration: 0
+    penetrationThreshold: 200
+  - type: Fixtures
+    fixtures:
+      projectile:
+        shape: !type:PhysShapeCircle
+          radius: 4
+        hard: false
+        mask:
+        - Impassable
+        - BulletImpassable
+      fly-by:
+        shape: !type:PhysShapeCircle
+          radius: 1.5
+        layer:
+        - Impassable
+        - MidImpassable
+        - HighImpassable
+        - LowImpassable
+        hard: False
+  - type: RadarBlip
+    scale: 2
+    shape: Circle
+    radarColor: "#1df5cd"
+  - type: TimedDespawn
+    lifetime: 0.4
+
+# 140mm
+
+- type: entity
+  id: 140mmBulletSACLOS
+  name: 85x680mm SACLOS projectile
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 250
+        Piercing: 75
+    penetrationThreshold: 1500
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 150mmSACLOS
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 1.1
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 4
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#FCBA03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    deleteAfterExplosion: false
+    explosionType: Default
+    totalIntensity: 30
+    intensitySlope: 5
+    maxIntensity: 25
+    maxTileBreak: 2
+    tileBreakScale: 3
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+  - type: TargetGuided
+    turnRate: 15
+    acceleration: 20
+    launchSpeed: 220
+    maxSpeed: 250
+    maxLifetime: 8
+    fallbackTime: 5
+
+# 220mm
+
+- type: entity
+  id: 220mmBulletAPHE
+  name: 130x820mm APHE projectile
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 12000
+        Blunt: 250
+    penetrationThreshold: 3000
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 220mmAPHE
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 1.4
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 3.26 # LuaM: 5.15 > 3.26, same range at the faster muzzle speed
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#FCBA03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    deleteAfterExplosion: false
+    explosionType: Default
+    totalIntensity: 90
+    intensitySlope: 5
+    maxIntensity: 60
+    maxTileBreak: 2
+    tileBreakScale: 3
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+
+- type: entity
+  id: 220mmBulletHE
+  name: 130x820mm HE projectile
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 200
+        Blunt: 200
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 220mmHE
+    scale: 2, 2
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 1.4
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 3.25 # LuaM: 5.15 > 3.25, same range at the faster muzzle speed
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#FCBA03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    # LuaM: all three x1.25 together, so the blast hits 25% harder over the same radius
+    totalIntensity: 750 # LuaM: 600 > 750
+    intensitySlope: 15 # LuaM: 12 > 15
+    maxIntensity: 20 # LuaM: 16 > 20
+    maxTileBreak: 3
+    tileBreakScale: 3
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+
+- type: entity
+  id: 220mmPelletHE
+  name: 130x820mm HE cluster-projectile
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 200
+        Blunt: 200
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/630_armorpiercing_shell_casing.rsi
+    layers:
+    - state: base-projectile
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 0.7
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 2.53 # LuaM: 4 > 2.53, same range at the faster muzzle speed
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#FCBA03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: HardBombShipGun
+    totalIntensity: 120
+    intensitySlope: 12
+    maxIntensity: 50
+    maxTileBreak: 3
+    tileBreakScale: 3
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+
+- type: entity
+  id: 220mmPelletHESpread
+  categories: [ HideSpawnMenu ]
+  parent: 220mmPelletHE
+  components:
+  - type: ProjectileSpread
+    proto: 220mmPelletHE
+    count: 6
+    spread: 3
+
+- type: entity
+  id: 220mmPelletSmart
+  name: 130x820mm HMNG cluster-projectile
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 800
+        Blunt: 200
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/630_armorpiercing_shell_casing.rsi
+    layers:
+    - state: base-projectile
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 0.7
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 15 # pack hunter
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#FCBA03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: HardBombShipGun
+    totalIntensity: 60
+    intensitySlope: 12
+    maxIntensity: 50
+    maxTileBreak: 3
+    tileBreakScale: 3
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+  - type: TargetSeeking
+    acceleration: 150
+    detectionRange: 1000
+    scanArc: 20
+    launchSpeed: 200
+    maxSpeed: 200
+    trackDelay: 0
+    trackingAlgorithm: Direct
+
+- type: entity
+  id: 220mmPelletSmartSpread
+  categories: [ HideSpawnMenu ]
+  parent: 220mmPelletSmart
+  components:
+  - type: ProjectileSpread
+    proto: 220mmPelletSmart
+    count: 6
+    spread: 6
+
+# 255mm
+
+- type: entity
+  id: 255mmBulletAPHE
+  name: 203x940mm APHE projectile
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 14000
+        Blunt: 300
+    penetrationThreshold: 7000
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 255mmAPHE
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 1.6
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 4.32 # LuaM: 5.5 > 4.32, same range at the faster muzzle speed
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#fc5a03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    deleteAfterExplosion: false
+    explosionType: Default
+    totalIntensity: 500
+    intensitySlope: 10
+    maxIntensity: 10
+    tileBreakScale: 3
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+
+- type: entity
+  id: 255mmBulletEMP
+  name: 203x940mm EMP projectile
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 500
+        Blunt: 300
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 255mmEMP
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 1.6
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 5.5 # LuaM: 7 > 5.5, same range at the faster muzzle speed
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#035EFC"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 30
+    intensitySlope: 5
+    maxIntensity: 5
+    tileBreakScale: 3
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+  - type: EmpOnTrigger
+    range: 10
+    energyConsumption: 2000000
+    disableDuration: 5
+
+- type: entity
+  id: 255mmBulletMinelayer
+  name: 203x940mm mine-laying projectile
+  parent: BaseBullet
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 70
+        Structural: 100
+    penetrationThreshold: 500
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 255mmMINE
+  - type: PointLight
+    castShadows: false # LuaM
+    color: orange
+  - type: RadarBlip
+    scale: 2.5
+    shape: Triangle
+    radarColor: "#1df5cd"
+  - type: TriggerOnSpawn
+    timerOnly: true
+  - type: TimedDespawn
+    lifetime: 1 # LuaM: 0.79 > 1
+  - type: ProjectileGrenade
+    fillPrototype: NavalMine255mm
+    capacity: 6
+    minVelocity: 2
+    maxVelocity: 2
+    randomAngle: true
+  - type: ContainerContainer
+    containers:
+      cluster-payload: !type:Container
+
+- type: entity
+  id: NavalMine255mm
+  name: naval mine
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    noRot: false
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: mine
+  - type: Clickable
+  - type: LagCompensation
+  - type: Projectile
+    deleteOnCollide: true
+    damage:
+      types:
+        Blunt: 5
+    armorPenetration: 0
+    penetrationThreshold: 5
+  - type: Physics
+    bodyStatus: InAir
+    angularDamping: 50
+    linearDamping: 50
+    fixedRotation: False
+    bodyType: Dynamic
+  - type: TileFrictionModifier
+    modifier: 100000
+  - type: Fixtures
+    fixtures:
+      projectile:
+        shape:
+          !type:PhysShapeCircle
+          radius: 2
+        mask:
+        - ItemMask # BulletImpassable
+  - type: TriggerOnCollide
+    fixtureID: projectile
+  - type: TriggerOnProximity
+    requiresAnchored: false
+    enabled: true
+    shape:
+      !type:PhysShapeCircle
+      radius: 5
+      mask:
+      - Impassable
+      - Opaque
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: HardBomb
+    totalIntensity: 1500
+    intensitySlope: 5
+    maxIntensity: 400
+    tileBreakScale: 3
+  - type: RadarBlip
+    scale: 1
+    shape: Circle
+    radarColor: "#1df5cd"
+  - type: TimedDespawn
+    lifetime: 3600
+  - type: TargetSeeking # This is ultra-giga jank, it's the only way I could get it to slow down instead of going on forever.
+    arcLines: false
+    scanArc: 0
+    launchSpeed: 0
+    maxSpeed: 3
+
+# CHARON
+
+- type: entity
+  id: ShipRailgunProjectile
+  name: M381 CHARON 280mm 26.5 kg slug
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 9000
+        Blunt: 5000
+    penetrationThreshold: 36000
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
+    layers:
+    - state: omnilaser
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 1.2 # very small but very fast - beware!
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 3.1 # ~2.4 km range
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#19AFFF"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    deleteAfterExplosion: false
+    explosionType: Default
+    totalIntensity: 10
+    intensitySlope: 10
+    maxIntensity: 10
+    tileBreakScale: 3
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+
+- type: entity
+  id: ShipRailgunProjectileEMP
+  name: M381 CHARON 280mm 26.5 kg EMP slug
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 5000
+        Blunt: 3000
+        Radiation: 200000 # Shield-killer 9k
+    penetrationThreshold: 3000
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
+    layers:
+    - state: omnilaser
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 1.2 # very small but very fast - beware!
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 3.1 # ~2.4 km range
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#2e50d9"
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+
+- type: entity
+  id: ShipRailgunProjectileAphe
+  name: M381 CHARON 280mm 26.5kg APHE slug
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 7000
+        Blunt: 3000
+    penetrationThreshold: 8000
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
+    layers:
+    - state: omnilaser
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 1.2 # very small but very fast - beware!
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 1.7
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#19AFFF"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    deleteAfterExplosion: false
+    explosionType: HardBomb
+    totalIntensity: 1000
+    intensitySlope: 25
+    maxIntensity: 450
+    tileBreakScale: 3
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+
+- type: entity
+  id: ShipRailgunProjectileSubnuclear
+  name: M381 CHARON 280mm 1.5kt nuclear slug
+  description: Once the genie is out of the bottle, there's no putting it back inside, Tarkhan.
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 125000
+        Blunt: 5000
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/projectiles_tg.rsi
+    layers:
+    - state: omnilaser
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 1.2 # very small but very fast - beware!
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 1.7 # ~2.4 km range
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#19AFFF"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: HardBomb
+    totalIntensity: 13000
+    intensitySlope: 5
+    maxIntensity: 500
+    tileBreakScale: 3
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+
+# Syndicate
+
+# Adder Cannister Shells
+
+- type: entity
+  id: AdderBullet
+  name: AdderBullet
+  parent: 20mmBulletBase
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Piercing: 45
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/50_armorpiercing_machinegun_casing.rsi
+    layers:
+    - state: base-projectile
+  - type: PointLight
+    castShadows: false # LuaM
+    color: orange
+
+- type: entity
+  id: AdderSpread
+  categories: [ HideSpawnMenu ]
+  parent: AdderBullet
+  components:
+  - type: ProjectileSpread
+    proto: AdderBullet
+    count: 6
+    spread: 5
+
+# 380x1120mm LEVIATHAN Shells
+
+- type: entity
+  id: ShipLeviathanProjectile
+  name: LEVIATHAN 380x1120mm projectile
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 12000
+        Blunt: 2000
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/630_armorpiercing_shell_casing.rsi
+    layers:
+    - state: base-projectile
+    scale: 2, 2
+  - type: Ammo
+    muzzleFlash: null
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 2
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 4.05 # LuaM: 7.2 > 4.05, same range at the faster muzzle speed #3.2km - Its 520mm after all.
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#fc5a03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 1900
+    intensitySlope: 8
+    maxIntensity: 90
+    tileBreakScale: 3
+  - type: GatheringProjectile
+  - type: MiningGatheringSoft
+  - type: MiningGatheringHard
+
+# Drone
+
+- type: entity
+  id: ShipShardProjectile
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 300
+        Blunt: 50
+        Piercing: 50
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 57mmHE
+    scale: 1, 1
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 1
+    shape: Circle
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 5
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#FCBA03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 12
+    intensitySlope: 2
+    maxIntensity: 2
+    tileBreakScale: 3
+
+- type: entity
+  id: ShipFragmentProjectile
+  parent: ShipShardProjectile
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 200
+        Blunt: 60
+        Piercing: 10
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 6
+    intensitySlope: 2
+    maxIntensity: 2
+    tileBreakScale: 3
+  - type: ProjectileKnockback
+    knockback: 25
+
+- type: entity
+  id: ShipPinholeProjectile
+  parent: BaseBulletTrigger
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Projectile
+    damage:
+      types:
+        Structural: 400
+        Blunt: 200
+        Piercing: 100
+  - type: Sprite
+    sprite: _Mono/Objects/SpaceArtillery/shells.rsi
+    layers:
+    - state: 90mmAP
+    scale: 0.8, 2
+  - type: ShipWeaponProjectile
+  - type: RadarBlip
+    scale: 2
+    shape: Arrow
+    radarColor: "#FFFFFF"
+  - type: TimedDespawn
+    lifetime: 4
+  - type: PointLight
+    castShadows: false # LuaM
+    color: "#FCBA03"
+  - type: ExplodeOnTrigger
+  - type: Explosive
+    explosionType: Default
+    totalIntensity: 45
+    intensitySlope: 5
+    maxIntensity: 5
+    tileBreakScale: 3
+  - type: ProjectileKnockback
+    knockback: 75 # giga evil
+
+# Flares - SUNNY
+- type: entity
+  id: SparkFlare
+  name: Signal Emitter
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: TargetSeekingTarget
+  - type: Physics
+    bodyType: Dynamic
+    fixedRotation: false
+  - type: EmbeddableProjectile
+    deleteOnRemove: true
+  - type: Fixtures
+    fixtures:
+      projectile:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.1,-0.1,0.1,0.1"
+        mask:
+        - ItemMask
+  - type: Sprite
+    sprite: Objects/Weapons/Guns/Projectiles/magic.rsi
+    state: magicm_cyan
+    scale: 0.3,0.3
+  - type: TimedDespawn
+    lifetime: 40
+  - type: AmbientSound
+    enabled: true
+    volume: -10
+    range: 3
+    sound:
+      path: /Audio/Ambience/Objects/light_hum.ogg
+      params:
+        loop: true
+  - type: PointLight
+    enabled: true
+    color: "#CF0E0E"
+    radius: 9.0
+    energy: 3.0
+  - type: RadarBlip
+    scale: 4
+    shape: Square
+  - type: Projectile
+    deleteOnCollide: false
+    damage:
+      types:
+        Heat: 0
+
+- type: entity
+  id: ShipSunnyFlare
+  name: ECM Flare
+  parent: SparkFlare
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: RadarBlip
+    radarColor: "#32CD32"
+    scale: 1
+    shape: Hexagon

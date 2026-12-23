@@ -1,0 +1,51 @@
+# Author Info
+# GitHub: ???
+# Discord: ???
+
+# Maintainer Info
+# GitHub: Mace70903
+# Discord: mace_70903
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Empress
+  parent: BaseVessel
+  name: NSF Empress
+  description: Большой патрульный корабль, способный нести до 4 меньших, более быстрых ударных кораблей. Флагманское судно НФСР.
+  price: 165000 #Appraisal value is 146000
+  category: Large
+  group: Security
+  access: Bailiff
+  shuttlePath: /Maps/_NF/Shuttles/Nfsd/empress.yml
+  guidebookPage: ShipyardEmpress
+  class:
+  - Capital
+  engine:
+  - AME
+
+- type: gameMap
+  id: Empress
+  mapName: 'NSF Empress'
+  mapPath: /Maps/_NF/Shuttles/Nfsd/empress.yml
+  minPlayers: 0
+  stations:
+    Empress:
+      stationProto: StandardFrontierSecurityVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Empress {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            Bailiff: [ 0, 0 ]
+            SeniorOfficer: [ 0, 0 ]
+            Brigmedic: [ 0, 0 ]
+            NFDetective: [ 0, 0 ]
+            Deputy: [ 0, 0 ]
+            Cadet: [ 0, 0 ]
+            # Others:
+            PublicAffairsLiaison: [ 0, 0 ]
+            Prisoner: [ 0, 0 ]

@@ -1,0 +1,21 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+- type: damageModifierSet
+  id: Fur
+  coefficients:
+    Blunt: 1
+    Piercing: 1
+    Slash: 1
+    Cold: 0.5
+    Heat: 1.5
+    Poison: 1
+
+- type: damageModifierSet
+  id: Ariral
+  coefficients:
+    Blunt: 0.8
+    Slash: 1.15
+    Piercing: 1.15
+    Cold: 1.2
+    Poison: 0.1
+    Radiation: 1.2
+    Bloodloss: 1.1

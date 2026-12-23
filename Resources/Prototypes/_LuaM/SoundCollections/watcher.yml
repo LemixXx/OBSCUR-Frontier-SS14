@@ -1,0 +1,35 @@
+# LuaCorp - This file is licensed under AGPLv3
+# Copyright (c) 2026 LuaCorp Contributors
+# See AGPLv3.txt for details.
+#
+# Frontier adaptation: all donor Watcher sounds are Custom-licensed (INFRA game
+# audio by Loiste Interactive, see donor attributions.yml) and were NOT ported.
+# Collections below reuse existing permissively-licensed sounds already in this
+# repository, keeping the donor logic (fact stinger / escape screech / whisper
+# ambience / fall thud).
+
+- type: soundCollection
+  id: LuaMWatcherAmbience
+  files:
+  - /Audio/_NF/Effects/bloodcult/whispers.ogg
+  - /Audio/Ambience/spookyspace1.ogg
+  - /Audio/Ambience/spookyspace2.ogg
+
+- type: soundCollection
+  id: LuaMWatcherFact
+  files:
+  - /Audio/_NF/Effects/bloodcult/ghost-scream.ogg
+  - /Audio/Machines/airlock_creaking.ogg
+
+- type: soundCollection
+  id: LuaMWatcherDown
+  files:
+  - /Audio/Effects/bodyfall1.ogg
+  - /Audio/Effects/bodyfall2.ogg
+  - /Audio/Effects/bodyfall3.ogg
+
+- type: soundCollection
+  id: LuaMWatcherEscape
+  files:
+  - /Audio/Machines/airlock_creaking.ogg
+  - /Audio/Effects/falling.ogg

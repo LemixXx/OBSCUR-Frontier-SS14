@@ -1,0 +1,191 @@
+<lobbyUi:LobbyGui
+    xmlns="https://spacestation14.io"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+    xmlns:cc="clr-namespace:Content.Client.Administration.UI.CustomControls"
+    xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+    xmlns:vote="clr-namespace:Content.Client.Voting.UI"
+    xmlns:lobbyUi="clr-namespace:Content.Client.Lobby.UI"
+    xmlns:info="clr-namespace:Content.Client.Info"
+    xmlns:widgets="clr-namespace:Content.Client.UserInterface.Systems.Chat.Widgets">
+    <!-- Background: server lobby art, darkened; opaque scene/cards below cover it (no light art over cards) -->
+    <TextureRect Access="Public" VerticalExpand="True" HorizontalExpand="True" Name="Background"
+                 Stretch="KeepAspectCovered" ModulateSelfOverride="#402020" />
+    <BoxContainer Name="MainContainer" VerticalExpand="True" HorizontalExpand="True" Orientation="Horizontal"
+                  Margin="12 12 12 12" SeparationOverride="10">
+        <SplitContainer State="Auto" ResizeMode="NotResizable" HorizontalExpand="True">
+            <!-- Left + center (hero); character setup state is injected here -->
+            <BoxContainer Name="LeftSide" Orientation="Vertical" SeparationOverride="4" HorizontalExpand="True">
+                <Control Name="DefaultState" VerticalExpand="True">
+                    <BoxContainer Orientation="Vertical" SeparationOverride="10">
+                        <!-- Header: brand + info links (Rules/Guidebook/Changelog with badge live inside LinkBanner) -->
+                        <PanelContainer StyleClasses="LuaMLobbyPanelDark">
+                            <BoxContainer Orientation="Horizontal" SeparationOverride="12">
+                                <PanelContainer MinSize="46 46" VerticalAlignment="Center">
+                                    <PanelContainer.PanelOverride>
+                                        <gfx:StyleBoxFlat BackgroundColor="#1C0F0F" BorderColor="#FF4D4D"
+                                                          BorderThickness="2"
+                                                          ContentMarginLeftOverride="6" ContentMarginRightOverride="6"
+                                                          ContentMarginTopOverride="9" ContentMarginBottomOverride="9" />
+                                    </PanelContainer.PanelOverride>
+                                    <Label Text="OB" HorizontalAlignment="Center"
+                                           StyleClasses="LuaMLobbyTitle" FontColorOverride="#FF4D4D" />
+                                </PanelContainer>
+                                <BoxContainer Orientation="Vertical" VerticalAlignment="Center">
+                                    <Label Text="{Loc 'hud-lobby-brand'}"
+                                           StyleClasses="LuaMLobbyTitle" FontColorOverride="#FFEcec" />
+                                    <Label Text="{Loc 'hud-lobby-brand-sub'}"
+                                           StyleClasses="LuaMLobbyMark" FontColorOverride="#967575" />
+                                </BoxContainer>
+                                <info:LinkBanner Name="LinkBanner" VerticalAlignment="Center" HorizontalExpand="True" />
+                            </BoxContainer>
+                        </PanelContainer>
+                        <!-- Middle row: character column + hero -->
+                        <BoxContainer Orientation="Horizontal" VerticalExpand="True" SeparationOverride="10">
+                            <!-- Left column: character card + activity (existing data only, no tooltip overlay) -->
+                            <BoxContainer Orientation="Vertical" SeparationOverride="10" MinSize="260 0">
+                                <lobbyUi:LobbyCharacterPreviewPanel Name="CharacterPreview" Access="Public" />
+                                <PanelContainer Name="ActivityPanel" Access="Public" StyleClasses="LuaMLobbyPanel"
+                                                Visible="False">
+                                    <BoxContainer Orientation="Vertical" SeparationOverride="4">
+                                        <BoxContainer Orientation="Horizontal">
+                                            <Label Text="{Loc 'hud-lobby-activity-heading'}"
+                                                   StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D"
+                                                   HorizontalExpand="True" />
+                                            <Label Text="{Loc 'hud-lobby-activity-mark'}"
+                                                   StyleClasses="LuaMLobbyMark" FontColorOverride="#967575" />
+                                        </BoxContainer>
+                                        <RichTextLabel Name="PlaytimeComment" Visible="False" Access="Public"
+                                                       HorizontalExpand="True" StyleClasses="LuaMLobbyBody" />
+                                    </BoxContainer>
+                                </PanelContainer>
+                                <Control VerticalExpand="True" />
+                            </BoxContainer>
+                            <!-- Center hero: opaque dark scene; title (ServerName is set by LobbyState to the brand) + fixed bottom cards row -->
+                            <PanelContainer StyleClasses="LuaMLobbyScene" HorizontalExpand="True">
+                                <BoxContainer Orientation="Vertical" SeparationOverride="8">
+                                    <BoxContainer Orientation="Vertical" Margin="4 4 4 0" SeparationOverride="2">
+                                        <Label Name="ServerName" Access="Public" ClipText="True"
+                                               StyleClasses="LuaMLobbyTitle" FontColorOverride="#FF4D4D" />
+                                        <Label Text="{Loc 'hud-lobby-hero-subtitle'}" ClipText="True"
+                                               StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" />
+                                    </BoxContainer>
+                                    <Control VerticalExpand="True" MinHeight="24" />
+                                    <!-- Fixed bottom row: Round / Updates / Vote cards in normal flow, never over the scene title -->
+                                    <BoxContainer Orientation="Horizontal" SeparationOverride="8">
+                                        <PanelContainer StyleClasses="LuaMLobbyPanel" MinWidth="292">
+                                            <BoxContainer Orientation="Vertical" SeparationOverride="6">
+                                                <Label Text="{Loc 'hud-lobby-round-heading'}"
+                                                       StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D"
+                                                       HorizontalAlignment="Center" />
+                                                <Label Name="StartTime" Access="Public" HorizontalAlignment="Center"
+                                                       StyleClasses="LuaMLobbyBalance" FontColorOverride="#58D86B" />
+                                                <BoxContainer Orientation="Horizontal" SeparationOverride="8"
+                                                              HorizontalAlignment="Center">
+                                                    <cc:UICommandButton Command="observe" Name="ObserveButton" Access="Public"
+                                                                        Text="{Loc 'ui-lobby-observe-button'}"
+                                                                        StyleClasses="LuaMLobbyButton" MinWidth="120"
+                                                                        WindowType="{x:Type lobbyUi:ObserveWarningWindow}" />
+                                                    <Button Name="ReadyButton" Access="Public" ToggleMode="True"
+                                                            Text="{Loc 'ui-lobby-ready-up-button'}"
+                                                            StyleClasses="LuaMLobbyPrimary" MinWidth="140" />
+                                                </BoxContainer>
+                                            </BoxContainer>
+                                        </PanelContainer>
+                                        <PanelContainer StyleClasses="LuaMLobbyPanel" HorizontalExpand="True" MinWidth="160">
+                                            <BoxContainer Orientation="Vertical" SeparationOverride="6">
+                                                <Label Text="{Loc 'hud-lobby2-updates-heading'}"
+                                                       StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                                                <Button Name="UpdatesButton" Access="Public"
+                                                        Text="{Loc 'hud-lobby2-updates-button'}"
+                                                        StyleClasses="LuaMLobbyButton" HorizontalExpand="True" MinHeight="40" />
+                                            </BoxContainer>
+                                        </PanelContainer>
+                                        <PanelContainer StyleClasses="LuaMLobbyPanel" HorizontalExpand="True" MinWidth="324">
+                                            <BoxContainer Orientation="Vertical" SeparationOverride="4">
+                                                <Label Text="{Loc 'hud-lobby2-vote-heading'}"
+                                                       StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                                                <BoxContainer Orientation="Vertical" SeparationOverride="4" Name="VoteContainer"
+                                                              Access="Public" HorizontalAlignment="Center" />
+                                            </BoxContainer>
+                                        </PanelContainer>
+                                    </BoxContainer>
+                                </BoxContainer>
+                            </PanelContainer>
+                        </BoxContainer>
+                        <!-- Footer: existing dev links + lobby soundtrack -->
+                        <PanelContainer StyleClasses="LuaMLobbyPanelDark">
+                            <BoxContainer Orientation="Horizontal" SeparationOverride="12">
+                                <info:DevInfoBanner Name="DevInfoBanner" VerticalExpand="false" VerticalAlignment="Center" />
+                                <Control HorizontalExpand="True" />
+                                <RichTextLabel Name="LobbySong" Access="Public" VerticalAlignment="Center" />
+                            </BoxContainer>
+                        </PanelContainer>
+                    </BoxContainer>
+                </Control>
+                <!-- Character setup state -->
+                <!-- This is injected on startup. Funky! -->
+                <Control Access="Public" Visible="False" Name="CharacterSetupState" VerticalExpand="True" HorizontalExpand="True" />
+            </BoxContainer>
+            <!-- Right panel: server info + lobby chat (input at card bottom) + actions. Width clamped in LobbyState. -->
+            <PanelContainer Name="RightSide" Access="Public" StyleClasses="LuaMLobbyPanel" HorizontalAlignment="Right" VerticalExpand="True"
+                            VerticalAlignment="Stretch" MinSize="340 0">
+                <BoxContainer Orientation="Vertical" HorizontalExpand="True" SeparationOverride="8">
+                    <!-- Margin right reserves space for the CollapseButton overlay so it cannot cover the mark -->
+                    <BoxContainer Orientation="Horizontal" MinSize="0 24" Name="HeaderContainer" Access="Public"
+                                  SeparationOverride="4" Margin="0 0 28 0">
+                        <Label Text="{Loc 'ui-lobby-server-info-block'}"
+                               StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D"
+                               VAlign="Center" HorizontalExpand="True" />
+                        <Label Text="{Loc 'hud-lobby-server-mark'}"
+                               StyleClasses="LuaMLobbyMark" FontColorOverride="#967575" VAlign="Center" />
+                    </BoxContainer>
+                    <!-- ServerInfo stays disabled on Frontier: multistation breaks the blob, see git history -->
+                    <Label Name="StationTime" Access="Public" ClipText="True"
+                           StyleClasses="LuaMLobbyBody" FontColorOverride="#FFEcec" />
+                    <Label Name="ServerNameInfo" Access="Public" Visible="False" ClipText="True"
+                           StyleClasses="LuaMLobbyDim" FontColorOverride="#967575" />
+                    <controls:HLine Color="#4D2A2A" Thickness="1" />
+                    <BoxContainer Orientation="Horizontal">
+                        <Label Text="{Loc 'hud-lobby-chat-heading'}"
+                               StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" HorizontalExpand="True" />
+                        <Label Text="{Loc 'hud-lobby-chat-mark'}"
+                               StyleClasses="LuaMLobbyMark" FontColorOverride="#967575" />
+                    </BoxContainer>
+                    <widgets:ChatBox Name="Chat" Access="Public" VerticalExpand="True" HorizontalExpand="True" MinSize="280 120" />
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="8">
+                        <Button Name="AHelpButton" Access="Public" Text="{Loc 'ui-lobby-ahelp-button'}"
+                                StyleClasses="LuaMLobbyButton" HorizontalExpand="True" MinHeight="34" />
+                        <vote:VoteCallMenuButton Name="CallVoteButton" StyleClasses="LuaMLobbyButton" HorizontalExpand="True" MinHeight="34" />
+                    </BoxContainer>
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="8">
+                        <Button Name="OptionsButton" Access="Public" StyleClasses="LuaMLobbyButton" MinHeight="34"
+                                Text="{Loc 'ui-lobby-options-button'}" HorizontalExpand="True" />
+                        <Button Name="LeaveButton" Access="Public" StyleClasses="LuaMLobbyButton" MinHeight="34"
+                                Text="{Loc 'ui-lobby-leave-button'}" HorizontalExpand="True" />
+                    </BoxContainer>
+                </BoxContainer>
+                <TextureButton Name="CollapseButton"
+                                TexturePath="filled_right_arrow.svg.192dpi"
+                                HorizontalAlignment="Right"
+                                VerticalAlignment="Top"
+                                Margin="0 2 2 0"
+                                ModulateSelfOverride="#FF8F8F"
+                                Scale="0.5 0.5"/>
+            </PanelContainer>
+        </SplitContainer>
+        <PanelContainer Name="ExpandPanel"
+                        StyleClasses="LuaMLobbyPanel"
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Top"
+                        Margin="0 2 2 0"
+                        Visible="False">
+            <TextureButton Name="ExpandButton"
+                        TexturePath="filled_left_arrow.svg.192dpi"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        ModulateSelfOverride="#FF8F8F"
+                        Scale="0.5 0.5"/>
+        </PanelContainer>
+    </BoxContainer>
+</lobbyUi:LobbyGui>

@@ -1,0 +1,21 @@
+- type: latheRecipePack
+  id: NFScienceBoardsStatic
+  recipes:
+  - BlueprintLithographMachineCircuitboard
+
+- type: latheRecipePack
+  id: NFScience
+  recipes:
+      - JetpackVoid # Frontier
+      - ClothingShoesBootsMagAdv # Frontier
+      - NFClothingShoesBootsJetpack # Frontier
+
+- type: latheRecipePack
+  id: NFBorgChip
+  recipes: 
+      - IdChipBasic
+
+- type: latheRecipePack
+  id: NFBorgChipEmag
+  recipes:
+      - IdChipSyndie

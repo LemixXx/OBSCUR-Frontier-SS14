@@ -1,0 +1,51 @@
+<Document>
+  # ИССЛЕДОВАТЕЛЬСКИЙ ШАТЛОН КЛАССА «ИССЛЕДОВАТЕЛЬ»
+  <Box>
+  <GuideEntityEmbed Entity="ComplexXenoArtifactItem"/>
+  <GuideEntityEmbed Entity="MachineArtifactAnalyzer"/>
+  <GuideEntityEmbed Entity="ComputerTabletopAnalysisConsole"/>
+  <GuideEntityEmbed Entity="ResearchAndDevelopmentServer"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapInvestigator" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 2-3
+
+  [color=#a4885c]Тип генератора энергии:[/color] Солнечная/Урановая
+
+  # Краткое описание трансфера
+
+  «Средний исследовательский шаттл, предназначенный для ксеноархеологических исследований».
+
+  # Функции шаттла
+
+<Box>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Bolt Exterior Airlocks"/>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Power Down Thrusters"/>
+  <GuideEntityEmbed Entity="ButtonFrameGrey" Caption="Toggle Shutters"/>
+  <GuideEntityEmbed Entity="ButtonFrameJanitor" Caption="Toggle Generator Power"/>
+</Box>
+
+  # Наука
+
+  [textlink="Science" link="Science"/]
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

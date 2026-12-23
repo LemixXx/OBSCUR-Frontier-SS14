@@ -1,0 +1,21 @@
+<Document>
+  # ИНЖЕНЕРНЫЙ Шаттл КЛАССА «МОЛОТ»
+  <Box>
+    <GuideEntityEmbed Entity="Screwdriver"/>
+    <GuideEntityEmbed Entity="Wrench"/>
+    <GuideEntityEmbed Entity="EngineeringTechFab"/>
+    <GuideEntityEmbed Entity="BannerEngineering"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ShuttleMapHammer" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-2
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  «Мобильная инженерная платформа для ремонта, модернизации и реконструкции в глубоком космосе».
+
+  [italic]Представлено вам компанией BlueBird Starship Design & Construction.[/italic]
+</Document>

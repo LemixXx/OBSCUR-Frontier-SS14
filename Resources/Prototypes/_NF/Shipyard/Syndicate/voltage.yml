@@ -1,0 +1,32 @@
+- type: vessel
+  id: Voltage
+  parent: BaseVesselAntag
+  name: Voltage
+  description: Небольшой бронированный контрабандный шаттл Синдиката, идеально подходящий для того, чтобы спровоцировать неизбежную кончину Нанотрасена!
+  price: 57000 # Appraised at ~52399.6, x1.05 min markup = 55019.6 (NoShipyardShipArbitrage)
+  category: Medium
+  group: Syndicate
+  shuttlePath: /Maps/_NF/Shuttles/Syndicate/voltage.yml
+  guidebookPage: ShipyardVoltage
+  class:
+  - Cargo
+  - Syndicate
+  engine:
+  - Uranium
+
+- type: gameMap
+  id: Voltage
+  mapName: 'Voltage'
+  mapPath: /Maps/_NF/Shuttles/Syndicate/voltage.yml
+  minPlayers: 0
+  stations:
+    Voltage:
+      stationProto: StandardFrontierAntagVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Voltage {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs: {}

@@ -1,0 +1,67 @@
+# Russian localization. Portions adapted from Frontier en-US and community ru-RU translations:
+# Corvax/Syndicate (MIT), Forge Station, Sector Frontier 14, Monolith-DS (AGPL 3.0); see LEGAL.md and ATTRIBUTION.txt.
+
+marking-SlimeNose-nose = Нос (Профиль)
+
+marking-SlimeNose = Нос (Профиль)
+
+marking-SlimeMouth-mouth = Рот
+
+marking-SlimeMouth = Рот
+
+marking-SlimeBrain-brain = Мозг
+
+marking-SlimeBrain = Мозг
+
+marking-SlimeEyeglow-eyeglow = Свечение глаз
+
+marking-SlimeEyeglow = Свечение глаз
+
+marking-SlimeCore-core = Ядро
+
+marking-SlimeCore = Ядро
+
+marking-SlimeLungs-lungs = Лёгкие
+
+marking-SlimeLungs = Лёгкие
+
+marking-SlimeBonehead-bonehead = Парящий череп
+
+marking-SlimeBonehead = Парящий череп
+
+marking-SlimeBonechest-bonechest = Парящий грудной скелет
+
+marking-SlimeBonechest = Парящий грудной скелет
+
+marking-SlimeBonearmleft-bonearmleft = Парящие кости (Левая рука)
+
+marking-SlimeBonearmleft = Парящие кости (Левая рука)
+
+marking-SlimeBonearmright-bonearmright = Парящие кости (Правая рука)
+
+marking-SlimeBonearmright = Парящие кости (Правая рука)
+
+marking-SlimeBonefootleft-bonefootleft = Парящие кости (Левая стопа)
+
+marking-SlimeBonefootleft = Парящие кости (Левая стопа)
+
+marking-SlimeBonefootright-bonefootright = Парящие кости (Правая стопа)
+
+marking-SlimeBonefootright = Парящие кости (Правая стопа)
+
+marking-SlimeBonehandleft-bonehandleft = Парящие кости (Левая кисть)
+
+marking-SlimeBonehandleft = Парящие кости (Левая кисть)
+
+marking-SlimeBonehandright-bonehandright = Парящие кости (Правая кисть)
+
+marking-SlimeBonehandright = Парящие кости (Правая кисть)
+
+marking-SlimeBonelegleft-bonelegleft = Парящие кости (Левая нога)
+
+marking-SlimeBonelegleft = Парящие кости (Левая нога)
+
+marking-SlimeBonelegright-bonelegright = Парящие кости (Правая нога)
+
+marking-SlimeBonelegright = Парящие кости (Правая нога)
+

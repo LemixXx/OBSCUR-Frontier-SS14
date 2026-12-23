@@ -1,0 +1,298 @@
+#T3
+
+- type: loadout
+  id: ContractorEmotionalPetCarrier
+  name: эмоциональная поддержка домашнего животного
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 10000
+  inhand:
+  - PetCarrierNPCEmotionalSupportSafe
+  groupBy: "PetCrates"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportCat
+  name: эмоциональная поддержка кота
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportCat
+  groupBy: "ESPCats"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportKitten
+  name: эмоциональная поддержка котенка
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportKitten
+  groupBy: "ESPCats"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportCalicoCat
+  name: эмоциональная поддержка ситцевого кота
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportCalicoCat
+  groupBy: "ESPCats"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportCaracalCat
+  name: эмоциональная поддержка кот каракал
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportCaracalCat
+  groupBy: "ESPCats"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportBingusCat
+  name: эмоциональная поддержка кота бингуса
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportBingusCat
+  groupBy: "ESPCats"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportSpaceCat
+  name: эмоциональная поддержка космический кот
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportSpaceCat
+  groupBy: "ESPCats"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportSiameseCat
+  name: эмоциональная поддержка сиамской кошки
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportSiameseCat
+  groupBy: "ESPCats"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportCorgi
+  name: эмоциональная поддержка корги
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportCorgi
+  groupBy: "ESPDogs"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportCorgiPuppy
+  name: эмоциональная поддержка щенка корги
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportCorgiPuppy
+  groupBy: "ESPDogs"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportPug
+  name: эмоциональная поддержка мопса
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportPug
+  groupBy: "ESPDogs"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportPibbleBlack
+  name: эмоциональная поддержка черный питбуль
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportPibbleBlack
+  groupBy: "ESPDogs"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportPibbleBrown
+  name: эмоциональная поддержка коричневый питбуль
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportPibbleBrown
+  groupBy: "ESPDogs"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportPibbleCoffee
+  name: эмоциональная поддержка кофейный питбуль
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportPibbleCoffee
+  groupBy: "ESPDogs"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportPibbleDarkBrown
+  name: эмоциональная поддержка темно-коричневый питбуль
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportPibbleDarkBrown
+  groupBy: "ESPDogs"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportPibbleFawn
+  name: эмоциональная поддержка палевый питбуль
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportPibbleFawn
+  groupBy: "ESPDogs"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportPibbleGrey
+  name: эмоциональная поддержка серый питбуль
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportPibbleGrey
+  groupBy: "ESPDogs"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportPibbleSusieQ
+  name: эмоциональная поддержка черно-белый питбуль
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportPibbleSusieQ
+  groupBy: "ESPDogs"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportPibbleWhite
+  name: эмоциональная поддержка белый питбуль
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportPibbleWhite
+  groupBy: "ESPDogs"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportChicken
+  name: эмоциональная поддержка курица
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportChicken
+  groupBy: "PetCrates"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportFox
+  name: эмоциональная поддержка лиса
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportFox
+  groupBy: "PetCrates"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportOpossum
+  name: эмоциональная поддержка опоссум
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportOpossum
+  groupBy: "PetCrates"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportHamster
+  name: эмоциональная поддержка хомяка
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportHamster
+  groupBy: "PetCrates"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportRaccoon
+  name: эмоциональная поддержка енот
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportRaccoon
+  groupBy: "PetCrates"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportParrot
+  name: эмоциональная поддержка попугай
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportParrot
+  groupBy: "PetCrates"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportMouse
+  name: мышь для эмоциональной поддержки
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportMouse
+  groupBy: "PetCrates"
+
+- type: loadout
+  id: ContractorCrateEmotionalSupportFerret
+  name: эмоциональная поддержка хорек
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 30000
+  inhand:
+  - CrateEmotionalSupportFerret
+  groupBy: "PetCrates"

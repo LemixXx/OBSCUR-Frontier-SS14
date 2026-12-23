@@ -1,0 +1,21 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM/_Mono).
+# Frontier adaptation: only the production reaction is ported (solidification/incompatibility need _Mono entities/effects).
+- type: reaction
+  id: Fentanyl
+  impact: Low
+  minTemp: 475
+  reactants:
+    SpaceDrugs:
+      amount: 1
+    Desoxyephedrine:
+      amount: 2
+    SodiumHydroxide:
+      amount: 0.5
+    Vestine:
+      amount: 0.5
+    Phenol:
+      amount: 0.5
+    Kelotane:
+      amount: 0.5
+  products:
+    Fentanyl: 5

@@ -1,0 +1,10 @@
+hud-lobby-brand = OBSCUR
+hud-lobby-brand-sub = SPACE STATION 14
+hud-lobby-hero-subtitle = Свободная игра · Экономика · Экспедиции · Корабли
+hud-lobby-character-mark = ПРОФИЛЬ
+hud-lobby-activity-heading = АКТИВНОСТЬ
+hud-lobby-activity-mark = СЕГОДНЯ
+hud-lobby-round-heading = Раунд скоро начнётся
+hud-lobby-server-mark = СТАТУС
+hud-lobby-chat-heading = ЛОББИ-ЧАТ
+hud-lobby-chat-mark = OOC

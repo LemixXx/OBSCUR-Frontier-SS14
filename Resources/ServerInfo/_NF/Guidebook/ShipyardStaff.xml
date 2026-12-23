@@ -1,0 +1,11 @@
+<Document>
+  # Корабли пограничного штаба
+
+Верфь Frontier Staff предоставляет суда, предназначенные для личного состава, который изо дня в день обеспечивает функционирование сектора. От транспорта и логистики до административной поддержки и общественных услуг — эти корабли позволяют сотрудникам Frontier выполнять часто невидимую работу, которая поддерживает жизнь во всей системе. Frontier создается не только пионерами, но и теми, кто обеспечивает его дальнейшее процветание.
+
+  <Box>
+    <GuideEntityEmbed Entity="JanitorialTrolley" Caption=""/>
+    <GuideEntityEmbed Entity="NFPosterLegitFrontierSr" Caption=""/>
+    <GuideEntityEmbed Entity="ComputerShipyardSr" Caption=""/>
+  </Box>
+</Document>

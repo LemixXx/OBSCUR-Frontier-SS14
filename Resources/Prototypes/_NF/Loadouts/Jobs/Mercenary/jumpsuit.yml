@@ -1,0 +1,98 @@
+- type: loadout
+  id: MercenaryClothingUniformJumpsuitMercenary
+  price: 0
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMercenary
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: MercenaryClothingUniformJumpskirtMercenary
+  price: 0
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtMercenary
+  groupBy: "UniformJumpskirts"
+
+- type: loadout
+  id: MercenaryClothingUniformJumpsuitPrivateSec
+  price: 0
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitPrivateSec
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: MercenaryClothingUniformJumpskirtPrivateSec
+  price: 0
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtPrivateSec
+  groupBy: "UniformJumpskirts"
+
+# T3 "Military"
+- type: loadout
+  id: MercenaryClothingUniformJumpsuitMilitaryTurtleneckMercenary
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 650
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryTurtleneckMercenary
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: MercenaryClothingUniformJumpsuitMilitaryTurtleneckMercenaryMedic
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 650
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryTurtleneckMercenaryMedic
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: MercenaryClothingUniformJumpsuitMilitaryTurtleneckMercenaryCaptain
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 650
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryTurtleneckMercenaryCaptain
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: MercenaryClothingUniformJumpsuitMilitaryTurtleneckBlueMercenary
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 650
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryTurtleneckBlueMercenary
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: MercenaryClothingUniformJumpsuitMilitaryTurtleneckBlueMercenaryMedic
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 650
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryTurtleneckBlueMercenaryMedic
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: MercenaryClothingUniformJumpsuitMilitaryTurtleneckBlueMercenaryCaptain
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 650
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryTurtleneckBlueMercenaryCaptain
+  groupBy: "militaryJumpsuit"
+
+- type: loadout
+  id: MercenaryClothingUniformJumpsuitMilitaryPilot
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  price: 1250
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitMilitaryPilot
+  groupBy: "militaryJumpsuit"

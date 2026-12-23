@@ -1,0 +1,19 @@
+# Russian localization. Portions adapted from Frontier en-US and community ru-RU translations:
+# Corvax/Syndicate (MIT), Forge Station, Sector Frontier 14, Monolith-DS (AGPL 3.0); see LEGAL.md and ATTRIBUTION.txt.
+
+list-verbs-command-description = Перечисляет все verbs, которые игрок может использовать на данной сущности.
+
+list-verbs-command-help = listverbs <playerUid | "self"> <targetUid>
+
+list-verbs-command-invalid-args = listverbs принимает 2 аргумента.
+
+list-verbs-command-invalid-player-uid = uid игрока не может быть проанализирован, или "self" не было пройдено.
+
+list-verbs-command-invalid-target-uid = Целевой uid не может быть проанализирован.
+
+list-verbs-command-invalid-player-entity = Указанный uid игрока не соответствует действительной сущности.
+
+list-verbs-command-invalid-target-entity = Указанный целевой uid не соответствует действительной сущности.
+
+list-verbs-verb-listing = { $type }: { $verb }
+

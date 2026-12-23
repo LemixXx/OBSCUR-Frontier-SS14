@@ -1,0 +1,16 @@
+﻿<Button xmlns="https://spacestation14.io"
+        HorizontalExpand="True"
+        MinHeight="40"
+        Margin="0 2 0 2"
+        StyleClasses="LuaMLobbyButton">
+    <BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+        <TextureRect Name="JobIcon" TextureScale="2 2" Stretch="KeepCentered"
+                     MinSize="32 32" MaxSize="32 32"
+                     VerticalAlignment="Center" />
+        <Label Name="JobText" Margin="8 0 6 0" HorizontalExpand="True" ClipText="True"
+               VerticalAlignment="Center" StyleClasses="LuaMLobbyBody" />
+        <Label Name="JobCount" HorizontalExpand="False" ClipText="True"
+               VerticalAlignment="Center" StyleClasses="LuaMLobbyBalance"
+               Margin="6 0 0 0" />
+    </BoxContainer>
+</Button>

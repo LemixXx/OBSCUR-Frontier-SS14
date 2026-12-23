@@ -1,0 +1,41 @@
+# Author Info
+# GitHub: ThatOneGoblin25 (https://github.com/ThatOneGoblin25)
+# Discord: ???
+
+# Shuttle Notes:
+# Engineering and Medical ship.
+- type: vessel
+  id: Eagle
+  parent: BaseVessel
+  name: NM Eagle
+  description: Среднее инженерно-медицинское судно. Сосредоточенный на реагировании на бедствие шаттла, «Игл» оснащен оборудованием, позволяющим восстановить хорошее здоровье большинства членов экипажа и шаттлов.
+  price: 72500 # 60603 0.2 72723
+  category: Medium
+  group: Medical
+  shuttlePath: /Maps/_NF/Shuttles/eagle.yml
+  guidebookPage: ShipyardEagle
+  class:
+  - Medical
+  - Engineering
+  engine:
+  - Uranium
+
+- type: gameMap
+  id: Eagle
+  mapName: 'NM Eagle'
+  mapPath: /Maps/_NF/Shuttles/eagle.yml
+  minPlayers: 0
+  stations:
+    Eagle:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Eagle {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

@@ -1,0 +1,10 @@
+<PanelContainer Name="SubContainer"
+              StyleClasses="LuaMLobbyPanelDark"
+              Margin="0 0 0 5"
+              xmlns="https://spacestation14.io"
+              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <BoxContainer Name="SubGridContainer"
+                  Orientation="Vertical"
+                  HorizontalExpand="true"/>
+
+</PanelContainer>

@@ -1,0 +1,731 @@
+- type: latheRecipe
+  id: BorgModuleAdvancedParamedic
+  result: BorgModuleAdvancedParamedic
+  parent: BaseGoldBorgModuleRecipe
+  materials:
+    Steel: 500
+    Glass: 500
+    Plastic: 250
+    Gold: 50
+    Bluespace: 100
+
+- type: latheRecipe
+  parent: BaseBorgModuleRecipe
+  id: BorgModulePill
+  result: BorgModulePill
+
+- type: latheRecipe
+  id: BorgModuleJetpack
+  result: BorgModuleJetpack
+  parent: BaseBorgModuleRecipe
+  materials:
+    Steel: 500
+    Glass: 500
+    Plastic: 250
+    Gold: 50
+
+- type: latheRecipe
+  parent: BaseBorgModuleRecipe
+  id: BorgModuleRCD
+  result: BorgModuleRCD
+  completetime: 8
+  materials:
+    Steel: 1500
+    Plastic: 500
+    Uranium: 400
+    Gold: 300
+    Bluespace: 150
+
+- type: latheRecipe
+  parent: BaseBorgModuleRecipe
+  id: BorgModuleAdvancedSprayNozzle
+  result: BorgModuleAdvancedSprayNozzle
+  materials:
+    Steel: 1000
+    Glass: 1000
+    Plastic: 250
+
+- type: latheRecipe
+  parent: BaseBorgModuleRecipe
+  id: BorgModuleChef
+  result: BorgModuleChef
+
+- type: latheRecipe
+  parent: BaseGoldBorgModuleRecipe
+  id: BorgModuleMutation
+  result: BorgModuleMutation
+  materials:
+    Steel: 500
+    Glass: 1000
+    Plastic: 750
+    Cloth: 600
+    Gold: 100
+
+- type: latheRecipe
+  parent: BaseGoldBorgModuleRecipe
+  id: AdvancedBorgModuleMusique
+  result: AdvancedBorgModuleMusique
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: IdChipBasic
+  result: IdChipBasic
+  materials:
+    Steel: 300
+    Glass: 600
+    Silver: 200
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: IdChipSyndie
+  result: IdChipSyndie
+  materials:
+    Steel: 300
+    Glass: 600
+    Silver: 200
+    Gold: 200
+    Plasma: 100
+
+# Cyberlimbs (attachable via surgery)
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: LeftArmCyber
+  result: LeftArmCyber
+  materials:
+    Steel: 500
+    Glass: 200
+    Plastic: 100
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: RightArmCyber
+  result: RightArmCyber
+  materials:
+    Steel: 500
+    Glass: 200
+    Plastic: 100
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: LeftHandCyber
+  result: LeftHandCyber
+  materials:
+    Steel: 250
+    Glass: 100
+    Plastic: 50
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: RightHandCyber
+  result: RightHandCyber
+  materials:
+    Steel: 250
+    Glass: 100
+    Plastic: 50
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: LeftLegCyber
+  result: LeftLegCyber
+  materials:
+    Steel: 800
+    Glass: 200
+    Plastic: 150
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: RightLegCyber
+  result: RightLegCyber
+  materials:
+    Steel: 800
+    Glass: 200
+    Plastic: 150
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: LeftFootCyber
+  result: LeftFootCyber
+  materials:
+    Steel: 250
+    Glass: 100
+    Plastic: 50
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: RightFootCyber
+  result: RightFootCyber
+  materials:
+    Steel: 250
+    Glass: 100
+    Plastic: 50
+
+# Cyber organs (implantable via surgery)
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: CyberHeart
+  result: CyberHeart
+  materials:
+    Steel: 400
+    Glass: 200
+    Plastic: 100
+    Gold: 50
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: CyberLungs
+  result: CyberLungs
+  materials:
+    Steel: 400
+    Glass: 300
+    Plastic: 150
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: CyberStomach
+  result: CyberStomach
+  materials:
+    Steel: 350
+    Glass: 200
+    Plastic: 100
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: CyberLiver
+  result: CyberLiver
+  materials:
+    Steel: 350
+    Glass: 200
+    Plastic: 100
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: CyberKidneys
+  result: CyberKidneys
+  materials:
+    Steel: 350
+    Glass: 250
+    Plastic: 100
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: CyberEyes
+  result: CyberEyes
+  materials:
+    Steel: 200
+    Glass: 400
+    Silver: 100
+    Gold: 50
+
+# Cyberware organs (Monolith-DS port, slot: heart/subdermal/cns/armimplant)
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganBerserkHeart
+  result: OrganBerserkHeart
+  completetime: 10
+  materials:
+    Steel: 800
+    Glass: 300
+    Plastic: 200
+    Gold: 200
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganDermalArmor
+  result: OrganDermalArmor
+  materials:
+    Steel: 600
+    Glass: 200
+    Plastic: 300
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganDermalArmorPDV
+  result: OrganDermalArmorPDV
+  materials:
+    Steel: 800
+    Glass: 300
+    Plastic: 200
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganDermalArmorHeavyUSSP
+  result: OrganDermalArmorHeavyUSSP
+  materials:
+    Steel: 1000
+    Glass: 200
+    Plastic: 200
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganOpticalCamo
+  result: OrganOpticalCamo
+  completetime: 10
+  materials:
+    Steel: 400
+    Glass: 600
+    Plastic: 200
+    Gold: 100
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganCNSKerenzikov
+  result: OrganCNSKerenzikov
+  materials:
+    Steel: 500
+    Glass: 400
+    Plastic: 200
+    Gold: 100
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganArmMantisBlade
+  result: OrganArmMantisBlade
+  materials:
+    Steel: 600
+    Glass: 200
+    Plastic: 100
+    Silver: 100
+
+# OBSCUR Autodoc machine (automated surgery, based on our own SurgerySystem).
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutodocMachineRecipe
+  result: AutodocMachine
+  completetime: 60
+  materials:
+    Steel: 3000
+    Plasteel: 2000
+    Glass: 1000
+    Plastic: 800
+    Gold: 300
+    Silver: 300
+
+# Cyberware autosurgeons and neural chips (Monolith-DS port).
+# Materials adapted to Frontier materials (no Plastitanium/Iridite/UraniumFissile/Lithium/Copper).
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonHumanityChipMk1Recipe
+  result: AutosurgeonHumanityChipMk1Flatpack
+  completetime: 35
+  materials:
+    Steel: 1500
+    Glass: 800
+    Plastic: 1000
+    Plasteel: 1200
+    Gold: 500
+    Plasma: 800
+    Bluespace: 200
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonHumanityChipMk2Recipe
+  result: AutosurgeonHumanityChipMk2Flatpack
+  completetime: 35
+  materials:
+    Steel: 2000
+    Plastic: 1200
+    Glass: 600
+    Plasteel: 2500
+    Silver: 600
+    Gold: 400
+    Plasma: 800
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonHumanityChipMk3Recipe
+  result: AutosurgeonHumanityChipMk3Flatpack
+  completetime: 40
+  materials:
+    Steel: 3000
+    Plastic: 2000
+    Glass: 800
+    Plasteel: 3000
+    Plasma: 1500
+    Gold: 1000
+    Silver: 800
+    Uranium: 300
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonDermalArmorRecipe
+  result: AutosurgeonDermalArmorFlatpack
+  completetime: 30
+  materials:
+    Steel: 1000
+    Plastic: 800
+    Glass: 400
+    Plasteel: 800
+    Silver: 300
+    Gold: 200
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonDermalArmorPDVRecipe
+  result: AutosurgeonDermalArmorPDVFlatpack
+  completetime: 30
+  materials:
+    Steel: 1000
+    Plastic: 800
+    Glass: 500
+    Plasteel: 1500
+    Silver: 400
+    Plasma: 500
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonDermalArmorHeavyUSSPRecipe
+  result: AutosurgeonDermalArmorHeavyUSSPFlatpack
+  completetime: 35
+  materials:
+    Steel: 1500
+    Plastic: 1000
+    Glass: 400
+    Plasteel: 2500
+    Durathread: 300
+    Uranium: 150
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonOpticalCamoPDVRecipe
+  result: AutosurgeonOpticalCamoPDVFlatpack
+  completetime: 35
+  materials:
+    Steel: 1000
+    Plastic: 1200
+    Glass: 1500
+    Plasteel: 1200
+    Plasma: 800
+    Gold: 400
+    Durathread: 300
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonBerserkHeartPDVRecipe
+  result: AutosurgeonBerserkHeartPDVFlatpack
+  completetime: 35
+  materials:
+    Steel: 1500
+    Plastic: 1200
+    Glass: 400
+    Plasteel: 2000
+    Plasma: 1000
+    Gold: 600
+    Silver: 300
+    Uranium: 150
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonKerenzikovUSSPRecipe
+  result: AutosurgeonKerenzikovUSSPFlatpack
+  completetime: 40
+  materials:
+    Steel: 2500
+    Plastic: 1000
+    Glass: 800
+    Plasteel: 2000
+    Plasma: 600
+    Gold: 600
+    Silver: 500
+    Uranium: 100
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonMantisBladesRecipe
+  result: AutosurgeonMantisBladesFlatpack
+  completetime: 35
+  materials:
+    Steel: 1500
+    Plastic: 1200
+    Glass: 500
+    Plasteel: 2000
+    Plasma: 600
+    Silver: 600
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonImplantEmpRecipe
+  result: AutosurgeonImplantEmpFlatpack
+  completetime: 20
+  materials:
+    Steel: 200
+    Plastic: 200
+    Glass: 100
+    Plasteel: 100
+
+- type: latheRecipe
+  parent: AutosurgeonImplantEmpRecipe
+  id: AutosurgeonImplantFreedomRecipe
+  result: AutosurgeonImplantFreedomFlatpack
+
+- type: latheRecipe
+  parent: AutosurgeonImplantEmpRecipe
+  id: AutosurgeonImplantScramRecipe
+  result: AutosurgeonImplantScramFlatpack
+
+- type: latheRecipe
+  parent: AutosurgeonImplantEmpRecipe
+  id: AutosurgeonImplantStorageRecipe
+  result: AutosurgeonImplantStorageFlatpack
+
+# Monolith-DS CNS organs, Sandevistan, injector/service implants (Monolith-DS port).
+# Materials adapted to Frontier materials (no Lithium/Copper/Iridite/Plastitanium/UraniumFissile).
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganCNSSandevistan
+  result: OrganCNSSandevistan
+  completetime: 15
+  materials:
+    Steel: 1000
+    Plasma: 600
+    Glass: 800
+    Plastic: 400
+    Plasteel: 600
+    Gold: 300
+    Silver: 200
+    Uranium: 50
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganCNSTSFSandevistan
+  result: OrganCNSTSFSandevistan
+  completetime: 15
+  materials:
+    Steel: 1000
+    Plasma: 500
+    Glass: 1000
+    Plastic: 500
+    Plasteel: 800
+    Gold: 400
+    Silver: 300
+    Uranium: 80
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganCNSTSFShunt
+  result: OrganCNSTSFShunt
+  completetime: 20
+  materials:
+    Steel: 1200
+    Plasma: 600
+    Glass: 1000
+    Plastic: 500
+    Plasteel: 800
+    Gold: 500
+    Silver: 500
+    Bluespace: 200
+    Uranium: 100
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganInternalAirSystem
+  result: OrganInternalAirSystem
+  completetime: 10
+  materials:
+    Steel: 500
+    Glass: 500
+    Plastic: 400
+    Plasteel: 200
+    Silver: 100
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganPDVAdvancedHeart
+  result: OrganPDVAdvancedHeart
+  completetime: 10
+  materials:
+    Steel: 800
+    Plasma: 300
+    Glass: 500
+    Plastic: 600
+    Plasteel: 500
+    Gold: 200
+    Silver: 200
+    Durathread: 200
+    Uranium: 50
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganCNSMMCSakimoto
+  result: OrganCNSMMCSakimoto
+  completetime: 15
+  materials:
+    Steel: 600
+    Plasma: 300
+    Glass: 800
+    Plastic: 300
+    Gold: 200
+    Silver: 200
+    Uranium: 50
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: OrganCNSMMCSandevistan
+  result: OrganCNSMMCSandevistan
+  completetime: 20
+  materials:
+    Steel: 1200
+    Plasma: 800
+    Glass: 1200
+    Plastic: 600
+    Plasteel: 1000
+    Gold: 500
+    Silver: 400
+    Uranium: 100
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonSandevistanRecipe
+  result: AutosurgeonSandevistanFlatpack
+  completetime: 40
+  materials:
+    Steel: 2500
+    Plastic: 1200
+    Glass: 1000
+    Plasteel: 2000
+    Plasma: 800
+    Gold: 600
+    Silver: 500
+    Uranium: 150
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonSandevistanTSFRecipe
+  result: AutosurgeonSandevistanTSFFlatpack
+  completetime: 45
+  materials:
+    Steel: 2500
+    Plastic: 1500
+    Glass: 1200
+    Plasteel: 2200
+    Plasma: 800
+    Gold: 800
+    Silver: 600
+    Durathread: 300
+    Uranium: 200
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonShuntTSFRecipe
+  result: AutosurgeonShuntTSFFlatpack
+  completetime: 50
+  materials:
+    Steel: 3000
+    Plastic: 1500
+    Glass: 1500
+    Plasteel: 2500
+    Plasma: 1000
+    Gold: 1000
+    Silver: 800
+    Bluespace: 500
+    Uranium: 150
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonIASPDVRecipe
+  result: AutosurgeonIASPDVFlatpack
+  completetime: 30
+  materials:
+    Steel: 1500
+    Plastic: 1200
+    Glass: 600
+    Plasteel: 1000
+    Silver: 400
+    Gold: 200
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonAdvHeartPDVRecipe
+  result: AutosurgeonAdvHeartPDVFlatpack
+  completetime: 35
+  materials:
+    Steel: 1500
+    Plastic: 1500
+    Glass: 600
+    Plasteel: 1500
+    Plasma: 500
+    Gold: 400
+    Silver: 300
+    Durathread: 300
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonAdvHeartMMCRecipe
+  result: AutosurgeonAdvHeartMMCFlatpack
+  completetime: 35
+  materials:
+    Steel: 1800
+    Plastic: 1500
+    Glass: 600
+    Plasteel: 1500
+    Plasma: 800
+    Gold: 500
+    Silver: 300
+    Durathread: 300
+    Uranium: 100
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonSandevistanMieyoRecipe
+  result: AutosurgeonSandevistanMieyoFlatpack
+  completetime: 50
+  materials:
+    Steel: 3000
+    Plastic: 1500
+    Glass: 1500
+    Plasteel: 2500
+    Plasma: 1000
+    Gold: 1000
+    Silver: 700
+    Durathread: 300
+    Uranium: 250
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonCombatMedipenRecipe
+  result: AutosurgeonCombatMedipenFlatpack
+  completetime: 30
+  materials:
+    Steel: 800
+    Plastic: 600
+    Glass: 400
+    Plasteel: 500
+    Gold: 100
+    Silver: 200
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonStimulantRecipe
+  result: AutosurgeonStimulantFlatpack
+  completetime: 25
+  materials:
+    Steel: 600
+    Plastic: 500
+    Glass: 300
+    Plasteel: 300
+    Silver: 150
+
+- type: latheRecipe
+  parent: BaseRoboticsRecipe
+  id: AutosurgeonNutrientInjectorRecipe
+  result: AutosurgeonNutrientInjectorFlatpack
+  completetime: 20
+  materials:
+    Steel: 500
+    Plastic: 400
+    Glass: 200
+    Silver: 100
+
+- type: latheRecipe
+  parent: AutosurgeonNutrientInjectorRecipe
+  id: AutosurgeonWaterInjectorRecipe
+  result: AutosurgeonWaterInjectorFlatpack
+
+- type: latheRecipe
+  parent: AutosurgeonNutrientInjectorRecipe
+  id: AutosurgeonBeerInjectorRecipe
+  result: AutosurgeonBeerInjectorFlatpack
+
+- type: latheRecipe
+  parent: AutosurgeonNutrientInjectorRecipe
+  id: AutosurgeonVodkaInjectorRecipe
+  result: AutosurgeonVodkaInjectorFlatpack

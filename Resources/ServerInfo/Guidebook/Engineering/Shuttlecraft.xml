@@ -1,0 +1,122 @@
+<Document>
+  # Малые корабли (Shuttle-craft)
+
+  Постройка шаттла относительно проста, хотя и дорогая и редко укладывается в час.
+
+  Отличная задача, если есть много свободного времени и хочется испытания.
+
+  ## Начало
+  <Box>Необходимые части:</Box>
+  <Box>
+  <GuideEntityEmbed Entity="Thruster"/>
+  <GuideEntityEmbed Entity="Gyroscope"/>
+  <GuideEntityEmbed Entity="ComputerShuttle"/>
+  <GuideEntityEmbed Entity="SubstationBasic"/>
+  <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N."/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="CableHVStack"/>
+  <GuideEntityEmbed Entity="CableMVStack"/>
+  <GuideEntityEmbed Entity="CableApcStack"/>
+  <GuideEntityEmbed Entity="APCBasic"/>
+  </Box>
+
+  <Box>Опционально:</Box>
+  <Box>
+  <GuideEntityEmbed Entity="AirCanister"/>
+  <GuideEntityEmbed Entity="LightTube" Caption="освещение"/>
+  <GuideEntityEmbed Entity="AirlockGlassShuttle"/>
+  <GuideEntityEmbed Entity="SMESBasic"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="MobCorgiIan"/>
+  <GuideEntityEmbed Entity="NuclearBomb"/>
+  </Box>
+
+  ## Основание
+  Нужны листы стали, металлические прутья и напольная плитка (опционально).
+
+  <Box>
+    <GuideEntityEmbed Entity="SheetSteel"/>
+    <GuideEntityEmbed Entity="PartRodMetal"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="FloorTileItemSteel"/>
+    <GuideEntityEmbed Entity="FloorTileItemDark"/>
+    <GuideEntityEmbed Entity="FloorTileItemWhite"/>
+  </Box>
+
+  Выйдите в космос и кликайте по краю станции, чтобы ставить решётку (lattice).
+  Протяните линию решётки на 3-4 тайла от станции и начните расширять платформу.
+  Расширяйте до платформы не меньше 3x3, соединённой со станцией одной линией.
+
+  Когда база готова, кусачками перережьте соединяющую решётку между кораблём и станцией.
+  Платформа станет отдельной сеткой: без гравитации и якоря, свободно перемещается.
+  Можно расширять платформу дальше, кликая чуть за край с прутьями в руке.
+
+  ## Стыковочные порты
+  Шлюзы шаттла служат стыковочными портами для безопасной стыковки со станциями.
+
+  Ориентация важна — она определяет, какой гранью шаттл стыкуется. Маленький выступ снизу указывает направление порта.
+
+  <Box>
+    <GuideEntityEmbed Entity="AirlockShuttle"/>
+    <GuideEntityEmbed Entity="AirlockGlassShuttle"/>
+  </Box>
+
+  ## Направление движения
+  Установите движители по краям платформы.
+
+  <Box>
+    <GuideEntityEmbed Entity="Thruster" Rotation="0"/>
+    <GuideEntityEmbed Entity="Thruster" Rotation="90"/>
+    <GuideEntityEmbed Entity="Thruster" Rotation="180"/>
+    <GuideEntityEmbed Entity="Thruster" Rotation="270"/>
+  </Box>
+
+  Рекомендуется четыре движителя — по одному на сторону, чтобы можно было летать во все стороны.
+  Нос сопла должен смотреть в космос; если тайл мешает, движитель не стреляет. Поворачиваются даже заанкоренные: [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] и [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color].
+
+  Включение/выключение движителей: [color=yellow][bold][keybind="Use"][/bold][/color] пустой рукой или [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color].
+
+  ## Поворот
+  Для вращения установите гироскоп.
+  <Box>
+    <GuideEntityEmbed Entity="Gyroscope"/>
+  </Box>
+  Место не критично, главное — доступ и питание. Для больших масс может понадобиться несколько гироскопов.
+
+  ## Питание
+  После сборки систем их нужно запитать.
+
+  Для малых шаттлов подойдёт переносной генератор типа J.R.P.A.C.M.A.N.: он выдаёт LV напрямую, без трансформаторов. Топливо обычно есть в техтоннелях.
+
+  <Box HorizontalAlignment="Stretch">
+    <Box>
+      <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N."/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="WeldingFuelTankFull"/>
+    </Box>
+  </Box>
+
+  На некоторых станциях доступны более продвинутые варианты: бортовой APU или статический генератор. Они отдают HV и требуют понижения до MV и LV; обычно станции выдают настенные платы подстанций.
+
+  <Box HorizontalAlignment="Stretch">
+    <Box>
+      <GuideEntityEmbed Entity="GeneratorWallmountAPU"/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="GeneratorBasic15kW"/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="SubstationWallBasic"/>
+    </Box>
+  </Box>
+
+  ## Пилотирование
+  Поставьте компьютер шаттла в удобном месте и убедитесь, что все движители и гироскопы получают питание (не забудьте про сети MV и LV).
+  Если все системы работают — поздравляю, у вас рабочий шаттл!
+
+  Сделать его «жилым и красивым» — дальше на ваше усмотрение.
+</Document>

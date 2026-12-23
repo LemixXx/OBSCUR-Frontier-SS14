@@ -1,0 +1,146 @@
+- type: entity
+  id: MachineGCSLowCircuitboard
+  parent: BaseMachineCircuitboard
+  name: low-power gunnery control server board
+  description: A machine board for a GCS.
+  components:
+  # LuaM-start: contextual guidebook route.
+  # LuaM-end
+  - type: Sprite
+    state: security
+  - type: MachineBoard
+    prototype: GunneryServerLow
+    requirements:
+      Capacitor: 2
+      Manipulator: 2
+    stackRequirements:
+      Glass: 10
+      Steel: 10
+    # tagRequirements: # Commented by LuaM: industry parts are only for MMC
+      # MicroprocessorEconomy1: # Commented by LuaM: industry parts are only for MMC
+      #   amount: 2
+      #   defaultPrototype: MicroprocessorEconomy1
+      # RadioEconomy1: # Commented by LuaM: industry parts are only for MMC
+      #   amount: 1
+      #   defaultPrototype: RadioEconomy1
+
+- type: entity
+  id: MachineGCSMediumCircuitboard
+  parent: BaseMachineCircuitboard
+  name: medium-power gunnery control server board
+  description: A machine board for a GCS.
+  components:
+  # LuaM-start: contextual guidebook route.
+  # LuaM-end
+  - type: Sprite
+    state: security
+  - type: MachineBoard
+    prototype: GunneryServerMedium
+    requirements:
+      Capacitor: 2
+      Manipulator: 2
+    stackRequirements:
+      Glass: 10
+      Steel: 10
+    # tagRequirements: # Commented by LuaM: industry parts are only for MMC
+      # MicroprocessorEconomy1: # Commented by LuaM: industry parts are only for MMC
+      #   amount: 3
+      #   defaultPrototype: MicroprocessorEconomy1
+      # RadioEconomy1: # Commented by LuaM: industry parts are only for MMC
+      #   amount: 1
+      #   defaultPrototype: RadioEconomy1
+
+- type: entity
+  id: MachineGCSHighCircuitboard
+  parent: BaseMachineCircuitboard
+  name: high-power gunnery control server board
+  description: A machine board for a GCS.
+  components:
+  # LuaM-start: contextual guidebook route.
+  # LuaM-end
+  - type: Sprite
+    state: security
+  - type: MachineBoard
+    prototype: GunneryServerHigh
+    requirements:
+      Capacitor: 2
+      Manipulator: 2
+    stackRequirements:
+      Glass: 10
+      Steel: 10
+    # tagRequirements: # Commented by LuaM: industry parts are only for MMC
+      # MicroprocessorEconomy1: # Commented by LuaM: industry parts are only for MMC
+      #   amount: 4
+      #   defaultPrototype: MicroprocessorEconomy1
+      # RadioEconomy1: # Commented by LuaM: industry parts are only for MMC
+      #   amount: 2
+      #   defaultPrototype: RadioEconomy1
+
+- type: entity
+  id: MachineGCSUltraCircuitboard
+  parent: BaseMachineCircuitboard
+  name: ultra-high-power gunnery control server board
+  description: A machine board for a GCS.
+  components:
+  # LuaM-start: contextual guidebook route.
+  # LuaM-end
+  - type: Sprite
+    state: security
+  - type: MachineBoard
+    prototype: GunneryServerUltra
+    requirements:
+      Capacitor: 2
+      Manipulator: 2
+    stackRequirements:
+      Glass: 10
+      Steel: 10
+    # tagRequirements: # Commented by LuaM: industry parts are only for MMC
+      # MicroprocessorEconomy2: # Commented by LuaM: industry parts are only for MMC
+      #   amount: 3
+      #   defaultPrototype: MicroprocessorEconomy2
+      # RadioEconomy2: # Commented by LuaM: industry parts are only for MMC
+      #   amount: 2
+      #   defaultPrototype: RadioEconomy2
+
+- type: entity
+  id: MachineGCSOmegaCircuitboard
+  parent: BaseMachineCircuitboard
+  name: omega-high-power gunnery control server board
+  description: A machine board for a GCS.
+  components:
+  - type: Sprite
+    state: security
+  - type: MachineBoard
+    prototype: GunneryServerOmega
+    requirements:
+      Capacitor: 2
+      Manipulator: 2
+    stackRequirements:
+      Glass: 10
+      Steel: 10
+
+- type: entity
+  id: MachineGCSStationCircuitboard
+  parent: BaseMachineCircuitboard
+  name: station gunnery control server board
+  description: A machine board for a GCS.
+  components:
+  # LuaM-start: contextual guidebook route.
+  # LuaM-end
+  - type: Sprite
+    state: security
+  - type: MachineBoard
+    prototype: GunneryServerStation
+    requirements:
+      Capacitor: 2
+      Manipulator: 2
+    stackRequirements:
+      Glass: 10
+      Steel: 10
+    # tagRequirements: # Commented by LuaM: industry parts are only for MMC
+      # MicroprocessorEconomy2: # Commented by LuaM: industry parts are only for MMC
+      #   amount: 10
+      #   defaultPrototype: MicroprocessorEconomy2
+      # RadioEconomy2: # Commented by LuaM: industry parts are only for MMC
+      #   amount: 4
+      #   defaultPrototype: RadioEconomy2

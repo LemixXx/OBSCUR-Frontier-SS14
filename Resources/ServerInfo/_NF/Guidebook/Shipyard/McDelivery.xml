@@ -1,0 +1,39 @@
+<Document>
+  # MCDELIVERY ФРАНШИЗА ШАТТЛ
+  <Box>
+    <GuideEntityEmbed Entity="ClothingHeadHatMcCrown"/>
+    <GuideEntityEmbed Entity="HappyHonkMcCargo"/>
+    <GuideEntityEmbed Entity="CrateFoodMcCargo"/>    
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapMcDelivery" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Микро
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1
+
+  [color=#a4885c]Тип генератора энергии:[/color] WeldFuel
+
+  # Краткое описание трансфера
+
+  «Корабль доставки, построенный для МакКарго. Ваша еда приближается. Быстро».
+
+  # Функции корабля
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

@@ -1,0 +1,22 @@
+# OBSCUR: adapted from donor _LuaM ArmorPlatesStorage (ItemSlots/Matchbox dropped);
+# frontier ArmorPlateHolder expects plates inside a vanilla Storage container.
+- type: entity
+  parent: BaseItem
+  id: ArmorPlateStorageBox
+  name: armor-plate storage box
+  description: A storage box for armor plates, holds 4 plates.
+  components:
+  - type: Sprite
+    sprite: _LuaM/Objects/Specific/StoragePlate.rsi
+    state: icon
+  - type: Item
+    sprite: _LuaM/Objects/Specific/StoragePlate.rsi
+    size: Normal
+    shape:
+    - 0,0,3,3
+  - type: Storage
+    maxItems: 4
+    maxItemSize: Normal
+    whitelist:
+      components:
+      - ArmorPlateItem

@@ -1,0 +1,49 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_DV).
+- type: entity
+  id: OrganChitinidStomach
+  parent: OrganAnimalStomach
+  name: stomach
+  description: "Gross. This is hard to stomach."
+  components:
+  - type: Sprite
+    state: stomach
+  - type: Item
+    size: Small
+    heldPrefix: stomach
+  - type: SolutionContainerManager
+    solutions:
+      stomach:
+        maxVol: 50
+      food:
+        maxVol: 5
+        reagents:
+        - ReagentId: UncookedAnimalProteins
+          Quantity: 5
+  - type: Metabolizer
+    # mm yummy
+    maxReagents: 3
+    metabolizerTypes: [Animal]
+    groups:
+    - id: Food
+    - id: Drink
+
+- type: entity
+  id: OrganChitinidLiver
+  parent: BaseAnimalOrgan
+  name: liver
+  categories: [ HideSpawnMenu ]
+  components:
+  # Frontier: Organ slotId field absent; slot defined by body prototype
+  - type: Sprite
+    state: liver
+  - type: Metabolizer
+    maxReagents: 1
+    metabolizerTypes: [ Animal ]
+    groups:
+    - id: Alcohol
+      rateModifier: 0.1
+  # Frontier: Liver component (Shitmed) absent in frontier; dropped.
+  # Frontier: Tag override dropped (Organ/Liver/TrashBagWhitelist tag prototypes absent; Meat inherited from BaseAnimalOrgan)
+  - type: Item
+    size: Small
+    heldPrefix: liver

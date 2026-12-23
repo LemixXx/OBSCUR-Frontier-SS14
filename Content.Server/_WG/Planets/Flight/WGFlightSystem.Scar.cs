@@ -1,0 +1,72 @@
+using System.Numerics;
+using Content.Server.Decals;
+using Content.Server.Parallax;
+using Content.Server.Tiles;
+using Content.Shared.Maps;
+using Robust.Shared.Map;
+using Robust.Shared.Map.Components;
+using Robust.Shared.Prototypes;
+
+namespace Content.Server._WG.Planets.Flight;
+
+public sealed partial class WGFlightSystem
+{
+    [Dependency] private BiomeSystem _scarBiome = default!;
+    [Dependency] private DecalSystem _scarDecals = default!;
+    [Dependency] private ITileDefinitionManager _scarTiles = default!;
+    private const int ScarTilesPerBite = 256;
+
+    /// <summary>The exposed earth a skidding hull leaves behind.</summary>
+    public static readonly ProtoId<ContentTileDefinition> ScarTile = "FloorPlanetDirt";
+
+    /// <summary>Scrape the occupied footprint into persistent exposed earth, revealed behind the moving hull.</summary>
+    public void ScarSkidGround(Entity<MapGridComponent> hull, WGSkidComponent skid)
+    {
+        if (!_zLevels.WgHasSkidGround(hull.Owner)
+            || Transform(hull).MapUid is not { } ground
+            || !TryComp<MapGridComponent>(ground, out var groundGrid)
+            || !HasComp<Content.Shared.Parallax.Biomes.BiomeComponent>(ground)) // LuaM: a city roof is no earth to scrape
+            return;
+        if (skid.ScarMap != ground)
+        {
+            skid.ScarMap = ground;
+            skid.ScarredTiles.Clear();
+        }
+
+        var edits = new List<(Vector2i, Tile)>();
+        var reserved = new List<(Vector2i, Tile)>();
+        var matrix = _transform.GetWorldMatrix(hull);
+        var scar = new Tile(_scarTiles[ScarTile].TileId);
+        var tiles = _map.GetAllTiles(hull, hull.Comp);
+        foreach (var tile in tiles)
+        {
+            var centre = ((Vector2) tile.GridIndices + new Vector2(0.5f)) * hull.Comp.TileSize;
+            var index = _map.WorldToTile(ground, groundGrid, Vector2.Transform(centre, matrix));
+            if (!skid.ScarredTiles.Add(index)
+                || !_map.TryGetTileRef(ground, groundGrid, index, out var original) || original.Tile.IsEmpty)
+                continue;
+            var definition = (ContentTileDefinition) _scarTiles[original.Tile.TypeId];
+            // Never fill holes, water, blood rivers or lava with a strip of new land.
+            if (definition.Reagent != null || definition.Friction <= 0f)
+                continue;
+
+            var liquid = false;
+            var anchored = _map.GetAnchoredEntities(ground, groundGrid, index);
+            foreach (var entity in anchored)
+                liquid |= HasComp<TileEntityEffectComponent>(entity);
+            if (liquid)
+                continue;
+
+            var pos = (Vector2) index * groundGrid.TileSize;
+            reserved.Clear();
+            _scarBiome.ReserveTiles(ground, new Box2(pos, pos + new Vector2(groundGrid.TileSize)), reserved, mapGrid: groundGrid);
+            edits.Add((index, scar));
+            if (edits.Count >= ScarTilesPerBite)
+                break;
+        }
+        _map.SetTiles(ground, groundGrid, edits);
+        foreach (var (index, _) in edits)
+            _scarDecals.TryAddDecal("Damaged", new EntityCoordinates(ground, (Vector2) index * groundGrid.TileSize),
+                out _, color: Color.FromHex("#3b3029"), cleanable: false);
+    }
+}

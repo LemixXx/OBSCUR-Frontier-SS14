@@ -1,0 +1,34 @@
+<Document>
+# Технологии
+
+Все технологии имеют стоимость и требования по тиру для исследования. Их открытие добавляет набор рецептов, которые можно печатать на разных станках.
+
+Ниже перечислены технологии и соответствующие им дисциплины.
+
+<!-- Frontier: all disciplines below swapped to NF variants -->
+
+## Инженерия
+<GuideTechDisciplineEmbed Discipline="NFEngineering"/>
+
+## Медицина
+<GuideTechDisciplineEmbed Discipline="NFMedical"/>
+
+## Наёмники
+<GuideTechDisciplineEmbed Discipline="NFArsenalMercenary"/>
+
+## ДСБФ
+<GuideTechDisciplineEmbed Discipline="NFArsenalNfsd"/>
+
+## Утилизация
+<GuideTechDisciplineEmbed Discipline="NFSalvage"/>
+
+## Наука
+<GuideTechDisciplineEmbed Discipline="NFScience"/>
+
+## Сервис
+<GuideTechDisciplineEmbed Discipline="NFService"/>
+
+## Гражданские службы
+<GuideTechDisciplineEmbed Discipline="Shiparmory"/>
+
+</Document>

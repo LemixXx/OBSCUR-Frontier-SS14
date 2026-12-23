@@ -1,0 +1,7 @@
+# Ship drill circuitboard lathe recipe (Monolith-DS, AGPL-3.0).
+
+- type: latheRecipe
+  parent: [ BaseCircuitboardRecipe, BaseMachineRecipeCategory ]
+  id: ShipDrillMachineCircuitboard
+  result: ShipDrillMachineCircuitboard
+  completetime: 4

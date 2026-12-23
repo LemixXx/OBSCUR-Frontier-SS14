@@ -1,0 +1,59 @@
+using Content.Client.Eui;
+using Content.Shared._LuaM.Announcements; // LuaM
+using Content.Shared.Administration;
+using Content.Shared.Eui;
+using Robust.Client.UserInterface.Controls;
+using Robust.Shared.Utility;
+
+namespace Content.Client.Administration.UI
+{
+    public sealed class AdminAnnounceEui : BaseEui
+    {
+        private readonly AdminAnnounceWindow _window;
+
+        public AdminAnnounceEui()
+        {
+            _window = new AdminAnnounceWindow();
+            _window.OnClose += () => SendMessage(new CloseEuiMessage());
+            _window.AnnounceButton.OnPressed += AnnounceButtonOnOnPressed;
+        }
+
+        private void AnnounceButtonOnOnPressed(BaseButton.ButtonEventArgs obj)
+        {
+            SendMessage(new AdminAnnounceEuiMsg.DoAnnounce
+            {
+                Announcement = Rope.Collapse(_window.Announcement.TextRope),
+                Announcer =  _window.Announcer.Text,
+                AnnounceType =  (AdminAnnounceType) (_window.AnnounceMethod.SelectedMetadata ?? AdminAnnounceType.Station),
+                // LuaM-start
+                ScreenStyle = (ScreenAnnouncementStyle) (_window.ScreenStyle.SelectedMetadata ?? ScreenAnnouncementStyle.System),
+                PortraitMode = (AdminAnnouncePortraitMode) (_window.PortraitMode.SelectedMetadata ?? AdminAnnouncePortraitMode.None),
+                PortraitEntity = _window.PortraitEntity.Text,
+                PortraitName = _window.PortraitName.Text,
+                PlaySound = _window.PlaySound.Pressed,
+                // LuaM-end
+                CloseAfter = !_window.KeepWindowOpen.Pressed,
+            });
+
+        }
+
+        // LuaM: invalid portrait selections are reported without losing the draft.
+        public override void HandleState(EuiStateBase state)
+        {
+            if (state is not AdminAnnounceEuiState announcement)
+                return;
+            _window.ErrorMessage.Text = announcement.ErrorMessage;
+            _window.ErrorMessage.Visible = !string.IsNullOrEmpty(announcement.ErrorMessage);
+        }
+
+        public override void Opened()
+        {
+            _window.OpenCentered();
+        }
+
+        public override void Closed()
+        {
+            _window.Close();
+        }
+    }
+}

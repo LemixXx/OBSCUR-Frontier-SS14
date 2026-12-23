@@ -1,0 +1,50 @@
+ <Document>
+# АТМОСФЕРНАЯ ПЛАТФОРМА КЛАССА «АМБИЦИЯ»
+<Box>
+<GuideEntityEmbed Entity="GasMiningDrill" Caption="Mine"/>
+<GuideEntityEmbed Entity="SignAtmos" Caption="Refine"/>
+<GuideEntityEmbed Entity="EngineeringTechFab" Caption="Engineer"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="ShuttleMapAmbition" Caption=""/>
+</Box>
+[color=#a4885c]Размер корабля:[/color] Большой
+
+[color=#a4885c]Рекомендуемый экипаж:[/color] 4-8
+
+[color=#a4885c]Тип генератора энергии:[/color] Банан
+
+[color=#a4885c]Экспедиции:[/color] Нет
+
+# Краткое описание трансфера
+
+«Рассекреченная платформа по добыче и распределению газа, захваченная в результате враждебного захвата атмосийского конгломерата. Для ярого повстанца».
+
+# Функции корабля
+
+<Box>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Power Down Thrusters"/>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Bridge Shutters"/>
+</Box>
+
+# Добыча газа
+
+[textlink="Asteroid Gas Extraction" link="OffshoreGasMining"/]
+
+# Пилотирование
+
+[textlink="Piloting" link="Piloting"/]
+
+[textlink="Sector Topology" link="SectorTopology"/]
+
+# Набираем команду
+
+[textlink="Hiring" link="Hiring"/]
+
+Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+# ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+[textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

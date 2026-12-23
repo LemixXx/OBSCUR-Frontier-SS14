@@ -1,0 +1,5 @@
+- type: loadout
+  id: BailiffClothingHeadHatBailiff
+  equipment:
+    head: ClothingHeadHatNfsdBeretBrown
+  groupBy: "HeadHatBeret"

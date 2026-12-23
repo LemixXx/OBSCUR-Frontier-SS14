@@ -1,0 +1,22 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Frontier: simplified from Monolith-DS reagent (OrganType/Ariral metabolisms dropped - no Ariral metabolizer type in frontier).
+- type: reagent
+  id: AriralSweat
+  puddleReflectivity: 0.9
+  name: reagent-name-ariral-sweat
+  group: Biological
+  desc: reagent-desc-ariral-sweat
+  flavor: metallic
+  color: "#e0e0e0"
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: true
+  recognizable: false
+  physicalDesc: reagent-physical-desc-volatile
+  slipData:
+    requiredSlipSpeed: 4.0
+  friction: 0.4
+  footstepSound:
+    collection: FootstepBlood
+    params:
+      volume: 6

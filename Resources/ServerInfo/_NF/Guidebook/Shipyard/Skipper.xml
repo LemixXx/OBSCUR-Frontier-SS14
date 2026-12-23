@@ -1,0 +1,48 @@
+<Document>
+  # СЕРВИСНЫЙ ШАТТЛ КЛАССА ШКИПЕР
+  <Box>
+  <GuideEntityEmbed Entity="hydroponicsTray"/>
+  <GuideEntityEmbed Entity="KitchenMicrowave"/>
+  <GuideEntityEmbed Entity="KitchenDeepFryer"/>
+  <GuideEntityEmbed Entity="KitchenElectricGrill"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapSkipper" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Маленький
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 2-3
+
+  [color=#a4885c]Тип генератора энергии:[/color] Плазма
+
+  # Краткое описание трансфера
+
+  «Небольшой служебный корабль с полностью оборудованной кухней и гидропонным садом».
+
+  # Функции корабля
+
+  # Развлечение
+
+  [textlink="Food Recipes" link="FoodRecipes"/]
+
+  [textlink="Drinks" link="Drinks"/]
+
+  [textlink="Botany" link="Botany"/]
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

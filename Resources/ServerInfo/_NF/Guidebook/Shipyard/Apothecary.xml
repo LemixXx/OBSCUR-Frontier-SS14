@@ -1,0 +1,56 @@
+<Document>
+# МЕДИЦИНСКИЙ ШАТЛЛ АПТЕКАРСКОГО КЛАССА
+<Box>
+  <GuideEntityEmbed Entity="ComputerCrewMonitoring" Caption="Rescue"/>
+  <GuideEntityEmbed Entity="NFPosterContrabandFsbLogo" Caption="Research"/>
+  <GuideEntityEmbed Entity="ChemMaster" Caption="Provide"/>
+</Box>
+<Box>
+  <GuideEntityEmbed Entity="ShuttleMapApothecary" Caption=""/>
+</Box>
+
+[color=#a4885c]Размер корабля:[/color] Маленький
+
+[color=#a4885c]Рекомендуемый экипаж:[/color] 1-3
+
+[color=#a4885c]Тип генератора энергии:[/color] Уран
+
+# Краткое описание трансфера
+
+«Шаттл медицинского реагирования и химического производства. Созданный корпорацией «Фар Стар», «Аптекарь» столь же удобно перемещается по минеральным полям Фронтира, как и служит медицинской клиникой на станции».
+
+# Функции корабля
+
+<Box>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Bolt Exterior Airlocks"/>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Thrusters"/>
+  <GuideEntityEmbed Entity="ButtonFrameGrey" Caption="Actuate Shutters"/>
+</Box>
+
+# Медицинский
+
+[textlink="Medicine" link="Medical Doctor"/]
+
+[textlink="Chemistry" link="Chemist"/]
+
+[textlink="Chemicals" link="Chemicals"/]
+
+[textlink="Botany" link="Botany"/]
+
+# Пилотирование
+
+[textlink="Piloting" link="Piloting"/]
+
+[textlink="Sector Topology" link="SectorTopology"/]
+
+# Набираем команду
+
+[textlink="Hiring" link="Hiring"/]
+
+Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+# ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+[textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

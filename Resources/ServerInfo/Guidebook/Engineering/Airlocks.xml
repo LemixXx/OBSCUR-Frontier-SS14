@@ -1,0 +1,134 @@
+<Document>
+  # Шлюзы (Airlocks)
+  Шлюзы управляют доступом в разные зоны станции.
+
+  <Box>
+    <GuideEntityEmbed Entity="Airlock" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockGlass" Caption=""/>
+  </Box>
+
+  Шлюзы открываются либо [color=yellow][bold][keybind="Use"][/bold][/color] пустой рукой, либо [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color], если руки заняты, либо при столкновении со шлюзом.
+
+  Шлюз откроется только при наличии ID с нужным доступом.
+  ID должен быть в руке или в слоте ID.
+  Если у вас несколько ID, шлюз проверит их все при попытке открытия.
+  Аналогично работают карты в КПК.
+
+  Требуемый доступ можно изменить через Access Configurator или, разобрав дверь, мультитулом на электронике шлюза.
+
+  <Box>
+    <GuideEntityEmbed Entity="AccessConfigurator" Caption=""/>
+    <GuideEntityEmbed Entity="Multitool" Caption=""/>
+    <GuideEntityEmbed Entity="DoorElectronics" Caption=""/>
+  </Box>
+
+  Шлюзы блокируют поток газов, их можно использовать для изоляции зон при [textlink="пробое корпуса" link="Spacing"] или [textlink="пожаре" link="Fires"].
+  На тайле шлюза хранится газ даже при закрытой двери — будьте осторожны при открытии во время/после утечки.
+
+  ## Болты и аварийный доступ
+  Шлюз можно «заболтить», чтобы не открыть и не отжать ломом. В этом режиме сверху горят красные огни.
+
+  Можно включить аварийный доступ — тогда любой сможет открыть шлюз независимо от допуска. В этом режиме сверху мигают жёлтые огни.
+
+  ## Удалённое управление
+  Шлюзами можно управлять удалённо — ИИ станции или с пульта.
+  <Box>
+    <GuideEntityEmbed Entity="PlayerStationAiEmpty" Caption=""/>
+  </Box>
+  <Box>
+    [color=#999999][italic]ИИ станции с удалённым управлением всеми шлюзами[italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="DoorRemoteEngineering" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteCommand" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteMedical" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteService" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteSecurity" Caption=""/>
+    <GuideEntityEmbed Entity="DoorRemoteResearch" Caption=""/>
+  </Box>
+  <Box>
+    [color=#999999][italic]Драгоценные пульты шлюзов. С безграничной властью…[italic][/color]
+  </Box>
+
+  Главы отделов обычно получают пульт своего отдела.
+  Пультом можно открывать/закрывать, заболевать и включать аварийный доступ.
+
+  ## Связывание
+  Шлюзы можно связывать через систему [textlink="Link" link="Networking"] с другими устройствами.
+  Это позволяет делать полноценные космические шлюзы или объединять несколько дверей.
+
+  ## Оформление
+  Шлюзы могут быть разных «стилей» под отдел. Как правило, стиль отражает требуемый доступ.
+
+  <Box>
+    <GuideEntityEmbed Entity="Airlock" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockCargo" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockCommand" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockEngineering" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockMedical" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockScience" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockSecurity" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="AirlockGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockCargoGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockCommandGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockEngineeringGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockMedicalGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockScienceGlass" Caption=""/>
+    <GuideEntityEmbed Entity="AirlockSecurityGlass" Caption=""/>
+  </Box>
+
+  Шлюзы можно перекрасить распылителем.
+  <Box>
+    <GuideEntityEmbed Entity="SprayPainter" Caption=""/>
+  </Box>
+
+  ## Проводка
+  Под обслуживаемой панелью (открывается отвёрткой) — проводка. Каждый провод отвечает за свою функцию.
+  Пульс, разрез или восстановление провода по‑разному влияют на работу.
+
+  Индикация у проводов:
+  - Постоянный свет — всё работает нормально.
+  - Мигающий — неисправность: не работает или ведёт себя неверно.
+  - Нет света — цепь обесточена.
+
+  Ниже — список проводов и эффектов:
+
+  [color=#a4885c]Bolt Wire (BOLT)[/color]
+  - [color=yellow]Pulse[/color]: заболтить/разболтить.
+  - [color=red]Cut[/color]: заболтить.
+  - [color=green]Mend[/color]: ничего.
+
+  [color=#a4885c]Power Wire (POWR)[/color]
+  - [color=yellow]Pulse[/color]: кратковременно обесточить дверь.
+  - [color=red]Cut[/color]: если оба power‑провода перерезаны — отключает питание; если только один — создаёт КЗ, бьёт током без изолированных перчаток.
+  - [color=green]Mend[/color]: вернуть питание/остановить КЗ.
+
+  [color=#a4885c]Log Wire (LOG)[/color]
+  - [color=yellow]Pulse[/color]: временно отключить логирование.
+  - [color=red]Cut[/color]: отключить логирование.
+  - [color=green]Mend[/color]: включить логирование.
+
+  [color=#a4885c]Bolt Light (BLIT)[/color]
+  - [color=yellow]Pulse[/color]: временно выключить/включить индикацию.
+  - [color=red]Cut[/color]: запретить индикацию «заболчено».
+  - [color=green]Mend[/color]: включить индикацию.
+
+  [color=#a4885c]Timer Light (TIMR)[/color]
+  - [color=yellow]Pulse[/color]: временно уменьшить таймер закрытия.
+  - [color=red]Cut[/color]: отключить таймер — дверь закроется сразу, как это безопасно.
+  - [color=green]Mend[/color]: включить таймер.
+
+  [color=#a4885c]Safety Light (SAFE)[/color]
+  - [color=yellow]Pulse[/color]: временно отключить систему безопасности.
+  - [color=red]Cut[/color]: отключить систему — дверь закроется даже при препятствии.
+  - [color=green]Mend[/color]: включить систему.
+
+  [color=#a4885c]AI Access Light (AIA)[/color]
+  - [color=yellow]Pulse[/color]: ничего.
+  - [color=red]Cut[/color]: отключить доступ ИИ — он не сможет управлять дверью.
+  - [color=green]Mend[/color]: включить доступ ИИ.
+
+</Document>

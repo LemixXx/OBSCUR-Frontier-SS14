@@ -1,0 +1,43 @@
+<Document>
+  # Виды
+
+  В секторе вы можете встретиить самых разнообразных существ.
+
+  <Box>
+    <GuideEntityEmbed Entity="MobArachnid" Caption="Арахнид"/>
+    <GuideEntityEmbed Entity="MobDiona" Caption="Диона"/>
+    <GuideEntityEmbed Entity="MobDwarf" Caption="Дворф"/>
+    <GuideEntityEmbed Entity="MobHuman" Caption="Человек"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="MobMoth" Caption="Ниан"/>
+    <GuideEntityEmbed Entity="MobReptilian" Caption="Унатх"/>
+    <GuideEntityEmbed Entity="MobSlimePerson" Caption="Слаймолюд"/>
+    <GuideEntityEmbed Entity="MobVox" Caption="Вокс"/>
+  </Box>
+
+  # Виды из сборки «NF»
+  <Box>
+    <GuideEntityEmbed Entity="MobGoblin" Caption="Гоблин"/>
+  </Box>
+  # Виды из сборки «Delta-V»
+  <Box>
+    <GuideEntityEmbed Entity="MobVulpkanin" Caption="Вульпканин"/>
+    <GuideEntityEmbed Entity="MobFelinid" Caption="Фелинид"/>
+    <GuideEntityEmbed Entity="MobHarpy" Caption="Гарпия"/>
+    <GuideEntityEmbed Entity="MobOni" Caption="Они"/>
+    <GuideEntityEmbed Entity="MobChitinid" Caption="Хитинид"/>
+    <GuideEntityEmbed Entity="MobRodentia" Caption="Раткин"/>
+  </Box>
+
+  # Виды из сборки «Монолит»
+  <Box>
+    <GuideEntityEmbed Entity="MobAvali" Caption="Авали"/>
+    <GuideEntityEmbed Entity="MobAriral" Caption="Арирал"/>
+  </Box>
+
+  # Виды, специфичные для «GoobStation»
+  <Box>
+    <GuideEntityEmbed Entity="MobTajaran" Caption="Таяран"/>
+  </Box>
+</Document>

@@ -1,0 +1,63 @@
+# LuaCorp - This file is licensed under AGPLv3
+# Copyright (c) 2026 LuaCorp Contributors
+# See AGPLv3.txt for details.
+
+- type: entity
+  id: LuaMWatcher
+  name: Watcher
+  description: A tall figure in a dark suit. Its face tells you nothing.
+  save: false
+  components:
+  - type: Watcher
+  - type: Sprite
+    sprite: _LuaM/Mobs/Watcher/watcher.rsi
+    drawdepth: Mobs
+    noRot: true
+    offset: 0, 0.5
+    layers:
+    - state: front
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Damageable
+  - type: Physics
+    bodyType: KinematicController
+  - type: Fixtures
+    fixtures:
+      watcher:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.28
+        density: 50
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MindContainer
+  - type: InputMover
+  - type: Input
+    context: "human"
+  - type: MobMover
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.8
+    baseSprintSpeed: 2.4
+  - type: Eye
+  - type: ContentEye
+  - type: Examiner
+  - type: ComplexInteraction
+  - type: Tag
+    tags:
+    - DoorBumpOpener
+  - type: Actions
+
+- type: entity
+  parent: LuaMWatcher
+  id: LuaMWatcherAdmeme
+  suffix: Admeme
+  components:
+  # Frontier adaptation: donor screamer2/downmeme are Custom-licensed; replaced with existing repo sounds.
+  - type: Watcher
+    scareSound: /Audio/_NF/Effects/bloodcult/ghost-scream.ogg
+    downSound: /Audio/Effects/falling.ogg
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 3.6
+    baseSprintSpeed: 4.8

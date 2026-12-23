@@ -1,0 +1,123 @@
+# Frontier: donor uplink catalog. The uplink is an intangible menu opened with OpenDonorUplink (F6 by default);
+# claiming a listing spawns the product next to (or into the hands of) the player and/or grants the product action.
+# Higher donor tiers include lower ones (RequiredTier is a minimum). All products below are harmless
+# cosmetic / fun items - keep it that way. Edit freely; names/descriptions live in the donor-uplink-item-* loc keys.
+
+- type: donorUplinkListing
+  id: DonorRevPlushLizard
+  name: donor-uplink-item-plush-lizard-name
+  description: donor-uplink-item-plush-lizard-desc
+  requiredTier: Revolutionary
+  productEntity: PlushieLizard
+  amount: 1
+  maxClaimsPerRound: 1
+  priority: 10
+
+- type: donorUplinkListing
+  id: DonorRevCrayonBox
+  name: donor-uplink-item-crayons-name
+  description: donor-uplink-item-crayons-desc
+  requiredTier: Revolutionary
+  productEntity: CrayonBox
+  amount: 1
+  maxClaimsPerRound: 1
+  priority: 11
+
+- type: donorUplinkListing
+  id: DonorRevBalloon
+  name: donor-uplink-item-balloon-name
+  description: donor-uplink-item-balloon-desc
+  requiredTier: Revolutionary
+  productEntity: BalloonCorgi
+  amount: 1
+  maxClaimsPerRound: 2
+  priority: 12
+
+- type: donorUplinkListing
+  id: DonorRevScream
+  name: donor-uplink-item-scream-name
+  description: donor-uplink-item-scream-desc
+  requiredTier: Revolutionary
+  productAction: ActionScream
+  maxClaimsPerRound: 1
+  priority: 13
+
+- type: donorUplinkListing
+  id: DonorSynPlushNuke
+  name: donor-uplink-item-plush-nuke-name
+  description: donor-uplink-item-plush-nuke-desc
+  requiredTier: SyndicateAgent
+  productEntity: PlushieNuke
+  amount: 1
+  maxClaimsPerRound: 1
+  priority: 20
+
+- type: donorUplinkListing
+  id: DonorSynCheapSunglasses
+  name: donor-uplink-item-cheap-sunglasses-name
+  description: donor-uplink-item-cheap-sunglasses-desc
+  requiredTier: SyndicateAgent
+  productEntity: ClothingEyesGlassesCheapSunglasses
+  amount: 1
+  maxClaimsPerRound: 1
+  priority: 21
+
+- type: donorUplinkListing
+  id: DonorSynHarmonica
+  name: donor-uplink-item-harmonica-name
+  description: donor-uplink-item-harmonica-desc
+  requiredTier: SyndicateAgent
+  productEntity: HarmonicaInstrument
+  amount: 1
+  maxClaimsPerRound: 1
+  priority: 22
+
+- type: donorUplinkListing
+  id: DonorSynGentleCoat
+  name: donor-uplink-item-gentle-coat-name
+  description: donor-uplink-item-gentle-coat-desc
+  requiredTier: SyndicateAgent
+  productEntity: ClothingOuterCoatGentle
+  amount: 1
+  maxClaimsPerRound: 1
+  priority: 23
+
+- type: donorUplinkListing
+  id: DonorNucPatronBottle
+  name: donor-uplink-item-patron-bottle-name
+  description: donor-uplink-item-patron-bottle-desc
+  requiredTier: NuclearOperative
+  productEntity: DrinkPatronBottleFull
+  amount: 1
+  maxClaimsPerRound: 1
+  priority: 30
+
+- type: donorUplinkListing
+  id: DonorNucSunglasses
+  name: donor-uplink-item-sunglasses-name
+  description: donor-uplink-item-sunglasses-desc
+  requiredTier: NuclearOperative
+  productEntity: ClothingEyesGlassesSunglasses
+  amount: 1
+  maxClaimsPerRound: 1
+  priority: 31
+
+- type: donorUplinkListing
+  id: DonorNucElectricGuitar
+  name: donor-uplink-item-electric-guitar-name
+  description: donor-uplink-item-electric-guitar-desc
+  requiredTier: NuclearOperative
+  productEntity: ElectricGuitarInstrument
+  amount: 1
+  maxClaimsPerRound: 1
+  priority: 32
+
+- type: donorUplinkListing
+  id: DonorNucViolin
+  name: donor-uplink-item-violin-name
+  description: donor-uplink-item-violin-desc
+  requiredTier: NuclearOperative
+  productEntity: ViolinInstrument
+  amount: 1
+  maxClaimsPerRound: 1
+  priority: 33

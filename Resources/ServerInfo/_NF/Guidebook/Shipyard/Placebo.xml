@@ -1,0 +1,39 @@
+<Document>
+  # ПСИХОЛОГИЧЕСКИЙ ШАТЛЛ ПЛАЦЕБО-КЛАССА
+  <Box>
+  <GuideEntityEmbed Entity="PsychBed"/>
+  <GuideEntityEmbed Entity="CrateNPCEmotionalSupport"/>
+  <GuideEntityEmbed Entity="PlushieCatBlack"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapPlacebo" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Маленький
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-2
+
+  [color=#a4885c]Тип генератора энергии:[/color] Плазма
+
+  # Краткое описание трансфера
+
+  «Маленький сосуд психологии. Назван в честь знаменитого эффекта плацебо».
+
+  # Функции корабля
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

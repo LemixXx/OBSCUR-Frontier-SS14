@@ -1,0 +1,42 @@
+# Author Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Maintainer Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Broom
+  parent: BaseVessel
+  name: LVHI Broom
+  description: Тесный, но надежный шаттл для оказания официальных услуг по уборке. Производитель Langstad-Voigt Heavy Industries.
+  price: 13500 # 12387 x 1.05 = 13006
+  category: Micro
+  group: Sr
+  access: Janitor
+  shuttlePath: /Maps/_NF/Shuttles/Sr/broom.yml
+  guidebookPage: ShipyardBroom
+  class:
+  - Civilian
+  engine:
+  - Plasma
+
+- type: gameMap
+  id: Broom
+  mapName: 'Broom'
+  mapPath: /Maps/_NF/Shuttles/Sr/broom.yml
+  minPlayers: 0
+  stations:
+    Broom:
+      stationProto: StandardFrontierStaffVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Broom {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs: {}

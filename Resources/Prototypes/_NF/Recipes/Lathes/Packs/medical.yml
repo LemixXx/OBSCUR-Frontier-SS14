@@ -1,0 +1,180 @@
+- type: latheRecipePack
+  id: NFMedicalStatic
+  recipes:
+  - ClothingOuterEVASuitMedic
+  - BaseChemistryEmptyVial
+  - BlankMediPen
+  - MedicalAppraisalTool
+  - HandheldCrewMonitor
+  - CraftChemBag
+  - BeltMedicalEMT
+  - BeltMedical
+  - CraftMedicalBag
+  - CraftClothingEyesHudMedical
+  - CraftClothingEyesEyepatchHudMedical
+  - CraftMedicalDoctorFolder
+  - PlantBag
+
+- type: latheRecipePack
+  id: NFMedicalCyberware
+  recipes:
+  - AutodocMachineRecipe
+  - LeftArmCyber
+  - RightArmCyber
+  - LeftHandCyber
+  - RightHandCyber
+  - LeftLegCyber
+  - RightLegCyber
+  - LeftFootCyber
+  - RightFootCyber
+  - CyberHeart
+  - CyberLungs
+  - CyberStomach
+  - CyberLiver
+  - CyberKidneys
+  - CyberEyes
+  - OrganBerserkHeart
+  - OrganDermalArmor
+  - OrganDermalArmorPDV
+  - OrganDermalArmorHeavyUSSP
+  - OrganOpticalCamo
+  - OrganCNSKerenzikov
+  - OrganArmMantisBlade
+  - AutosurgeonHumanityChipMk1Recipe
+  - AutosurgeonHumanityChipMk2Recipe
+  - AutosurgeonHumanityChipMk3Recipe
+  - AutosurgeonDermalArmorRecipe
+  - AutosurgeonDermalArmorPDVRecipe
+  - AutosurgeonDermalArmorHeavyUSSPRecipe
+  - AutosurgeonOpticalCamoPDVRecipe
+  - AutosurgeonBerserkHeartPDVRecipe
+  - AutosurgeonKerenzikovUSSPRecipe
+  - AutosurgeonMantisBladesRecipe
+  - AutosurgeonImplantEmpRecipe
+  - AutosurgeonImplantFreedomRecipe
+  - AutosurgeonImplantScramRecipe
+  - AutosurgeonImplantStorageRecipe
+  - OrganCNSSandevistan
+  - OrganCNSTSFSandevistan
+  - OrganCNSTSFShunt
+  - OrganInternalAirSystem
+  - OrganPDVAdvancedHeart
+  - OrganCNSMMCSakimoto
+  - OrganCNSMMCSandevistan
+  - AutosurgeonSandevistanRecipe
+  - AutosurgeonSandevistanTSFRecipe
+  - AutosurgeonShuntTSFRecipe
+  - AutosurgeonIASPDVRecipe
+  - AutosurgeonAdvHeartPDVRecipe
+  - AutosurgeonAdvHeartMMCRecipe
+  - AutosurgeonSandevistanMieyoRecipe
+  - AutosurgeonCombatMedipenRecipe
+  - AutosurgeonStimulantRecipe
+  - AutosurgeonNutrientInjectorRecipe
+  - AutosurgeonWaterInjectorRecipe
+  - AutosurgeonBeerInjectorRecipe
+  - AutosurgeonVodkaInjectorRecipe
+
+- type: latheRecipePack
+  id: NFTopicalsStatic
+  recipes:
+  - Brutepack
+  - Ointment
+  - Gauze
+  - Tourniquet
+
+- type: latheRecipePack
+  id: NFMedicalClothingStatic
+  recipes:
+  - UniformScrubsColorBlue
+  - UniformScrubsColorGreen
+  - UniformScrubsColorPurple
+  - ClothingOuterHospitalGown
+  - CraftClothingMaskBreathMedical
+  - ClothingHandsGlovesLatex
+  - ClothingHandsGlovesNitrile
+  - ClothingMaskSterile
+  - NFClothingNeckCardMedic
+
+- type: latheRecipePack
+  id: NFChemistryBasicStatic
+  recipes:
+  - Jug
+  - ChemistryEmptyBottle01
+  - ClothingEyesGlassesChemical
+  - LargeBeaker
+  - Syringe
+  - PillCanister
+  - BaseChemistryEmptyVial
+
+- type: latheRecipePack
+  id: NFMedicalMobilityStatic
+  recipes:
+  - VehicleWheelchairFolded
+  - RollerBedSpawnFolded
+  - CheapRollerBedSpawnFolded
+  - EmergencyRollerBedSpawnFolded
+  - WhiteCane
+  - OffsetCane
+  - OffsetCaneWood
+
+- type: latheRecipePack
+  id: NFSurgeryBasicStatic
+  recipes:
+  - Scalpel
+  - Retractor
+  - Cautery
+  - Drill
+  - Saw
+  - Hemostat
+
+- type: latheRecipePack
+  id: NFSurgeryMedicalToolsStatic
+  recipes:
+  - Implanter
+  - Defibrillator
+  - HandheldHealthAnalyzer
+  - DiseaseSwab
+
+- type: latheRecipePack
+  id: NFEmptyMedkitsStatic
+  recipes:
+  - Medkit
+  - MedkitBurn
+  - MedkitToxin
+  - MedkitO2
+  - MedkitBrute
+  - MedkitAdvanced
+  - MedkitRadiation
+  - MedkitCombat
+
+- type: latheRecipePack
+  id: NFMedicalArchetypeStatic
+  recipes:
+  - CryostasisBeaker
+  - SyringeCryostasis
+  - StasisBedMachineCircuitboard
+  - DefibrillatorCompact
+  - ReinforcedJug
+  - BorgModuleAdvancedParamedic
+  - BorgModulePill
+  - MedicalPouch
+  - PlantAnalyzer
+
+- type: latheRecipePack
+  id: NFMedical
+  recipes:
+  - JugBluespace
+  - VialBluespace
+  - ClothingOuterHardsuitMedical
+
+- type: latheRecipePack
+  id: NFMedicalBoards
+  recipes:
+  - MedicalAssemblerMachineCircuitboard # Frontier
+  - ChemDispenserMachineCircuitboard
+  - ChemMasterMachineCircuitboard
+  - ReagentGrinderMachineCircuitboard
+  - HotplateMachineCircuitboard
+  - ElectrolysisUnitMachineCircuitboard
+  - CentrifugeMachineCircuitboard

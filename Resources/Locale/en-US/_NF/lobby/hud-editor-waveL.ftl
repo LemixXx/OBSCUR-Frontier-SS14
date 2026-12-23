@@ -1,0 +1,9 @@
+hud-editor-waveL-tab-skills-traits = Skills & Traits
+hud-editor-waveL-edit-traits = Edit traits
+hud-editor-waveL-traits-hint-skills = Traits are picked in the "Skills & Traits" tab.
+hud-editor-waveL-trait-click-hint = Click a trait card to add or remove it.
+hud-editor-waveL-trait-add = + Add
+hud-editor-waveL-trait-remove = − Remove
+hud-editor-waveL-trait-no-points = Not enough points: {$remaining} left
+hud-editor-waveL-trait-category-limit = Category limit reached
+hud-editor-waveL-traits-over-limit = Point limit exceeded: {$remaining} left. Remove some traits.

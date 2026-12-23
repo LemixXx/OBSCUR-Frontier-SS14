@@ -1,0 +1,40 @@
+<Document>
+  # ШТУРМОВЫЙ ШАТЛОН КЛАССА ПАЛАДИН
+  <Box Margin="-130">
+  <GuideEntityEmbed Entity="ShuttleBannerNFSD" Caption=""/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapPaladin" Caption="" Margin="-20"/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Маленький
+
+  [color=#a4885c]Флотский шаттл:[/color] Нет
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-2
+
+  [color=#a4885c]Тип генератора энергии:[/color] ВСУ
+
+  [color=#a4885c]Экспедиции:[/color] Нет
+
+  [color=#a4885c]Консоль IFF:[/color] Да
+
+  [color=#a4885c]Ограничения:[/color] Заместитель
+
+  «Малый охранный десантный корабль, предназначенный для космического боя, оснащенный гранатометом EXP-2100g».
+
+  # Функции корабля
+  <Box>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Shutters"/>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Fire grenade launcher"/>
+  </Box>
+  - В передней части корабля расположены две кнопки: кнопка с желто-черной рамкой управляет створками, расположенными спереди, а кнопка с красно-черной рамкой управляет установленным гранатометом.
+  <GuideEntityEmbed Entity="RemoteSignaller" Caption="Fire grenade launcher"/>
+  - Помимо кнопки к гранатомету подключен дистанционный сигнальщик, позволяющий быстро выстрелить из него в разгар погони.
+
+  # Советы по управлению шаттлами NSF Paladin
+  - Паладин поддерживает до [color=#a4885c]12 [bold]кВт[/bold][/color] на своих ВСУ шаттла. Не рекомендуется превышать это значение из-за небольшого внутреннего пространства. Более общую информацию об электросети и других системах жизнеобеспечения см. в статьях справочника [textlink="Power" link="Power"] и [textlink="Preflight Checklist" link="PreflightChecklist"/].
+  - Основы [bold]пилотирования шаттла[/bold] см. в [textlink="Piloting" link="Piloting"] и [textlink="Sector Topology" link="SectorTopology"/].
+  - Основы [bold]перевозки грузов[/bold] см. в [textlink="Cargo Hauling" link="CargoHauling"].
+  - Основы [bold]экспедиционного дайвинга[/bold] см. в [textlink="Expeditions" link="Expeditions"].
+  - Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или повышать в должности членов экипажа по своему желанию. Для получения дополнительной информации см. [textlink="Hiring" link="Hiring"].
+</Document>

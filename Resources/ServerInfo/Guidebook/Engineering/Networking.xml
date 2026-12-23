@@ -1,0 +1,56 @@
+<Document>
+  # Сети (Link и List)
+  На станции устройствам нужно «общаться», чтобы работать согласованно: [textlink="воздушные сигнализации" link="AirAlarms"] связываются со своими устройствами, [textlink="двери" link="Airlocks"] объединяются в шлюзы и т. д.
+
+  Для этого есть две системы: Link и List.
+
+  Работать с ними можно мультитулом или конфигуратором сети.
+  Переключение режимов: [color=yellow][bold][keybind="AltActivateItemInHand"][/bold][/color] или наведение курсора и [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color].
+
+  <Box HorizontalAlignment="Stretch">
+    <Box>
+      <GuideEntityEmbed Entity="Multitool"/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="NetworkConfigurator"/>
+    </Box>
+  </Box>
+
+  Некоторые устройства требуют доступ для привязки. Например, нужен доступ атмосферики, чтобы связать устройства с [textlink="воздушной сигнализацией" link="AirAlarms"]. Для дверей нужен доступ уровня этой двери.
+
+  ## Link
+  Явное связывание пар устройств (например, дверь с дверью).
+
+  <Box>
+    <GuideEntityEmbed Entity="AirlockExternal"/>
+    <GuideEntityEmbed Entity="AirlockEngineering"/>
+    <GuideEntityEmbed Entity="BlastDoor"/>
+    <GuideEntityEmbed Entity="SignalButton"/>
+  </Box>
+
+  В Link у устройств есть [bold]порты[/bold] ввода/вывода сигналов. Подсказка по наведению описывает, когда порт отправляет сигнал (выход) или что делает устройство при получении (вход).
+
+  ## List
+  Связывание множества устройств с «главным» (например, много устройств атмосферики к одной воздушной сигнализации).
+
+  <Box>
+    <GuideEntityEmbed Entity="AirAlarm"/>
+    <GuideEntityEmbed Entity="GasVentPump"/>
+    <GuideEntityEmbed Entity="GasVentScrubber"/>
+    <GuideEntityEmbed Entity="AirSensor"/>
+    <GuideEntityEmbed Entity="Firelock"/>
+  </Box>
+
+  У каждого устройства есть уникальный адрес. При привязке вы добавляете адрес в список «главного» устройства, с которым оно взаимодействует.
+
+  Сохранить адрес в инструмент можно действием [color=yellow][bold][keybind="Use"][/bold][/color] по устройству.
+
+  У «главного» устройства UI со способами работы со списком:
+  - Set: заменить текущий список адресами из инструмента
+  - Add: добавить адреса из инструмента к текущему списку
+  - Clear: очистить список
+  - Copy: скопировать текущий список в инструмент
+  - Show: нарисовать линии от «главного» ко всем связанным — удобно видеть зону покрытия
+
+  Очистить инструмент: [color=yellow][bold][keybind="Use"][/bold][/color] по самому инструменту или [color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color] и кнопка "Clear".
+</Document>

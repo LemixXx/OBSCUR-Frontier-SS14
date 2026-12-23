@@ -1,0 +1,152 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Frontier adaptation: adapted to this fork's loadout groups (no ContractorUtility/Fun/Trinkets/Firearm/Mag/ArmorPlates),
+# custom CourierShoes/CourierGloves/Firearm groups replaced with the existing Contractor groups.
+- type: loadout
+  id: CourierClothingHeadHatCourier
+  price: 0
+  equipment:
+    head: ClothingHeadHatLuaMCourier
+
+- type: loadout
+  id: CourierClothingUniformJumpsuitCourier
+  price: 0
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitLuaMCourier
+
+- type: loadout
+  id: CourierClothingOuterCoatCourier
+  price: 0
+  equipment:
+    outerClothing: ClothingOuterCoatLuaMCourier
+
+- type: loadout
+  id: CourierClothingOuterArmorBasicSlim
+  price: 1500
+  equipment:
+    outerClothing: ClothingOuterArmorBasicSlim
+
+- type: loadout
+  id: CourierWeaponLaserGunCourier
+  price: 0
+  storage:
+    back:
+    - WeaponLaserGunLuaMCourier
+
+- type: loadout
+  id: CourierSurvivalKnife
+  price: 0
+  storage:
+    back:
+    - SurvivalKnifeLuaMCourier
+
+- type: loadout
+  id: CourierFlashlightSeclite
+  price: 0
+  storage:
+    back:
+    - FlashlightLuaMCourier
+
+- type: loadoutGroup
+  id: CourierHead
+  name: loadout-group-contractor-head
+  minLimit: 0
+  loadouts:
+  - CourierClothingHeadHatCourier
+  subgroups:
+  - ContractorHead
+  fallbacks:
+  - CourierClothingHeadHatCourier
+
+- type: loadoutGroup
+  id: CourierJumpsuit
+  name: loadout-group-contractor-jumpsuit
+  loadouts:
+  - CourierClothingUniformJumpsuitCourier
+  subgroups:
+  - ContractorJumpsuit
+  fallbacks:
+  - CourierClothingUniformJumpsuitCourier
+
+- type: loadoutGroup
+  id: CourierOuterClothing
+  name: loadout-group-contractor-outerclothing
+  minLimit: 0
+  loadouts:
+  - CourierClothingOuterCoatCourier
+  - CourierClothingOuterArmorBasicSlim
+  - ContractorClothingOuterCoatAcidRaincoatYellow
+  - ContractorClothingOuterCoatAcidRaincoat
+  - ContractorClothingOuterCoatAcidRaincoatBlue
+  - ContractorClothingOuterCoatAcidRaincoatGreen
+  - ContractorClothingOuterCoatAcidRaincoatMagenta
+  fallbacks:
+  - CourierClothingOuterCoatCourier
+
+- type: loadoutGroup
+  id: CourierKit
+  name: loadout-group-courier-kit
+  minLimit: 0
+  maxLimit: 3
+  loadouts:
+  - CourierWeaponLaserGunCourier
+  - CourierSurvivalKnife
+  - CourierFlashlightSeclite
+  fallbacks:
+  - CourierWeaponLaserGunCourier
+  - CourierSurvivalKnife
+  - CourierFlashlightSeclite
+
+- type: loadout
+  id: CourierClothingBackpackThermobag
+  price: 0
+  equipment:
+    back: ClothingBackpackLuaMCourierThermobag
+
+- type: loadoutGroup
+  id: CourierBackpack
+  name: loadout-group-contractor-backpack
+  loadouts:
+  - CourierClothingBackpackThermobag
+  subgroups:
+  - ContractorBackpack
+  fallbacks:
+  - CourierClothingBackpackThermobag
+
+- type: loadout
+  id: CourierClothingNeckCloakCourier
+  price: 0
+  equipment:
+    neck: ClothingNeckCloakLuaMCourier
+
+- type: loadout
+  id: CourierClothingNeckCloakCourierYellow
+  price: 0
+  equipment:
+    neck: ClothingNeckCloakLuaMCourierYellow
+
+- type: loadoutGroup
+  id: CourierNeck
+  name: loadout-group-contractor-neck
+  minLimit: 0
+  loadouts:
+  - CourierClothingNeckCloakCourier
+  - CourierClothingNeckCloakCourierYellow
+  subgroups:
+  - ContractorNeck
+
+- type: loadout
+  id: CourierClothingEyesHudCourier
+  price: 0
+  equipment:
+    eyes: ClothingEyesHudLuaMCourier
+
+- type: loadoutGroup
+  id: CourierGlasses
+  name: loadout-group-contractor-glasses
+  minLimit: 0
+  loadouts:
+  - CourierClothingEyesHudCourier
+  subgroups:
+  - ContractorGlasses
+  fallbacks:
+  - CourierClothingEyesHudCourier

@@ -1,0 +1,94 @@
+# OBSCUR: lightweight replacements for donor-only tile prototypes referenced by WG planet biomes.
+- type: tile
+  id: FloorDesertPlanet
+  parent: FloorDesert
+
+- type: tile
+  id: RMCPlanetSandWet
+  parent: FloorLowDesert
+
+- type: tile
+  id: RMCPlanetRedDesertBase
+  parent: FloorLowDesert
+
+- type: tile
+  id: RMCPlanetRedDesertRock
+  parent: RMCPlanetRedDesertBase
+
+- type: tile
+  id: RMCPlanetRedDesertRock1
+  parent: RMCPlanetRedDesertRock
+
+- type: tile
+  id: FloorPlanetDirtCrocus
+  parent: FloorPlanetDirt
+
+- type: tile
+  id: FloorPlanetGrassCrocus
+  parent: FloorPlanetGrass
+
+- type: tile
+  id: RMCPlanetIce0
+  parent: FloorIce
+
+# OBSCUR: replacements for donor-only tiles referenced by WG planet POI/comms maps (engine 284.0.9); parent inheritance as above.
+- type: tile
+  id: CMFloorPlating
+  parent: Plating
+
+- type: tile
+  id: FloorConcreteCrocus
+  parent: FloorConcrete
+
+- type: tile
+  id: FloorMaintGrid
+  parent: FloorTechMaint
+
+- type: tile
+  id: FloorMaintGridDark
+  parent: FloorTechMaintDark
+
+- type: tile
+  id: FloorMaintMonoSterile
+  parent: FloorWhiteMono
+
+- type: tile
+  id: FloorMaintSterile
+  parent: FloorWhite
+
+- type: tile
+  id: FloorPlanetGrassCrocusNoEdge
+  parent: FloorPlanetGrass
+
+- type: tile
+  id: FloorTechMaintSterile
+  parent: FloorTechMaint
+
+- type: tile
+  id: RMCFloorAsphalt
+  parent: FloorAsphalt
+
+- type: tile
+  id: RMCFloorAsphalt10
+  parent: FloorAsphalt
+
+- type: tile
+  id: RMCFloorAsphaltTile
+  parent: FloorAsphalt
+
+- type: tile
+  id: RMCFloorHybrisaBeigeCarpet
+  parent: FloorCarpetOffice
+
+- type: tile
+  id: RMCFloorHybrisaBlueSupermart
+  parent: FloorBlue
+
+- type: tile
+  id: RMCFloorHybrisaBlueTile
+  parent: FloorBlue
+
+- type: tile
+  id: RMCFloorHybrisaWhiteFull
+  parent: FloorWhite
+

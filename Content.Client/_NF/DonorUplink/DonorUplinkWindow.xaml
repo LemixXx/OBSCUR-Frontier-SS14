@@ -1,0 +1,29 @@
+<DefaultWindow
+    xmlns="https://spacestation14.io"
+    Title="{Loc 'donor-uplink-title'}"
+    MinSize="420 420"
+    SetSize="480 520">
+    <BoxContainer Orientation="Vertical">
+        <Label
+            Name="TierLabel"
+            Margin="8,8,8,4"
+            Text="{Loc 'donor-uplink-loading'}" />
+        <PanelContainer StyleClasses="LowDivider" />
+        <ScrollContainer
+            HScrollEnabled="False"
+            HorizontalExpand="True"
+            VerticalExpand="True">
+            <BoxContainer
+                Name="ListingsContainer"
+                Orientation="Vertical"
+                VerticalExpand="True">
+                <!--  Listings are added here by code  -->
+            </BoxContainer>
+        </ScrollContainer>
+        <PanelContainer StyleClasses="LowDivider" />
+        <Label
+            Name="FooterLabel"
+            Margin="8,4,8,8"
+            Text="{Loc 'donor-uplink-footer'}" />
+    </BoxContainer>
+</DefaultWindow>

@@ -1,0 +1,39 @@
+<Document>
+  # Мониторинг и управление устройствами
+  Given the station-wide nature of the atmospherics network, it is important to have a way to monitor and control devices from a central location.
+
+  Using these systems, Atmospherics can monitor and control the atmosphere across the entire station.
+
+  <Box>
+    <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
+    <GuideEntityEmbed Entity="AirSensor" Caption=""/>
+  </Box>
+  <Box>
+    ## Воздушные сигнализации
+  </Box>
+  <Box>
+    [color=#999999][italic]Широкозонный мониторинг и управление атмосферными устройствами[/italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAlert" Caption=""/>
+  </Box>
+  <Box>
+    ## Компьютер атмосферных оповещений
+  </Box>
+  <Box>
+    [color=#999999][italic]Обзор тревог по станции[/italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAtmosMonitoring" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeSensor" Caption=""/>
+  </Box>
+  <Box>
+    ## Монитор атмосферных сетей
+  </Box>
+  <Box>
+    [color=#999999][italic]Мониторинг целых трубных сетей[/italic][/color]
+  </Box>
+
+</Document>

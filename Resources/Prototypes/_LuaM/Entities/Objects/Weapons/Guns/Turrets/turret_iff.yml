@@ -1,0 +1,107 @@
+# Ported from Monolith-DS (AGPL-3.0): ship-IFF turret components and an IFF sentry variant
+# based on this fork's magazine-fed ASMGT. Company IFF from the donor is dropped (no company
+# system here); friendliness is based on the deploying player's ship deed only.
+
+- type: entity
+  id: BaseTurretIff
+  abstract: true
+  components:
+  - type: TurretIff
+  - type: TurretMagazineDelay
+  - type: Lock
+    locked: true
+    lockOnClick: false
+    unlockOnClick: false
+    # OBSCUR adaptation: donor's `predicted: false` dropped (upstream LockComponent has no Predicted field).
+  - type: ItemSlotsLock
+    slots:
+    - gun_magazine
+
+- type: entity # deployed IFF sentry (magazine-fed)
+  id: WeaponTurretIffDeployed
+  name: IFF sentry
+  description: |-
+   A magazine-fed autonomous sentry with a ship-recognition system. When deployed, it adopts the ship of the player who set it up and will not target that ship's crew. Use screwdriver to disassemble.
+  suffix: IFF
+  parent:
+  - BaseC2ContrabandUnredeemable
+  - BaseWeaponTurretMagazineFed
+  - BaseTurretIff
+  components:
+  - type: Gun
+    examineCaliber: gun-examine-caliber-asmgt
+  - type: NpcFactionMember
+    factions:
+    - NanoTrasen
+  - type: Sprite
+    sprite: _NF/Objects/Weapons/Guns/Turrets/magazinefed.rsi
+    drawdepth: Mobs
+    layers:
+    - state: base
+      map: ["enum.GunVisualLayers.Base"]
+    - state: mag-0
+      map: ["enum.GunVisualLayers.Mag"]
+  - type: Appearance
+  - type: MagazineVisuals
+    magState: mag
+    steps: 11
+    zeroVisible: true
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: null
+        insertSound: /Audio/Weapons/Guns/MagIn/smg_magin.ogg
+        ejectSound: /Audio/Weapons/Guns/MagOut/smg_magout.ogg
+        priority: 2
+        whitelist:
+          tags:
+          - MagazineAsmgt
+        lockedFailPopup: turret-iff-locked
+  - type: Construction
+    deconstructionTarget: null
+    graph: WeaponTurretIffPackingGraph
+    node: WeaponTurretIffPacked
+
+- type: entity # folded turret
+  id: WeaponTurretIffPacked
+  name: packed IFF sentry
+  description: |-
+   A disassembled and packed IFF sentry turret.
+  suffix: IFF, Packed
+  parent:
+  - BaseC2ContrabandUnredeemable
+  - BaseItem
+  components:
+  - type: WeaponCaseInsertable
+  - type: MultiHandedItem
+  - type: SpawnAfterInteract
+    prototype: WeaponTurretIffDeployed
+    doAfter: 5
+    removeOnInteract: true
+  - type: Sprite
+    sprite: _NF/Objects/Weapons/Guns/Turrets/magazinefed.rsi
+    state: packed
+  - type: Item
+    size: Ginormous
+    shape:
+    - 0,0,3,3
+    sprite: _NF/Objects/Weapons/Guns/Turrets/magazinefed.rsi
+
+- type: constructionGraph # deconstruction graph
+  id: WeaponTurretIffPackingGraph
+  start: WeaponTurretIffPacked
+  graph:
+  - node: WeaponTurretIffPacked
+    entity: WeaponTurretIffDeployed
+    edges:
+    - to: WeaponTurretIffPacked
+      completed:
+      - !type:SpawnPrototype
+            prototype: WeaponTurretIffPacked
+            amount: 1
+      - !type:EmptyAllContainers
+      - !type:DeleteEntity {}
+      steps:
+        - tool: Screwing
+          doAfter: 14

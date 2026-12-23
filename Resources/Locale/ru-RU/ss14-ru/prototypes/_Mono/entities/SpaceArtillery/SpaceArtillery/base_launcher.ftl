@@ -1,0 +1,32 @@
+# Портировано из Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - см. LEGAL.md (_Mono).
+
+ent-BallisticArtilleryBaseMagazine = барабан
+ent-BallisticArtilleryBase = { "" }
+    .desc = { "" }
+ent-BallisticArtilleryUnanchorable = { ent-BallisticArtilleryBase }
+    .desc = { ent-BallisticArtilleryBase.desc }
+ent-BallisticArtillery = { ent-BallisticArtilleryBase }
+    .desc = { ent-BallisticArtilleryBase.desc }
+ent-BallisticArtilleryBaseCartridge = { "" }
+    .desc = { "" }
+ent-BallisticArtilleryCartridge = { ent-BallisticArtilleryBaseCartridge }
+    .desc = { ent-BallisticArtilleryBaseCartridge.desc }
+ent-BallisticArtilleryUnanchorableCartridge = { ent-BallisticArtilleryBaseCartridge }
+    .desc = { ent-BallisticArtilleryBaseCartridge.desc }
+ent-BallisticArtilleryMagazine = { ent-BallisticArtilleryBaseMagazine }
+ent-BallisticArtilleryUnanchorableMagazine = { ent-BallisticArtilleryBaseMagazine }
+ent-BallisticArtilleryTier1HP = { "" }
+    .desc = { "" }
+    .suffix = T1
+ent-BallisticArtilleryTier2HP = { "" }
+    .desc = { "" }
+    .suffix = T2
+ent-BallisticArtilleryTier3HP = { "" }
+    .desc = { "" }
+    .suffix = T3
+ent-BallisticArtilleryTier4HP = { "" }
+    .desc = { "" }
+    .suffix = T4
+ent-BallisticArtilleryTier5HP = { "" }
+    .desc = { "" }
+    .suffix = T5

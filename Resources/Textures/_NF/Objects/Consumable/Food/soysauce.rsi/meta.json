@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "soysauce by wallflowerghost (discord), edited by DustyLens",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+
+    {
+      "name": "icon"
+    },
+    {
+      "name": "bottle-open"
+    },
+    {
+      "name": "bottle-empty"
+    },
+    {
+      "name": "bottle-alpha-1"
+    },
+    {
+      "name": "bottle-alpha-2"
+    },
+    {
+      "name": "bottle-alpha-3"
+    },
+    {
+      "name": "bottle-alpha-4"
+    },
+    {
+      "name": "bottle-alpha-5"
+    }
+  ]
+}

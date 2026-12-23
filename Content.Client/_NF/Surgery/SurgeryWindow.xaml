@@ -1,0 +1,19 @@
+<controls:FancyWindow
+    xmlns="https://spacestation14.io"
+    xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+    SetSize="560 520"
+    MinSize="420 360">
+    <BoxContainer Orientation="Vertical"
+                  Margin="8"
+                  SeparationOverride="6">
+        <Label Name="PatientLabel"
+               StyleClasses="FontLarge"/>
+        <ScrollContainer Name="OperationsScroll"
+                         VerticalExpand="True"
+                         HorizontalExpand="True">
+            <BoxContainer Name="OperationsBox"
+                          Orientation="Vertical"
+                          SeparationOverride="8"/>
+        </ScrollContainer>
+    </BoxContainer>
+</controls:FancyWindow>

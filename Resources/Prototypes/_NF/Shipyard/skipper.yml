@@ -1,0 +1,44 @@
+# Author Info
+# GitHub: ???
+# Discord: ???
+
+# Maintainer Info
+# GitHub: ???
+# Discord: ???
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Skipper
+  parent: BaseVessel
+  name: NC Skipper
+  description: Небольшой служебный корабль с полностью оборудованной кухней и гидропонным садом.
+  price: 34500
+  category: Small
+  group: Shipyard
+  shuttlePath: /Maps/_NF/Shuttles/skipper.yml
+  guidebookPage: ShipyardSkipper
+  class:
+  - Kitchen
+  engine:
+  - Plasma
+
+- type: gameMap
+  id: Skipper
+  mapName: 'NC Skipper'
+  mapPath: /Maps/_NF/Shuttles/skipper.yml
+  minPlayers: 0
+  stations:
+    Skipper:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Skipper {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

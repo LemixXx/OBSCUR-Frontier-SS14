@@ -1,0 +1,299 @@
+# Cyberware organs ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Adapted to Frontier systems: body effects come through FunctionalOrgan comps (see
+# OrganEffectsSystem), the subdermal/cns/armimplant/chip slots are created on every body
+# at MapInit (see SharedBodySystem.CreateCyberwareSlots), humanity costs are counted by
+# HumanitySystem and organs are installed by surgery or autosurgeons. The donor's
+# Organ.onAdd and SandevistanUser are not ported.
+# Sprites: _LuaM/Objects/Misc/*.rsi + _Mono/Objects/Misc/cybernetics.rsi +
+# _Goobstation/Objects/Weapons/Melee/mantis_blade.rsi - all CC-BY-SA-3.0 (see meta.json).
+
+# Damage modifier sets used by the subdermal armors (same values as donor Monolith-DS).
+- type: damageModifierSet
+  id: DermalArmorTrait
+  coefficients:
+    Shock: 1.25
+  flatReductions:
+    Blunt: 3.5
+    Slash: 3.5
+    Piercing: 3.5
+
+- type: damageModifierSet
+  id: DermalArmorCybernetics
+  coefficients:
+    Shock: 1.25
+    Heat: 0.85
+    Piercing: 0.85
+    Blunt: 0.9
+    Slash: 0.9
+
+# Berserk Heart
+
+- type: entity
+  id: OrganBerserkHeart
+  name: berserk heart
+  parent: OrganHumanHeart
+  description: A combat heart that floods the body with stimulants on demand. While it runs you are much harder to put down, hit harder in melee and heal from every melee hit, but it eats you alive and forbids guns. After 7 seconds the bloodlust peaks; once it turns off, the heart needs 2 minutes to recover.
+  components:
+  - type: Sprite
+    sprite: _LuaM/Objects/Misc/berserk_heart.rsi
+    state: icon
+  - type: FunctionalOrgan
+    comps:
+    - type: BerserkHeart
+      selfDamage:
+        types:
+          Piercing: 1.5
+          Slash: 1.5
+          Blunt: 1.5
+      healOnHit:
+        types:
+          Piercing: -3.33
+          Slash: -3.33
+          Blunt: -3.33
+  - type: CyberwareHumanity
+    cost: 2
+  - type: StaticPrice
+    price: 3000
+
+- type: entity
+  id: ActionToggleBerserkHeart
+  name: Bloodlust
+  description: Turn the bloodlust of your berserk heart on or off. While it lasts you go critical at 150 damage and die at 250, are not slowed by damage, deal 20% more melee damage and heal from every hit, but you take damage every second and can not use guns. After 7 seconds the bloodlust peaks. Once it turns off, the heart needs 2 minutes to recover.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+  - type: InstantAction
+    checkCanInteract: false
+    useDelay: 2
+    icon: { sprite: _LuaM/Objects/Misc/berserk_heart.rsi, state: icon }
+    itemIconStyle: NoItem
+    event: !type:ToggleBerserkHeartEvent
+
+# Subdermal Armor (slot: subdermal, torso)
+
+- type: entity
+  id: BaseOrganSubdermalArmor
+  parent: BaseItem
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Mono/Objects/Misc/cybernetics.rsi
+    state: armor-chest
+  - type: Organ
+  - type: SubdermalArmor
+  - type: Gibbable
+  - type: Item
+    size: Small
+
+- type: entity
+  id: OrganDermalArmor
+  name: dermal armor
+  parent: BaseOrganSubdermalArmor
+  description: A flexible but durable polymer carapace that goes under the skin. Flat damage reduction against blunt, slash and piercing, but more damage from shock.
+  components:
+  - type: SubdermalArmor
+    modifiers:
+      dermal: DermalArmorTrait
+  - type: CyberwareHumanity
+    cost: 0
+  - type: StaticPrice
+    price: 1500
+
+- type: entity
+  id: OrganDermalArmorPDV
+  name: PD-VI E-SAPI armor plates
+  parent: BaseOrganSubdermalArmor
+  description: An array of E-SAPI armor plates that go under the skin. More vulnerable to shock and a bit heavy to move in, but more resistant to bullets and heat.
+  components:
+  - type: Sprite
+    color: "#c41e24"
+  - type: SubdermalArmor
+    modifiers:
+      dermal: DermalArmorCybernetics
+  - type: FunctionalOrgan
+    comps:
+    - type: CyberwareSpeedModifier
+      walkModifier: 0.95
+      sprintModifier: 0.95
+  - type: CyberwareHumanity
+    cost: 2
+  - type: StaticPrice
+    price: 1500
+
+- type: entity
+  id: OrganDermalArmorHeavyUSSP
+  name: ultra-durable armor plate base
+  parent: BaseOrganSubdermalArmor
+  description: A heavy USSP armor plate base under the skin. Every 5 seconds it fully stops one bullet, but it slows you down.
+  components:
+  - type: Sprite
+    sprite: _LuaM/Objects/Misc/heavy_armor_base.rsi
+    state: icon
+  - type: FunctionalOrgan
+    comps:
+    - type: BulletAbsorb
+      cooldown: 5
+    - type: CyberwareSpeedModifier
+      walkModifier: 0.9
+      sprintModifier: 0.9
+  - type: CyberwareHumanity
+    cost: 2
+  - type: StaticPrice
+    price: 1500
+
+# Optical Camo (slot: subdermal, torso - alternative to armor)
+
+- type: entity
+  id: OrganOpticalCamo
+  name: optical camo implant
+  parent: BaseOrganSubdermalArmor
+  description: A mesh of light-bending fibers under the skin. Makes you fully invisible for a few seconds, attacking or getting hurt breaks it.
+  components:
+  - type: Sprite
+    sprite: _LuaM/Objects/Misc/optical_camo.rsi
+    state: icon
+  - type: FunctionalOrgan
+    comps:
+    - type: OpticalCamo
+      activateSound:
+        path: /Audio/Effects/stealthoff.ogg
+      deactivateSound:
+        path: /Audio/Effects/stealthoff.ogg
+  - type: CyberwareHumanity
+    cost: 2
+  - type: StaticPrice
+    price: 2000
+
+- type: entity
+  id: ActionActivateOpticalCamo
+  name: Optical Camo
+  description: Turn fully invisible for 7 seconds and move 10% faster. Attacking or taking damage breaks the camo, the first hit deals 40% more damage.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+  - type: InstantAction
+    checkCanInteract: false
+    useDelay: 60
+    icon: { sprite: _LuaM/Objects/Misc/optical_camo.rsi, state: icon }
+    itemIconStyle: NoItem
+    event: !type:ActivateOpticalCamoEvent
+
+# Kerenzikov (slot: cns, torso)
+
+- type: entity
+  id: OrganCNSKerenzikov
+  name: USSP "Kerenzikov" reflex booster
+  parent: BaseItem
+  description: A crude USSP reflex booster wired into the central nervous system. Unlike the Sandevistan it lets you shoot while it runs, but it tears your body the whole time, and after 10 seconds three times harder while also burning your cells.
+  components:
+  - type: Sprite
+    sprite: _Mono/Objects/Misc/cybernetics.rsi
+    state: booster
+  - type: Organ
+  - type: Gibbable
+  - type: Item
+    size: Small
+  - type: FunctionalOrgan
+    comps:
+    - type: Kerenzikov
+      movementSpeedModifier: 1.35
+      overloadInterval: 1
+      overloadDamage:
+        types:
+          Piercing: 0.5
+          Blunt: 0.5
+          Slash: 0.5
+      heavyOverloadAfter: 10
+      heavyOverloadDamage:
+        types:
+          Cellular: 9
+          Piercing: 1.5
+          Blunt: 1.5
+          Slash: 1.5
+  - type: CyberwareHumanity
+    cost: 3
+  - type: StaticPrice
+    price: 1500
+
+- type: entity
+  id: ActionToggleKerenzikov
+  name: Toggle Kerenzikov
+  description: Enable or disable your boosted reflexes. You can shoot while it runs, but it hurts you every second, and after 10 seconds three times harder while also burning your cells.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+  - type: InstantAction
+    checkCanInteract: false
+    useDelay: 30
+    icon: { sprite: _Mono/Objects/Misc/cybernetics.rsi, state: booster }
+    itemIconStyle: NoItem
+    event: !type:ToggleKerenzikovEvent
+
+# Mantis Blades (slot: armimplant, arms)
+
+- type: entity
+  id: OrganArmMantisBlade
+  name: mantis blade implant
+  parent: BaseItem
+  description: A covert deployable mantis blade that hides inside the arm.
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Objects/Weapons/Melee/mantis_blade.rsi
+    state: icon
+  - type: Organ
+  - type: MantisBladeImplant
+    extendSound:
+      path: /Audio/Items/unsheath.ogg
+  - type: CyberwareHumanity
+    cost: 1
+  - type: Gibbable
+  - type: Item
+    size: Normal
+  - type: StaticPrice
+    price: 1250
+
+- type: entity
+  id: MantisBlade
+  name: mantis blade
+  parent: BaseItem
+  categories: [ HideSpawnMenu ]
+  description: They won't see the steel until it's too late.
+  components:
+  - type: Sharp
+  - type: Sprite
+    sprite: _Goobstation/Objects/Weapons/Melee/mantis_blade.rsi
+    state: icon
+  - type: MeleeWeapon
+    range: 1.5
+    swingLeft: true
+    wideAnimationRotation: 135
+    attackRate: 1.5
+    damage:
+      types:
+        Slash: 20
+        Piercing: 9
+        Structural: 35
+    soundHit:
+      path: /Audio/Weapons/bladeslice.ogg
+  - type: Item
+    size: Ginormous
+    heldPrefix: popout
+  - type: Reflect
+    reflectProb: 0
+  - type: MantisBladeCombo
+
+- type: entity
+  id: ActionToggleMantisBlades
+  name: Toggle Mantis Blades
+  description: Extend or retract the mantis blades in both of your arms.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+  - type: InstantAction
+    checkCanInteract: false
+    useDelay: 2
+    icon: { sprite: _Goobstation/Objects/Weapons/Melee/mantis_blade.rsi, state: icon }
+    itemIconStyle: NoItem
+    sound: !type:SoundPathSpecifier
+      path: /Audio/Items/unsheath.ogg
+    event: !type:ToggleMantisBladesEvent

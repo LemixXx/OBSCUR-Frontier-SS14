@@ -1,0 +1,13 @@
+- type: soundCollection
+  id: ParadiseAlienResinBreak
+  files:
+  - /Audio/_WG/DecorImport/paradise/alien_resin_break1.ogg
+  - /Audio/_WG/DecorImport/paradise/alien_resin_break2.ogg
+
+- type: soundCollection
+  id: VoidcrewCrunchyBushWhack
+  files:
+  - /Audio/_WG/DecorImport/voidcrew/crunchybushwhack1.ogg
+  - /Audio/_WG/DecorImport/voidcrew/crunchybushwhack2.ogg
+  - /Audio/_WG/DecorImport/voidcrew/crunchybushwhack3.ogg
+

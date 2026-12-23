@@ -1,0 +1,27 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Frontier: Metabolizer override with Ariral type dropped (no Ariral metabolizer type in frontier);
+# organs are plain human-organ children so surgery token matching (heart/lung/liver/kidney/stomach) works by id.
+- type: entity
+  id: OrganAriralLungs
+  parent: OrganHumanLungs
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: OrganAriralHeart
+  parent: OrganHumanHeart
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: OrganAriralStomach
+  parent: OrganHumanStomach
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: OrganAriralLiver
+  parent: OrganHumanLiver
+  categories: [ HideSpawnMenu ]
+
+- type: entity
+  id: OrganAriralKidneys
+  parent: OrganHumanKidneys
+  categories: [ HideSpawnMenu ]

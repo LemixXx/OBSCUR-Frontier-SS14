@@ -1,0 +1,58 @@
+<Document>
+# Уборка
+
+Вы держите станцию в чистоте. Работа не из лёгких, но кому-то ведь нужно. Здесь — инструменты ремесла и как их использовать.
+
+## Базовое оборудование
+<Box>
+<GuideEntityEmbed Entity="MopItem"/>
+<GuideEntityEmbed Entity="JanitorialTrolley"/>
+<GuideEntityEmbed Entity="MopBucket"/>
+<GuideEntityEmbed Entity="Bucket"/>
+<GuideEntityEmbed Entity="TrashBag"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="SprayBottleSpaceCleaner"/>
+<GuideEntityEmbed Entity="BoxLightMixed"/>
+<GuideEntityEmbed Entity="SoapNT"/>
+<GuideEntityEmbed Entity="Mousetrap"/>
+</Box>
+
+## Дополнительное оборудование
+<Box>
+<GuideEntityEmbed Entity="VehicleLuaMJanicart"/>
+<GuideEntityEmbed Entity="WetFloorSign"/>
+<GuideEntityEmbed Entity="Holoprojector" Caption="holosign projector"/>
+<GuideEntityEmbed Entity="LightReplacer"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="AdvMopItem" Caption="Продвинутая швабра, спросите в R&D"/>
+</Box>
+
+## Получение и слив жидкостей
+<Box>
+<GuideEntityEmbed Entity="WaterTankFull"/>
+<GuideEntityEmbed Entity="Sink"/>
+<GuideEntityEmbed Entity="FloorDrain"/>
+</Box>
+
+## Наведение порядка
+Перейдём к делу. Чистим, верно? Держим просто. Основные инструменты: швабра, мусорный мешок, спейс-клинер и один из трёх видов ведёр.
+
+Швабрение: наполните тележку водой, найдите лужи, намочите швабру и пройдитесь — остаток воды высохнет сам. Не забывайте знаки «Мокрый пол»!
+- Чтобы слить тележку, перетащите её на слив в полу курсором. Всё содержимое выльется. Сливы обычно в медбея, морозилке кухни и, конечно, в шкафу уборщика.
+
+Мусор: складывайте в мешок напрямую или держите мешок в руке. Клик рядом с мусором собирает весь ближайший хлам, либо кликайте по каждому предмету. Используйте мусоропровод, чтобы опорожнить мешок.
+- Карго может заинтересоваться вашим мусором — иногда стоит заглянуть.
+
+Спейс-клинер: этот чудо-спрей удаляет граффити и при необходимости помогает с лужами.
+- Дополнительно можно попросить химиков.
+
+## Дополнительные обязанности
+Хороший уборщик всегда в поиске дел: ищите перегоревшие лампы, помогайте шефу с мышами на кухне, а если чувствуете себя очень щедрым — пополняйте вендинги и аварийные шкафы по станции.
+
+## Дополнительно
+<GuideReagentEmbed Reagent="SpaceCleaner"/>
+<GuideReagentEmbed Reagent="Ammonia"/>
+
+</Document>

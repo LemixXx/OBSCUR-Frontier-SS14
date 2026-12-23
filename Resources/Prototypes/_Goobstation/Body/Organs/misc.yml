@@ -1,0 +1,22 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_Goobstation).
+# Frontier adaptation: donor Organ.onAdd is applied through FunctionalOrgan (OrganEffectsSystem);
+# donor Shitmed components (Organ slotId, Cybernetics) are not present here and were dropped.
+# Sprite: _Goobstation/Objects/Misc/sandevistan.rsi (CC-BY-SA-3.0, made by pheenty, see meta.json).
+
+- type: entity
+  parent: BaseOrganCNSImplant # LuaM: OrganHumanHeart > BaseOrganCNSImplant, no longer works as a heart
+  id: OrganCNSSandevistan
+  name: Sandevistan
+  description: Advanced cyberware that is wired into the user's central nervous system and allows them to greatly increase their agility for a short period, at the cost of their endurance.
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Objects/Misc/sandevistan.rsi
+    state: icon
+    scale: 0.5, 0.5
+  - type: FunctionalOrgan
+    comps:
+    - type: SandevistanUser
+      movementSpeedModifier: 1.5
+      safeDuration: 10
+      rechargeDuration: 40
+      projectileDodgeChance: 0.5

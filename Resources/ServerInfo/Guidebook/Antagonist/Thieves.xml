@@ -1,0 +1,73 @@
+<Document>
+  # Воры
+
+  <Box>
+    [color=#999999][italic]"Йоинк! Это я заберу! И это! О, не возражаете?"[/italic][/color]
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ClothingNeckCloakVoid" Caption=""/>
+  </Box>
+
+  Воры — мелкие, но изворотливые [color=green]воришки[/color], чьи руки так и тянутся. После последнего ареста вам насильно поставили [bold]имплант пацифизма[/bold], но это не остановит вашу коллекционерскую душу.
+
+  ## Искусство кражи
+  В отличие от других антагов, [bold]не попадаться почти обязательно[/bold] из-за импланта.
+  Бежать можно только если [color=#cb0000]СБ[/color] начнёт с вами драку, а работаете вы в одиночку — друзей для спасения нет.
+
+  И всё же вы сможете тащить желаемое решимостью, ловкостью, несколькими инструментами и [color=cyan]воровскими навыками карманника[/color].
+
+  Эти навыки дают главное преимущество: [bold]снимать вещи с людей, не будучи замеченным[/bold]. С практикой вы сможете утащить кошелёк, продолжая беседу.
+
+  Рекомендуется достать перчатки, так как ваши отпечатки всё ещё могут привести к украденным вещам, если их найдут.
+
+
+
+
+  ## Инструменты ремесла
+  У вас ещё два туза в рукаве: [color=cyan]маяк[/color] и [color=cyan]сумка[/color].
+
+  [color=cyan]Маяк[/color] даёт безопасную доставку ценных вещиц домой, неудобных к перевозке на эваке. Найдите укромное место, разверните маяк и задайте координаты укрытия.
+  В финале смены все поблизости [bold]телепортируются в ваше хранилище[/bold], закрывая цели.
+
+  Но найденный маяк мгновенно выдаст вас и позволит легко вернуть «пропажи». [bold]Прячьте его хорошо![/bold]
+
+  <Box>
+    <GuideEntityEmbed Entity="ThiefBeacon"/>
+  </Box>
+
+  В [color=cyan]сумке[/color] — то, что успели положить. [bold]Можно выбрать два набора[/bold] для более крупных дел.
+
+  <Box>
+    <GuideEntityEmbed Entity="ToolboxThief"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="Implanter" Caption="Anatomy"/>
+    <GuideEntityEmbed Entity="C4" Caption="Breacher"/>
+    <GuideEntityEmbed Entity="ChameleonProjector" Caption="Chameleon"/>
+    <GuideEntityEmbed Entity="BaseUplinkRadio" Caption="Communicator"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="NitrousOxideTank" Caption="Sleeper"/>
+    <GuideEntityEmbed Entity="Fulton" Caption="Smuggler"/>
+    <GuideEntityEmbed Entity="Telecrystal" Caption="Syndie"/>
+  </Box>
+
+  ## Жемчужина коллекции
+  Клептомания заведёт вас далеко: то фигурки, то промышленную машину.
+
+  Не беда — всё станет частью вашей коллекции.
+
+  Воровать можно, [bold]привезя вещь на себе[/bold] на ЦентКом. Если не вышло, крупное засчитывается, если [bold]оставлено у маяка[/bold].
+
+  С живыми целями сложнее: они должны быть живы и рядом с вами или маяком в конце смены.
+
+  Объекты желаний включают, но не ограничиваются:
+
+  <Box>
+    <GuideEntityEmbed Entity="ToyFigurineGreytider" Caption="Figurines"/>
+    <GuideEntityEmbed Entity="PassengerIDCard" Caption="ID cards"/>
+    <GuideEntityEmbed Entity="ChemDispenser" Caption="Structures"/>
+    <GuideEntityEmbed Entity="MobCorgiIan" Caption="Animals/Pets"/>
+  </Box>
+
+</Document>

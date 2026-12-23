@@ -1,0 +1,52 @@
+<Document>
+  # Инструменты атмосферики
+  У техники атмосферы тот же базовый набор, что и у инженеров, но им доступны ещё два инструмента: проектор голофана и газоанализатор.
+
+  <Box>
+    <GuideEntityEmbed Entity="HolofanProjector"/>
+    <GuideEntityEmbed Entity="GasAnalyzer"/>
+  </Box>
+
+  ## Проектор голофана
+  Проектор создаёт барьер из «твёрдого света», который блокирует воздух и поток газа, но пропускает людей.
+
+  <Box>
+    <GuideEntityEmbed Entity="HolofanProjector"/>
+    <GuideEntityEmbed Entity="HoloFan"/>
+  </Box>
+
+  Это крайне полезно для прохода между [textlink="буферами противопожарных шлюзов" link="FireAndGasControl"] без утечки газа между комнатами, а также как знак для экипажа, что вход может быть [color=red]опасен[/color].
+  Можно формировать и временный коридор для быстрого перемещения между разгерметизированной и нормальной зонами без риска утечки воздуха из других помещений.
+
+  Устройство имеет внутренний заряд, расходуемый при использовании; его можно пополнить, вынув энергоячейку и зарядив её в заряднике.
+
+  Голофаны, размещённые рядом с [textlink="противопожарным шлюзом" link="FireAndGasControl"], снимают его блокировку, позволяя открыть шлюз вручную.
+
+  ## Газоанализатор
+  Газоанализатор измеряет состав газа в открытой атмосфере или в любом [textlink="атмосферном устройстве" link="GasManipulation"], содержащем газ.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasAnalyzer"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeBend" Caption=""/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption=""/>
+    <GuideEntityEmbed Entity="SignalControlledValve" Caption=""/>
+    <GuideEntityEmbed Entity="GasFilter" Caption=""/>
+    <GuideEntityEmbed Entity="StorageCanister" Caption=""/>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption=""/>
+  </Box>
+
+  Используйте газоанализатор, кликнув по [textlink="устройству" link="GasManipulation"], содержащему газ, или по воздуху в комнате.
+
+  Он показывает:
+  - Объём измеряемого устройства (не объём газа)
+  - Общее давление газа, кПа
+  - Температуру газа, K и °C
+  - Точный состав по молям и долям от общего объёма
+
+  Внизу интерфейса показывается визуальная диаграмма по [textlink="газам" link="Gasses"] и их относительным концентрациям.
+
+  При анализе бинарных и тернарных [textlink="устройств" link="GasManipulation"] (с двумя и тремя входами/выходами) отображается состав каждого входа/выхода отдельно — это полезно при отладке схем [textlink="смешивания и фильтрации" link="MixingAndFiltering"].
+
+</Document>

@@ -1,0 +1,10 @@
+- type: latheRecipePack
+  id: MonoGunneryBoards
+  recipes:
+  - MachineGCSLowCircuitboard
+  - MachineGCSMediumCircuitboard
+  - MachineGCSHighCircuitboard
+  - MachineGCSOmegaCircuitboard
+  - MachineGCSStationCircuitboard
+  - GunneryControlComputerCircuitboard
+  - WeaponTurretM25Circuitboard

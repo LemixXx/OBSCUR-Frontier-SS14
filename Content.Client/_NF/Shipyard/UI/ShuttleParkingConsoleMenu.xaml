@@ -1,0 +1,61 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                           xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                           xmlns:shipyard="clr-namespace:Content.Client._NF.Shipyard.UI"
+                           SetSize="880 560"
+                           MinSize="640 420">
+    <BoxContainer Orientation="Horizontal" Margin="5 0 5 0">
+        <BoxContainer Orientation="Vertical" MinWidth="250" MaxWidth="300">
+            <RichTextLabel Name="StatusLabel"
+                   Text="{Loc 'shuttle-parking-status-no-id'}"
+                   Margin="0 0 0 8" />
+            <Button Name="TargetIdButton" Access="Public" HorizontalExpand="True" Margin="0 0 0 4" />
+            <Button Name="ParkButton"
+                    Text="{Loc 'shuttle-parking-park-button'}"
+                    Disabled="True"
+                    HorizontalExpand="True"
+                    Margin="0 0 0 4" />
+            <Button Name="RetrieveButton"
+                    Text="{Loc 'shuttle-parking-retrieve-button'}"
+                    Disabled="True"
+                    HorizontalExpand="True"
+                    Margin="0 0 0 8" />
+            <RichTextLabel Name="SelectedDockLabel"
+                   Text=""
+                   Margin="0 0 0 8" />
+            <RichTextLabel Text="{Loc 'shuttle-parking-menu-helper'}" />
+        </BoxContainer>
+        <ScrollContainer HorizontalExpand="True"
+                         VerticalExpand="True"
+                         Margin="8 0 0 0">
+            <BoxContainer Orientation="Vertical" HorizontalExpand="True">
+                <BoxContainer Orientation="Horizontal">
+                    <Label Text="{Loc 'shipyard-dock-map-title'}"
+                           VerticalAlignment="Center"
+                           HorizontalExpand="True" />
+                    <Button Name="FitMapButton"
+                            Access="Public"
+                            Text="{Loc 'shipyard-preview-fit'}" />
+                </BoxContainer>
+                <shipyard:StationDockMapControl Name="StationMap"
+                                                Access="Public"
+                                                HorizontalExpand="True"
+                                                MinSize="300 190" />
+                <Label Name="DockHint"
+                       Text=""
+                       Margin="0 2 0 0" />
+                <Label Text="{Loc 'shipyard-dock-map-hint'}"
+                       Margin="0 2 0 0" />
+                <Label Name="PreviewTitle"
+                       Text="{Loc 'shipyard-preview-title-none'}"
+                       Margin="0 6 0 0" />
+                <shipyard:VesselPreviewControl Name="VesselPreview"
+                                               Access="Public"
+                                               HorizontalExpand="True"
+                                               MinSize="280 190" />
+                <RichTextLabel Name="PreviewInfoLabel"
+                       Text=""
+                       Margin="0 2 0 0" />
+            </BoxContainer>
+        </ScrollContainer>
+    </BoxContainer>
+</controls:FancyWindow>

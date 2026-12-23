@@ -1,0 +1,26 @@
+<Document>
+  # СЕРВИСНЫЙ ШАТТЛ КЛАССА HARBORMASTER
+  <Box>
+  <GuideEntityEmbed Entity="NFPosterContrabandLvhiLogo" Caption=""/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapHarbormaster" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Маленький
+
+	[color=#a4885c]Рекомендуемый экипаж:[/color] 1+
+
+	[color=#a4885c]Тип генератора энергии:[/color] Банан
+
+	[color=#a4885c]Экспедиции:[/color] Нет
+
+	[color=#a4885c]Консоль IFF:[/color] Нет
+
+  «Доступный шаттл для буксировки заброшенных кораблей на пограничную станцию ​​и обратно. Произведен компанией Langstad-Voigt Heavy Industries».
+
+  # Советы по эксплуатации шаттлов LVHI Harbourmaster
+  - Суммарная мощность нагрузки шаттла в стандартной комплектации составляет 36[bold]кВт[/bold]. Более общую информацию об электросети см. в статье справочника [textlink="Power" link="Power"].
+  - Имейте в виду, что портативный генератор типа D-K Jr. радиоактивный, при работе с генератором надевайте радиационный костюм.
+  - Основы пилотирования шаттла см. [textlink="Piloting" link="Piloting"].
+
+</Document>

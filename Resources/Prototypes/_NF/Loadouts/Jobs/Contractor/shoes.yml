@@ -1,0 +1,688 @@
+# groupBy types: "ShoesColor", "ShoesGimmick", "ShoesBoots", "ShoesBootsWinter", "ShoesBootsCowboy"
+
+- type: loadout
+  id: ContractorClothingShoesColorBlack
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 0
+  equipment:
+    shoes: ClothingShoesColorBlack
+  groupBy: "ShoesColor"
+
+- type: loadout
+  id: ContractorClothingShoesClothwrap
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 50
+  equipment:
+    shoes: ClothingShoesClothwrap
+  groupBy: "ShoesGimmick"
+
+- type: loadout
+  id: ContractorClothingShoesTourist
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesTourist
+  groupBy: "ShoesGimmick"
+
+- type: loadout
+  id: ContractorClothingShoesBootsSalvage
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesBootsSalvage
+  groupBy: "ShoesBoots"
+
+- type: loadout
+  id: ContractorClothingShoesChef
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesChef
+  groupBy: "ShoesColor"
+
+- type: loadout
+  id: ContractorClothingShoesColorBlue
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesColorBlue
+  groupBy: "ShoesColor"
+
+- type: loadout
+  id: ContractorClothingShoesColorOrange
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesColorOrange
+  groupBy: "ShoesColor"
+
+- type: loadout
+  id: ContractorClothingShoesColorPurple
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesColorPurple
+  groupBy: "ShoesColor"
+
+- type: loadout
+  id: ContractorClothingShoesColorRed
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesColorRed
+  groupBy: "ShoesColor"
+
+- type: loadout
+  id: ContractorClothingShoesColorBrown
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesColorBrown
+  groupBy: "ShoesColor"
+
+- type: loadout
+  id: ContractorClothingShoesColorGreen
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesColorGreen
+  groupBy: "ShoesColor"
+
+- type: loadout
+  id: ContractorClothingShoesColorYellow
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 200
+  equipment:
+    shoes: ClothingShoesColorYellow
+  groupBy: "ShoesColor"
+
+#T1
+- type: loadout
+  id: ContractorClothingShoesColorWhite
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  - !type:GroupLoadoutEffect
+    proto: NFNotDoc
+  price: 600
+  equipment:
+    shoes: ClothingShoesColorWhite
+  groupBy: "ShoesColor"
+
+- type: loadout
+  id: ContractorClothingShoesBootsMag
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 2000
+  equipment:
+    shoes: ClothingShoesBootsMag
+  groupBy: "ShoesBoots"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinter
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinter
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterAtmos
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterAtmos
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterHydro
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterHydro
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterCap
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterCap
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterCargo
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterCargo
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterChef
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterChef
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterChem
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterChem
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterEngi
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterEngi
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterGenetics
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterGenetics
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterMiner
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterMiner
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterParamedic
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterParamedic
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterRobo
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterRobo
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterSci
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterSci
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterViro
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsWinterViro
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsJack
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsJack
+  groupBy: "ShoesBoots"
+
+- type: loadout
+  id: ContractorClothingShoesLeather
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesLeather
+  groupBy: "ShoesColor"
+
+- type: loadout
+  id: ContractorClothingShoesBootsLaceup
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: NFNotDocOrStc
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsLaceup
+  groupBy: "ShoesColor"
+
+- type: loadout
+  id: ContractorClothingShoesSlippers
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesSlippers
+  groupBy: "ShoesGimmick"
+
+- type: loadout
+  id: ContractorClothingShoeSlippersDuck
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoeSlippersDuck
+  groupBy: "ShoesGimmick"
+
+- type: loadout
+  id: ContractorClothingShoesFlippers
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesFlippers
+  groupBy: "ShoesGimmick"
+
+- type: loadout
+  id: ContractorClothingShoesBootsPunkRandomized
+  name: панк-сапоги (случайно)
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 600
+  equipment:
+    shoes: ClothingShoesBootsPunkRandomized
+  groupBy: "ShoesBoots"
+
+#T2
+- type: loadout
+  id: ContractorClothingShoesDameDane
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesDameDane
+  groupBy: "ShoesColor"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWork
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesBootsWork
+  groupBy: "ShoesBoots"
+
+- type: loadout
+  id: ContractorClothingShoesBootsCowboyBlack
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesBootsCowboyBlack
+  groupBy: "ShoesBootsCowboy"
+
+- type: loadout
+  id: ContractorClothingShoesBootsCowboyBrown
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesBootsCowboyBrown
+  groupBy: "ShoesBootsCowboy"
+
+- type: loadout
+  id: ContractorClothingShoesBootsCowboyWhite
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesBootsCowboyWhite
+  groupBy: "ShoesBootsCowboy"
+
+- type: loadout
+  id: ContractorClothingShoesSnakeskinBoots
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesSnakeskinBoots
+  groupBy: "ShoesBootsCowboy"
+
+- type: loadout
+  id: ContractorClothingShoesHighheelBoots
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesHighheelBoots
+  groupBy: "ShoesBootsCowboy"
+
+- type: loadout
+  id: ContractorClothingShoesBootsCowboyFancy
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesBootsCowboyFancy
+  groupBy: "ShoesBootsCowboy"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterChiefEngineer
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesBootsWinterChiefEngineer
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterCMO
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesBootsWinterCMO
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterQM
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesBootsWinterQM
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterRD
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesBootsWinterRD
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterClown
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesBootsWinterClown
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesBootsWinterMime
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesBootsWinterMime
+  groupBy: "ShoesBootsWinter"
+
+- type: loadout
+  id: ContractorClothingShoesClown
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesClown
+  groupBy: "ShoesGimmick"
+
+- type: loadout
+  id: ContractorClothingShoesJester
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesJester
+  groupBy: "ShoesGimmick"
+
+- type: loadout
+  id: ContractorClothingShoesBootsPerformer
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesBootsPerformer
+  groupBy: "ShoesBoots"
+
+- type: loadout
+  id: ContractorClothingShoesSkates
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 1200
+  equipment:
+    shoes: ClothingShoesSkates
+  groupBy: "ShoesGimmick"
+
+#T3 for lols
+- type: loadout
+  id: ContractorClothingShoesClownLarge
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 7500
+  equipment:
+    shoes: ClothingShoesClownLarge
+  groupBy: "ShoesGimmick"
+
+- type: loadout
+  id: ContractorClothingShoesBling
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT3
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  price: 7500
+  equipment:
+    shoes: ClothingShoesBling
+  groupBy: "ShoesGimmick"

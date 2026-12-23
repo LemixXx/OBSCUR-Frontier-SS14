@@ -1,0 +1,13 @@
+shuttle-console-wavek-bss-jump-button = BSS jump
+shuttle-console-wavek-bss-jump-tooltip = BSS jump mode: click a point within 10 km of the shuttle
+shuttle-console-wavek-bss-range-label = BSS radius: 10 km
+shuttle-console-wavek-bss-mode-on = BSS mode: click a point within 10 km of the shuttle
+shuttle-console-wavek-bss-out-of-range = Outside the BSS radius: point is more than {$range} m from the shuttle
+shuttle-console-wavek-bss-no-beacon = On this map a jump is only possible to a beacon — click a beacon
+shuttle-console-wavek-bss-unavailable = BSS unavailable: FTL is not ready yet
+shuttle-console-wavek-ftl-out-of-range = Jump target is more than {$range} m from the shuttle
+shuttle-console-wavek-toast-marker-set = Marker set
+shuttle-console-wavek-toast-marker-cleared = Marker cleared
+shuttle-console-wavek-hint-map = Drag LMB — pan map · Click object — target · Double LMB — marker · RMB on marker — remove marker · RMB — clear target · Wheel — zoom · BSS jump — button above
+shuttle-console-wavek-hint-radar = Drag LMB — pan · Click object — target · Empty click — course target · Double LMB — marker · RMB on marker — remove marker · RMB — clear target · Wheel — zoom · Space — center
+shuttle-console-wavek-hint-radar-fire = LMB — fire at cursor · Shift+LMB — course target · Double Shift+LMB — marker · Drag RMB — pan · Wheel — zoom · Space — center

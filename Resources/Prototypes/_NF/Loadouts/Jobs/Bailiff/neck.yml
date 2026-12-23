@@ -1,0 +1,6 @@
+#T0
+- type: loadout
+  id: BailiffClothingNeckBadgeBailiff
+  equipment:
+    neck: ClothingNeckNfsdBadgeWarden
+  groupBy: "NeckMisc"

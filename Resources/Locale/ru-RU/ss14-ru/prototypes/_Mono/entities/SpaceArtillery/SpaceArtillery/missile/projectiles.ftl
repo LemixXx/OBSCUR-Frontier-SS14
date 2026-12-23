@@ -1,0 +1,21 @@
+# Портировано из Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - см. LEGAL.md (_Mono).
+
+ent-ShipMissileASM417 = 50-мм мини-ракета ASM-417
+ent-ShipMissileASM302 = 150-мм ракета ASM-302
+ent-ShipMissileASM557 = гибридная ЭМИ-ракета ASM-557
+ent-ShipMissileSerpent = торпеда «Серпент»
+ent-ShipMissileEntropy = электронная торпеда
+ent-ShipMissileBase = { ent-BaseBulletTrigger }
+    .desc = { ent-BaseBulletTrigger.desc }
+ent-MissileProjectile50mmHE = 50-мм мини-ракета ASM-50
+    .desc = { ent-ShipMissileBase.desc }
+ent-ShipMissileASM150 = 150-мм ракета ASM-150
+    .desc = { ent-ShipMissileBase.desc }
+ent-ShipMissileASM150Unguided = 150-мм ракета ASM-150
+    .desc = { ent-ShipMissileASM150.desc }
+ent-ShipMissileASM250HEAT = 250-мм кумулятивная ракета
+    .desc = { ent-ShipMissileBase.desc }
+ent-ShipMissileASM250HV = 250-мм высокоскоростная ракета
+    .desc = { ent-ShipMissileBase.desc }
+ent-ShipMissileASM250 = гибридная ЭМИ-ракета ASM-250
+    .desc = { ent-ShipMissileBase.desc }

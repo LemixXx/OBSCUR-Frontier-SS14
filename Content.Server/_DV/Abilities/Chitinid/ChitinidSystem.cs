@@ -1,0 +1,106 @@
+// Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_DV).
+using Content.Shared.Actions;
+using Content.Shared.Nutrition.Components; // Frontier: IngestionBlockerComponent lives in Shared here
+using Content.Shared.Actions.Events;
+using Content.Shared.Audio;
+using Content.Shared.Damage;
+using Content.Shared.IdentityManagement;
+using Content.Shared.Inventory;
+using Content.Shared.Mobs.Systems;
+using Content.Shared.Popups;
+using Robust.Shared.Audio.Systems;
+using Robust.Shared.Prototypes;
+using Robust.Shared.Timing;
+using Robust.Shared.Audio;
+
+namespace Content.Server.Abilities.Chitinid;
+
+public sealed partial class ChitinidSystem : EntitySystem
+{
+    [Dependency] private SharedActionsSystem _actions = default!;
+    [Dependency] private SharedAudioSystem _audio = default!;
+    [Dependency] private IPrototypeManager _proto = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private InventorySystem _inventory = default!;
+    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private DamageableSystem _damageable = default!;
+    [Dependency] private MobStateSystem _mobState = default!;
+
+    public override void Initialize()
+    {
+        SubscribeLocalEvent<ChitinidComponent, ChitziteActionEvent>(OnChitzite);
+        SubscribeLocalEvent<ChitinidComponent, MapInitEvent>(OnMapInit);
+    }
+
+    public override void Update(float frameTime)
+    {
+        base.Update(frameTime);
+        var query = EntityQueryEnumerator<ChitinidComponent, DamageableComponent>();
+        while (query.MoveNext(out var uid, out var chitinid, out var damageable))
+        {
+            if (_timing.CurTime < chitinid.NextUpdate)
+                continue;
+
+            chitinid.NextUpdate += chitinid.UpdateInterval;
+
+            if (chitinid.AmountAbsorbed >= chitinid.MaximumAbsorbed || _mobState.IsDead(uid))
+                continue;
+
+            if (_damageable.TryChangeDamage(uid, chitinid.Healing, damageable: damageable) is {} delta)
+            {
+                chitinid.AmountAbsorbed += -delta.GetTotal().Float();
+                if (chitinid.ChitziteAction != null && chitinid.AmountAbsorbed >= chitinid.MaximumAbsorbed)
+                {
+                    // Frontier: no action charges system; readiness is gated in OnChitzite instead.
+                    _actions.SetEnabled(chitinid.ChitziteAction, true);
+                }
+            }
+        }
+
+        var entQuery = EntityQueryEnumerator<CoughingUpChitziteComponent, ChitinidComponent>();
+        while (entQuery.MoveNext(out var ent, out var chitzite, out var chitinid))
+        {
+            if (_timing.CurTime < chitzite.NextCough)
+                continue;
+
+            Spawn(chitinid.ChitzitePrototype, Transform(ent).Coordinates);
+            chitinid.AmountAbsorbed = 0f;
+            RemCompDeferred(ent, chitzite);
+        }
+    }
+
+    private void OnMapInit(Entity<ChitinidComponent> ent, ref MapInitEvent args)
+    {
+        if (ent.Comp.ChitziteAction != null)
+            return;
+
+        ent.Comp.NextUpdate = _timing.CurTime + ent.Comp.UpdateInterval;
+
+        _actions.AddAction(ent, ref ent.Comp.ChitziteAction, ent.Comp.ChitziteActionId);
+    }
+
+    private void OnChitzite(Entity<ChitinidComponent> ent, ref ChitziteActionEvent args)
+    {
+        // Frontier: gate on absorbed radiation (replaces Monolith action charges: charges 0 / enabled false).
+        if (ent.Comp.AmountAbsorbed < ent.Comp.MaximumAbsorbed)
+        {
+            _popup.PopupEntity(Loc.GetString("chitzite-not-ready", ("amount", ent.Comp.AmountAbsorbed), ("max", ent.Comp.MaximumAbsorbed)), ent, ent);
+            return;
+        }
+
+        if (_inventory.TryGetSlotEntity(ent, "mask", out var maskUid) &&
+            TryComp<IngestionBlockerComponent>(maskUid, out var blocker) &&
+            blocker.Enabled)
+        {
+            _popup.PopupEntity(Loc.GetString("chitzite-mask", ("mask", Identity.Entity(maskUid!.Value, EntityManager))), ent, ent);
+            return;
+        }
+
+        _popup.PopupEntity(Loc.GetString("chitzite-cough", ("name", Identity.Entity(ent, EntityManager))), ent);
+        _audio.PlayPvs(new ResolvedPathSpecifier("/Audio/Animals/cat_hiss.ogg"), ent, AudioParams.Default.WithVariation(0.15f));
+
+        var chitzite = EnsureComp<CoughingUpChitziteComponent>(ent);
+        chitzite.NextCough = _timing.CurTime + chitzite.CoughUpTime;
+        args.Handled = true;
+    }
+}

@@ -1,0 +1,17 @@
+- type: loadout
+  id: NfsdClothingShoesBootsBrown
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  equipment:
+    shoes: ClothingShoesBootsNfsdBrownFilled
+  groupBy: "ShoesBoots"
+
+- type: loadout
+  id: NfsdClothingShoesBootsCream
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: ShoesCapableNF
+  equipment:
+    shoes: ClothingShoesBootsNfsdCreamFilled
+  groupBy: "ShoesBoots"

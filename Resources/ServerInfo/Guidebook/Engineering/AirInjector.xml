@@ -1,0 +1,14 @@
+<Document>
+  # Air Injector
+  Инжектор — это особый вент, который принудительно закачивает газ в открытую атмосферу.
+  <Box>
+    <GuideEntityEmbed Entity="GasOutletInjector"/>
+  </Box>
+  Обычно его используют для нагнетания газов в высоконапорные помещения: [textlink="газохранилища" link="GasMiningAndStorage"] станции или камеры сгорания.
+
+  Инжектор не требует [textlink="электропитания" link="Power"] для работы.
+
+  Инжектор будет подавать газ, пока атмосфера не достигнет [color=orange][protodata="GasOutletInjector" comp="GasOutletInjector" member="MaxPressure"/] кПа[/color].
+
+  Скорость работы пропорциональна количеству газа внутри инжектора.
+</Document>

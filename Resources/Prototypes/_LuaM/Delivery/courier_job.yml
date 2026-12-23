@@ -1,0 +1,137 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Frontier adaptation: dropped guides/assignedCompany/Heretic trait requirement (no such prototypes in this fork),
+# replaced the LuaM CCServiceWorker ID/PDA parents with this fork's IDCardStandard/BasePDA, and used the Frontier
+# mail carrier ship voucher family for the courier's service ship voucher.
+- type: job
+  id: DeliveryCourier
+  name: job-name-delivery-courier
+  description: job-description-delivery-courier
+  playTimeTracker: JobDeliveryCourier
+  requirements:
+    - !type:OverallPlaytimeRequirement
+      time: 10800
+    - !type:TraitsRequirement # wanted people can't take this job
+      inverted: true
+      traits:
+      - FederationWanted
+  startingGear: DeliveryCourierGear
+  alwaysUseSpawner: true
+  icon: "JobIconDeliveryCourier"
+  supervisors: job-supervisors-sr
+  weight: 60
+  displayWeight: 10
+  canBeAntag: false
+  access:
+  - Maintenance
+  - External
+  - Service
+  - Frontier
+  - Mail
+  special:
+  - !type:AddImplantSpecial
+    implants: [ MindShieldImplant ]
+  - !type:AddComponentSpecial
+    components:
+    - type: DeliveryCourier
+  - !type:GiveItemOnHolidaySpecial
+    holiday: FrontierBirthday
+    prototype: FrontierBirthdayGift
+
+- type: startingGear
+  id: DeliveryCourierGear
+  equipment:
+    id: DeliveryCourierPDA
+  storage:
+    back:
+    - PaperLuaMCourierWelcome
+    - ShipVoucherFrontierDeliveryCourier
+  encryptionKeys:
+  - EncryptionKeyService
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconDeliveryCourier
+  icon:
+    sprite: /Textures/_LuaM/Interface/Misc/job_icons.rsi
+    state: courier
+  jobName: job-name-delivery-courier
+
+- type: roleLoadout
+  id: JobDeliveryCourier
+  groups:
+  - CourierHead
+  - CourierNeck
+  - CourierJumpsuit
+  - ContractorGloves
+  - CourierBackpack
+  - CourierOuterClothing
+  - ContractorShoes
+  - ContractorFace
+  - CourierGlasses
+  - ContractorBelt
+  - ContractorEars
+  - ContractorEncryptionKey
+  - ContractorBoxSurvival
+  - ContractorWallet
+  - ContractorCartridge
+  - ContractorImplanter
+  - ContractorBackpackItems
+  - ContractorHandItems
+  - ContractorSupportPets
+  - CourierKit
+  - NFSpeciesSpecific
+
+- type: entity
+  parent: IDCardStandard
+  id: DeliveryCourierIDCard
+  categories: [ HideSpawnMenu ]
+  name: courier ID card
+  description: An identification card belonging to a delivery service courier.
+  components:
+  - type: PresetIdCard
+    job: DeliveryCourier
+  - type: Sprite
+    sprite: _LuaM/Objects/Misc/courier_id_card.rsi
+    layers:
+    - state: courier
+    - state: idcourier
+  - type: Item
+    heldPrefix: courier
+
+- type: entity
+  parent: BasePDA
+  id: DeliveryCourierPDA
+  name: courier PDA
+  description: A personal digital assistant belonging to a delivery service courier.
+  components:
+  - type: Pda
+    id: DeliveryCourierIDCard
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType:
+        !type:String
+        pda-courier
+  - type: Sprite
+    sprite: _LuaM/Objects/Devices/courier_pda.rsi
+  - type: Clothing
+    sprite: _LuaM/Objects/Devices/courier_pda.rsi
+  - type: Item
+    sprite: _LuaM/Objects/Devices/courier_pda.rsi
+  - type: Icon
+    sprite: _LuaM/Objects/Devices/courier_pda.rsi
+    state: pda-courier
+  - type: PdaBorderColor
+    borderColor: "#1E1D1B"
+    accentVColor: "#E9BC1D"
+
+- type: entity
+  id: SpawnPointDeliveryCourier
+  parent: SpawnPointJobBase
+  name: courier
+  components:
+  - type: SpawnPoint
+    job_id: DeliveryCourier
+  - type: Sprite
+    layers:
+      - state: green
+      - state: passenger

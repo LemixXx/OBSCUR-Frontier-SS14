@@ -1,0 +1,2728 @@
+- type: microwaveMealRecipe
+  id: RecipeBun
+  name: рецепт булочки
+  result: FoodBreadBun
+  time: 5
+  group: Breads
+  solids:
+    FoodDoughSlice: 1 # one third of a standard bread dough recipe
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCottonBun
+  name: рецепт хлопковой булочки
+  result: FoodCottonBun
+  time: 5
+  group: Breads
+  solids:
+    FoodDoughCottonSlice: 1
+  recipeType: Oven # Frontier
+
+#Bagels
+- type: microwaveMealRecipe
+  id: RecipeBagel
+  name: рецепт бублика
+  result: FoodBagel
+  time: 5
+  group: Breads
+  solids:
+    FoodDoughRope: 1 # created by rolling a dough slice.
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBagelPoppy
+  name: рецепт бублика с маком
+  result: FoodBagelPoppy
+  time: 5
+  group: Breads
+  solids:
+    FoodDoughRope: 1
+    PoppySeeds: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBagelCotton
+  name: рецепт хлопкового бублика
+  result: FoodBagelCotton
+  time: 5
+  group: Moth
+  solids:
+    FoodDoughCottonRope: 1
+  recipeType: Oven # Frontier
+
+#Burgers
+
+- type: microwaveMealRecipe
+  id: RecipeAppendixBurger
+  name: Рецепт бургера с аппендиксом
+  result: FoodBurgerAppendix
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    OrganHumanAppendix: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBaconBurger
+  name: рецепт бургера с беконом
+  result: FoodBurgerBacon
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeatBacon: 1
+    FoodCheeseSlice: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBaseballBurger
+  name: рецепт бейсбольного бургера
+  result: FoodBurgerBaseball
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    BaseBallBat: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBearger
+  name: рецепт на предъявителя
+  result: FoodBurgerBear
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeatBear: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBigBiteBurger
+  name: рецепт бургера на большой кусок
+  result: FoodBurgerBig
+  time: 15
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 2
+    FoodCheeseSlice: 1
+    FoodTomato: 1
+    FoodOnionSlice: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe #Added to metamorph recipes
+  id: RecipeBrainBurger
+  name: рецепт мозгового бургера
+  result: FoodBurgerBrain
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    OrganHumanBrain: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCatBurger
+  name: рецепт кошачьего бургера
+  result: FoodBurgerCat
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 1
+    ClothingHeadHatCatEars: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe #Added to metamorph recipes
+  id: RecipeCheeseburger
+  name: рецепт чизбургера
+  result: FoodBurgerCheese
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 1
+    FoodCheeseSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe #Added to metamorph recipes
+  id: RecipeChickenSandwich
+  name: рецепт сэндвича с курицей
+  result: FoodBurgerChicken
+  time: 10
+  group: Savory
+  reagents:
+    Mayo: 5
+  solids:
+    FoodBreadBun: 1
+    FoodMeatChicken: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeClownBurger
+  name: рецепт клоунбургера
+  result: FoodBurgerClown
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    ClothingMaskClown: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCorgiBurger
+  name: рецепт корги бургера
+  result: FoodBurgerCorgi
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeatCorgi: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe #Added to metamorph recipes
+  id: RecipeCrabBurger
+  name: рецепт крабового бургера
+  result: FoodBurgerCrab
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeatCrab: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCrazyHamburger
+  name: сумасшедший рецепт гамбургера
+  result: FoodBurgerCrazy
+  time: 15
+  group: Savory
+  reagents:
+    OilOlive: 15
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 2
+    FoodCheeseSlice: 2
+    FoodChiliPepper: 1
+    FoodCabbage: 1
+    CrayonGreen: 1
+    Flare: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe #Added to metamorph recipes
+  id: RecipeDuckBurger
+  name: рецепт сэндвича с уткой
+  result: FoodBurgerDuck
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeatDuck: 1
+    FoodCheeseSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeEmpoweredBurger
+  name: усиленный рецепт бургера
+  result: FoodBurgerEmpowered
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    SheetPlasma1: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCarpBurger
+  name: рецепт бургера из филе карпа
+  result: FoodBurgerCarp
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeatFish: 1
+    FoodCheeseSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeFiveBurger
+  name: Рецепт бургера «Пять тревог»
+  result: FoodBurgerFive
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 1
+    FoodChiliPepper: 3
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeGhostBurger
+  name: рецепт бургера с привидениями
+  result: FoodBurgerGhost
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    Ectoplasm: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeHumanBurger
+  name: рецепт человеческого бургера
+  result: FoodBurgerHuman
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeatHuman: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeJellyBurger
+  name: рецепт бургера с желе
+  result: FoodBurgerJelly
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodJellyAmanita: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBurgerMcguffin
+  name: Рецепт Макгаффина
+  result: FoodBurgerMcguffin
+  time: 10
+  group: Savory
+  reagents:
+    Egg: 12
+  solids:
+    FoodBreadBun: 1
+    FoodCheeseSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBurgerMcrib
+  name: Рецепт сэндвича с ребрышками барбекю
+  result: FoodBurgerMcrib
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMealRibs: 1
+    FoodOnionSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMimeBurger
+  name: рецепт гамбургера с мимом
+  result: FoodBurgerMime
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    ClothingMaskMime: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipePlainBurger
+  name: простой рецепт бургера
+  result: FoodBurgerPlain
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeRatBurger
+  name: рецепт крысиного бургера
+  result: FoodBurgerRat
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeatRat: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeRobotBurger
+  name: рецепт робургера
+  result: FoodBurgerRobot
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    MicroManipulatorStockPart: 2
+    # i would add steel to this recipe but the microwave explodes
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeSoylentBurger
+  name: рецепт сойлентового бургера
+  result: FoodBurgerSoy
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodCheeseSlice: 2
+    FoodSoybeans: 2 #replace with soylent green when those become craftable
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeSpellBurger
+  name: рецепт бургера по буквам
+  result: FoodBurgerSpell
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    ClothingHeadHatWizard: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeSuperBiteBurger
+  name: рецепт супер-кускового бургера
+  result: FoodBurgerSuper
+  time: 25
+  group: Savory
+  reagents:
+    TableSalt: 5
+    Egg: 12
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 2
+    FoodCheeseSlice: 2
+    FoodTomato: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTofuBurger
+  name: рецепт бургера с тофу
+  result: FoodBurgerTofu
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodTofuSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeXenoburger
+  name: рецепт ксенобургера
+  result: FoodBurgerXeno
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeatXeno: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMothRoachburger
+  name: рецепт мотроабургера
+  result: FoodBurgerMothRoach
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    MobMothroach: 1
+  recipeType: Oven # Frontier
+
+#Breads & Sandwiches
+
+- type: microwaveMealRecipe
+  id: RecipeBananaBread
+  name: рецепт бананового хлеба
+  result: FoodBreadBanana
+  time: 15
+  group: LoafCakes
+  solids:
+    FoodDough: 1
+    FoodBanana: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCornbread
+  name: рецепт кукурузного хлеба
+  result: FoodBreadCorn
+  time: 10
+  group: Breads
+  solids:
+    FoodDoughCornmeal: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCreamCheeseBread
+  name: рецепт хлеба со сливочным сыром
+  result: FoodBreadCreamcheese
+  time: 15
+  group: Breads
+  reagents:
+    Milk: 5
+  solids:
+    FoodDough: 1
+    FoodCheeseSlice: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMeatBread
+  name: рецепт мясного хлеба
+  result: FoodBreadMeat
+  time: 15
+  group: Breads
+  solids:
+    FoodDough: 1
+    FoodMeatCutlet: 2
+    FoodCheeseSlice: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMimanaBread
+  name: рецепт хлеба мимана
+  result: FoodBreadMimana
+  time: 15
+  group: Breads
+  reagents:
+    Nothing: 5
+  solids:
+    FoodDough: 1
+    FoodMimana: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBread
+  name: рецепт хлеба
+  result: FoodBreadPlain
+  time: 10
+  group: Breads
+  solids:
+    FoodDough: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBreadCotton
+  name: рецепт хлопкового хлеба
+  result: FoodBreadCotton
+  time: 10
+  group: Moth
+  solids:
+    FoodDoughCotton: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeSausageBread
+  name: рецепт хлеба с колбасой
+  result: FoodBreadSausage
+  time: 15
+  group: Breads
+  solids:
+    FoodDough: 1
+    FoodMeat: 1 #replace with sausage
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeSpiderMeatBread
+  name: Рецепт хлеба из мяса паука
+  result: FoodBreadMeatSpider
+  time: 15
+  group: Breads
+  solids:
+    FoodDough: 1
+    FoodMeatSpiderCutlet: 2
+    FoodCheeseSlice: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTofuBread
+  name: рецепт хлеба с тофу
+  result: FoodBreadTofu
+  time: 15
+  group: Breads
+  solids:
+    FoodDough: 1
+    FoodTofu: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeXenoMeatBread
+  name: рецепт хлеба с мясом ксено
+  result: FoodBreadMeatXeno
+  time: 15
+  group: Breads
+  solids:
+    FoodDough: 1
+    FoodMeatXenoCutlet: 2
+    FoodCheeseSlice: 2
+  recipeType: Oven # Frontier
+
+#Slices Only
+
+- type: microwaveMealRecipe
+  id: RecipeBaguette
+  name: рецепт багета
+  result: FoodBreadBaguette
+  time: 15
+  group: Breads
+  reagents:
+    TableSalt: 5
+    Blackpepper: 5
+  solids:
+    FoodDough: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBaguetteCotton
+  name: рецепт багета
+  result: FoodBreadBaguetteCotton
+  time: 15
+  group: Moth
+  reagents:
+    TableSalt: 5
+    Blackpepper: 5
+  solids:
+    FoodDoughCotton: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBaguetteSword
+  name: рецепт меча из багета
+  result: WeaponBaguette
+  secretRecipe: true
+  time: 15
+  group: Secret
+  reagents:
+    TableSalt: 5
+    Blackpepper: 5
+  solids:
+    FoodDough: 1
+    PartRodMetal1: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeButteredToast
+  name: рецепт тостов с маслом
+  result: FoodBreadButteredToast
+  time: 5
+  group: Breads
+  solids:
+    FoodBreadPlainSlice: 1
+    FoodButterSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeFrenchToast
+  name: рецепт французских тостов
+  result: FoodBreadFrenchToast
+  time: 5
+  group: Breakfast
+  reagents:
+    Milk: 5
+    Egg: 12
+  solids:
+    FoodBreadPlainSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeGarlicBread
+  name: Рецепт ломтиков чесночного хлеба
+  result: FoodBreadGarlicSlice
+  time: 5
+  group: Breads
+  solids:
+    FoodBreadPlainSlice: 1
+    FoodGarlic: 1
+    FoodButterSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeJellyToast
+  name: рецепт тостов с желе
+  result: FoodBreadJellySlice
+  time: 5
+  group: Breads
+  solids:
+    FoodBreadPlainSlice: 1
+    FoodJellyAmanita: 1 #replace with jelly
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMoldyBreadSlice
+  name: рецепт ломтика хлеба с плесенью
+  result: FoodBreadMoldySlice
+  time: 5
+  group: Breads
+  solids:
+    FoodBreadPlainSlice: 1
+    FoodFlyAmanita: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTwoBreadSlice
+  name: рецепт на два ломтика
+  result: FoodBreadTwoSlice
+  time: 5
+  group: Breads
+  reagents:
+    Wine: 5
+  solids:
+    FoodBreadPlainSlice: 2
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeOnionRings
+  name: рецепт луковых колец
+  result: FoodOnionRings
+  time: 15
+  group: Savory
+  solids:
+    FoodOnionRingsBattered: 1 # Frontier FoodOnionSlice<FoodOnionRingsBattered
+  recipeType: Oven # Frontier
+
+#Pizzas TODO: contruction graph based pizza
+- type: microwaveMealRecipe
+  id: RecipeMargheritaPizza
+  name: рецепт пиццы Маргарита
+  result: FoodPizzaMargherita
+  time: 30
+  group: Pizza
+  solids:
+    FoodDoughFlat: 1
+    FoodCheeseSlice: 1
+    FoodTomato: 4
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMushroomPizza
+  name: рецепт пиццы с грибами
+  result: FoodPizzaMushroom
+  time: 30
+  group: Pizza
+  solids:
+    FoodDoughFlat: 1
+    FoodMushroom: 5
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMeatPizza
+  name: рецепт мясной пиццы
+  result: FoodPizzaMeat
+  time: 30
+  group: Pizza
+  solids:
+    FoodDoughFlat: 1
+    FoodMeatCutlet: 3 # Frontier FoodMeat<FoodMeatCutlet
+    FoodCheeseSlice: 1
+    FoodTomato: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeVegetablePizza
+  name: рецепт овощной пиццы
+  result: FoodPizzaVegetable
+  time: 30
+  group: Pizza
+  solids:
+    FoodDoughFlat: 1
+    FoodEggplant: 1
+    FoodCarrot: 1
+    FoodCorn: 1
+    FoodTomato: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeHawaiianPizza
+  name: Рецепт гавайской пиццы
+  result: FoodPizzaPineapple
+  time: 30
+  group: Pizza
+  solids:
+    FoodDoughFlat: 1
+    FoodMeatBacon: 1 # Frontier FoodMeatChickenCutlet: 3<FoodMeatBacon: 1
+    FoodPineappleSlice: 5
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeDankPizza
+  name: рецепт сырой пиццы
+  result: FoodPizzaDank
+  time: 30
+  group: Pizza
+  solids:
+    FoodDoughFlat: 1
+    LeavesCannabis: 2
+    FoodCheeseSlice: 1
+    FoodTomato: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeDonkpocketPizza
+  name: рецепт пиццы «донк-карман»
+  result: FoodPizzaDonkpocket
+  time: 30
+  group: Pizza
+  solids:
+    FoodDoughFlat: 1
+    FoodDonkpocketWarm: 3
+    FoodCheeseSlice: 1
+    FoodTomato: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeUraniumPizza
+  name: Рецепт острой рок-пиццы
+  result: FoodPizzaUranium
+  time: 30
+  group: Pizza
+  solids:
+    FoodDoughFlat: 1
+    FoodChiliPepper: 2
+    FoodTomato: 2
+    SheetUranium1: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCottonPizza
+  name: рецепт хлопковой пиццы
+  result: FoodPizzaCotton
+  time: 30
+  group: Moth
+  solids:
+    FoodDoughCottonFlat: 1
+    CottonBol: 4
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeWorldpeasPizza
+  name: Мировой рецепт пиаццы
+  result: FoodPizzaWorldpeas
+  time: 30
+  solids:
+    FoodDoughFlat: 1
+    FoodWorldPeas: 3
+  recipeType: Oven # Frontier
+
+#Italian
+- type: microwaveMealRecipe
+  id: RecipeBoiledSpaghetti
+  name: рецепт отварных спагетти
+  result: FoodNoodlesBoiled
+  time: 15
+  group: Pasta
+  reagents:
+    Flour: 15
+    Egg: 6
+    OilOlive: 5
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipePastaTomato
+  name: рецепт пасты с помидорами
+  result: FoodNoodles
+  time: 10
+  group: Pasta
+  solids:
+    FoodNoodlesBoiled: 1
+    FoodTomato: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMeatballSpaghetti
+  name: рецепт спагетти с фрикадельками
+  result: FoodNoodlesMeatball
+  time: 10
+  group: Pasta
+  solids:
+    FoodNoodlesBoiled: 1
+    FoodMeatMeatball: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeButterNoodles
+  name: рецепт лапши с маслом
+  result: FoodNoodlesButter
+  time: 10
+  group: Pasta
+  solids:
+    FoodNoodlesBoiled: 1
+    FoodButter: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeChowMein
+  name: рецепт чау-мейна
+  result: FoodNoodlesChowmein
+  time: 10
+  group: Pasta
+  reagents:
+    Egg: 6
+  solids:
+    FoodNoodlesBoiled: 1
+    FoodEggplant: 1
+    FoodCarrot: 1
+    FoodCorn: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeOatmeal
+  name: рецепт овсянки
+  result: FoodOatmeal
+  time: 15
+  group: Savory
+  reagents:
+    Oats: 15
+    Water: 10
+  solids:
+    FoodBowlBig: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBoiledRice
+  name: рецепт отварного риса
+  result: FoodRiceBoiled
+  time: 15
+  group: Savory
+  reagents:
+    Rice: 15
+    Water: 10
+  solids:
+    FoodBowlBig: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeRicePudding
+  name: рецепт рисового пудинга
+  result: FoodRicePudding
+  time: 15
+  group: Dessert
+  reagents:
+    Rice: 15
+    Milk: 10
+    Sugar: 5
+  solids:
+    FoodBowlBig: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeRicePork
+  name: рецепт риса и свинины
+  result: FoodRicePork
+  time: 15
+  group: Savory
+  solids:
+    FoodRiceBoiled: 1
+    FoodMeatCutlet: 3
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeRiceGumbo
+  name: рецепт черноглазого гамбо
+  result: FoodRiceGumbo
+  time: 15
+  group: Savory
+  solids:
+    FoodRiceBoiled: 1
+    FoodMeatCutlet: 3
+    FoodChiliPepper: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeEggRice
+  name: рецепт риса с яйцом
+  result: FoodRiceEgg
+  time: 15
+  group: Savory
+  reagents:
+    Egg: 6
+  solids:
+    FoodRiceBoiled: 1
+    FoodCarrot: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCopypasta
+  name: рецепт копипасты
+  result: FoodNoodlesCopy
+  time: 10
+  group: Pasta
+  solids:
+    FoodNoodles: 2
+    FoodPlateSmall: 2
+  recipeType: Oven # Frontier
+
+#Soups & Stew
+- type: microwaveMealRecipe
+  id: RecipeBisque
+  name: рецепт бисквита
+  result: FoodSoupBisque
+  time: 10
+  group: Soup
+  reagents:
+    Water: 10
+  solids:
+    FoodBowlBig: 1
+    FoodTomato: 1
+    FoodMushroom: 1
+    FoodMeatFish: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMeatballSoup
+  name: рецепт супа с фрикадельками
+  result: FoodSoupMeatball
+  time: 10
+  group: Soup
+  reagents:
+    Water: 10
+  solids:
+    FoodBowlBig: 1
+    FoodMeatMeatball: 1
+    FoodCarrot: 1
+    FoodPotato: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeNettleSoup
+  name: рецепт супа из крапивы
+  result: FoodSoupNettle
+  time: 10
+  group: Soup
+  reagents:
+    Water: 10
+    Egg: 6
+  solids:
+    FoodBowlBig: 1
+    Nettle: 1
+    FoodPotato: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeEyeballSoup
+  name: Рецепт супа из глазных яблок
+  result: FoodSoupEyeball
+  time: 10
+  group: Soup
+  reagents:
+    Water: 10
+  solids:
+    FoodBowlBig: 1
+    OrganHumanEyes: 1
+    FoodCarrot: 1
+    FoodPotato: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeAmanitaJelly
+  name: рецепт желе из мухомора
+  result: FoodJellyAmanita
+  time: 10
+  group: Savory
+  reagents:
+    Water: 5
+    Vodka: 5
+  solids:
+    FoodFlyAmanita: 3
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeOnionSoup
+  name: рецепт лукового супа
+  result: FoodSoupOnion
+  time: 10
+  group: Soup
+  reagents:
+    Water: 10
+  solids:
+    FoodBowlBig: 1
+    FoodOnionSlice: 5
+    FoodCheeseSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMushroomSoup
+  name: рецепт грибного супа
+  result: FoodSoupMushroom
+  time: 10
+  group: Soup
+  reagents:
+    Water: 5
+    Milk: 5
+  solids:
+    FoodBowlBig: 1
+    FoodMushroom: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeStewSoup
+  name: рецепт тушеного мяса
+  result: FoodSoupStew
+  time: 10
+  group: Soup
+  reagents:
+    Water: 10
+  solids:
+    FoodBowlBig: 1
+    FoodMeatCutlet: 3
+    FoodTomato: 1
+    FoodPotato: 1
+    FoodCarrot: 1
+    FoodEggplant: 1
+    FoodMushroom: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTomatoSoup
+  name: рецепт томатного супа
+  result: FoodSoupTomato
+  time: 10
+  group: Soup
+  reagents:
+    Water: 10
+  solids:
+    FoodBowlBig: 1
+    FoodTomato: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTomatoBloodSoup
+  name: Рецепт томатного супа с кровью
+  result: FoodSoupTomatoBlood
+  time: 10
+  group: Soup
+  reagents:
+    Blood: 10
+  solids:
+    FoodBowlBig: 1
+    FoodBloodTomato: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeWingFangChuSoup
+  name: рецепт крыльев фан чу
+  result: FoodSoupWingFangChu
+  time: 10
+  group: Soup
+  reagents:
+    Soysauce: 5
+  solids:
+    FoodBowlBig: 1
+    FoodMeatXenoCutlet: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeWingFangChuSoupSpider
+  name: рецепт крыльев фан чу
+  result: FoodSoupWingFangChu
+  time: 10
+  group: Soup
+  reagents:
+    Soysauce: 5
+  solids:
+    FoodBowlBig: 1
+    FoodMeatSpider: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeVegetableSoup
+  name: рецепт овощного супа
+  result: FoodSoupVegetable
+  time: 10
+  group: Soup
+  reagents:
+    Water: 5
+  solids:
+    FoodBowlBig: 1
+    FoodCorn: 1
+    FoodCarrot: 1
+    FoodPotato: 1
+    FoodEggplant: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeClownTearsSoup
+  name: Рецепт супа из слез клоуна
+  result: FoodSoupClown
+  time: 10
+  group: Soup
+  reagents:
+    Water: 10
+  solids:
+    FoodBowlBig: 1
+    FoodBanana: 1
+    ShardGlass: 1
+    #idk probably replace shard with someting bananium when #14663 merged
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMonkeysDelightSoup
+  name: рецепт радости обезьян
+  result: FoodSoupMonkey
+  time: 10
+  group: Soup
+  reagents:
+    Flour: 5
+    TableSalt: 1
+    Blackpepper: 1
+  solids:
+    FoodBowlBig: 1
+    FoodBanana: 1
+    MonkeyCube: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBungoSoup
+  name: рецепт супа бунго
+  result: FoodSoupBungo
+  time: 10
+  group: Soup
+  reagents:
+    Water: 5
+    Everyspice: 5 # Frontier
+  solids:
+    FoodBowlBig: 1
+    FoodBungo: 2
+    FoodChiliPepper: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBoiledSnail
+  name: рецепт вареной улитки
+  result: FoodMeatSnailCooked
+  time: 5
+  group: Savory
+  reagents:
+    Water: 10
+  solids:
+    FoodMeatSnail: 1
+  recipeType: # Frontier
+  - Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeEscargotSoup
+  name: рецепт улитки
+  result: FoodSoupEscargot
+  time: 10
+  group: Soup
+  reagents:
+    Water: 5
+  solids:
+    FoodBowlBig: 1
+    FoodOnionSlice: 1
+    FoodButter: 1
+    FoodMeatSnailCooked: 1
+  recipeType: Oven # Frontier
+
+#Pies
+
+- type: microwaveMealRecipe
+  id: RecipeAmanitaPie
+  name: рецепт пирога мухомор
+  result: FoodPieAmanita
+  time: 15
+  group: Pie
+  solids:
+    FoodDoughPie: 1
+    FoodFlyAmanita: 1
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeApplePie
+  name: рецепт яблочного пирога
+  result: FoodPieApple
+  time: 15
+  group: Pie
+  solids:
+    FoodDoughPie: 1
+    FoodApple: 3
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBaklava
+  name: рецепт пахлавы
+  result: FoodPieBaklava
+  time: 15
+  group: BarsAndCookies
+  solids:
+    FoodDoughPie: 1
+    FoodSnackPistachios: 1 #i'd rather use a botany crop but we don't have nuts yet
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBananaCreamPie
+  name: рецепт пирога с банановым кремом
+  result: FoodPieBananaCream
+  time: 15
+  group: Pie
+  solids:
+    FoodDoughPie: 1
+    FoodBanana: 3
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBerryClafoutis
+  name: Рецепт ягодного клафути
+  result: FoodPieClafoutis
+  time: 15
+  group: Pie
+  solids:
+    FoodDoughPie: 1
+    FoodBerries: 3
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCherryPie
+  name: рецепт вишневого пирога
+  result: FoodPieCherry
+  time: 15
+  group: Pie
+  solids:
+    FoodDoughPie: 1
+    FoodCherry: 5
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeFrostyPie
+  name: рецепт морозного пирога
+  result: FoodPieFrosty
+  time: 15
+  group: Pie
+  solids:
+    FoodDoughPie: 1
+    FoodChillyPepper: 3
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMeatPie
+  name: рецепт мясного пирога
+  result: FoodPieMeat
+  time: 15
+  group: Pie
+  solids:
+    FoodDoughPie: 1
+    FoodMeat: 3
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipePumpkinPie
+  name: рецепт тыквенного пирога
+  result: FoodPiePumpkin
+  time: 15
+  group: Pie
+  solids:
+    FoodDoughPie: 1
+    FoodPumpkin: 1
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+#- type: microwaveMealRecipe
+#  id: RecipePlumpPie
+#  name: plump pie recipe
+#  result: FoodPiePlump
+#  time: 15
+#  solids:
+#    FoodDoughPie: 1
+#    FoodPlumpHelmet: 3 #a big part of me wants to veto this because the item description is a dick joke but i'll write the placeholder anyway
+#    FoodPlateTin: 1
+#  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeXenoPie
+  name: рецепт пирога ксено
+  result: FoodPieXeno
+  time: 15
+  group: Pie
+  solids:
+    FoodDoughPie: 1
+    FoodMeatXeno: 3
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+#Tarts
+
+- type: microwaveMealRecipe
+  id: RecipeCocoTart
+  name: Рецепт шоколадного пирога с лавой
+  result: FoodTartCoco
+  time: 15
+  group: Pie
+  reagents:
+    Sugar: 5
+    Milk: 5
+  solids:
+    FoodDoughPie: 1
+    FoodSnackChocolateBar: 3
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeGappleTart
+  name: Рецепт тарта со штрейзелем из золотых яблок
+  result: FoodTartGapple
+  time: 15
+  group: Pie
+  reagents:
+    Gold: 10
+    Sugar: 5
+    Milk: 5
+  solids:
+    FoodDoughPie: 1
+    FoodApple: 2 #in absence of the real gapple i'm substituting one apple with 10u gold (one ingot)
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeGrapeTart
+  name: рецепт виноградного тарта
+  result: FoodTartGrape
+  time: 15
+  group: Pie
+  reagents:
+    Sugar: 5
+    Milk: 5
+  solids:
+    FoodDoughPie: 1
+    FoodGrape: 3
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMimeTart
+  name: рецепт тарта из мима
+  result: FoodTartMime
+  time: 15
+  group: Pie
+  reagents:
+    Sugar: 5
+    Milk: 5
+  solids:
+    FoodDoughPie: 1
+    FoodMimana: 3
+    FoodPlateTin: 1
+  recipeType: Oven # Frontier
+
+#Other
+
+- type: microwaveMealRecipe
+  id: RecipeCubanCarp
+  name: Рецепт кубинского карпа
+  result: FoodMealCubancarp
+  time: 15
+  group: Savory
+  solids:
+    FoodDough: 1
+    FoodCheeseSlice: 2
+    FoodChiliPepper: 1
+    FoodMeatFish: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeSashimi
+  name: рецепт сашими
+  result: FoodMealSashimi
+  time: 15
+  group: Savory
+  reagents:
+    TableSalt: 1
+  solids:
+    FoodMeatFish: 2
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMisoColaSoup
+  name: Рецепт солено-сладкого супа мисокола
+  result: DisgustingSweptSoup
+  time: 15
+  group: Savory
+  reagents:
+    Cola: 5
+  solids:
+    FoodSoupMiso: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeLoadedBakedPotato
+  name: рецепт запеченного картофеля с начинкой
+  result: FoodMealPotatoLoaded
+  time: 15
+  group: Savory
+  solids:
+    FoodPotato: 1
+    FoodCheeseSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeFries
+  name: рецепт космического картофеля фри
+  result: FoodMealFries
+  time: 15
+  group: Savory
+  reagents:
+    TableSalt: 5
+  solids:
+    FoodPotato: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCheesyFries
+  name: рецепт сырного картофеля фри
+  result: FoodMealFriesCheesy
+  time: 15
+  group: Savory
+  reagents:
+    TableSalt: 5
+  solids:
+    FoodPotato: 1
+    FoodCheeseSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCarrotFries
+  name: рецепт картошки фри с морковью
+  result: FoodMealFriesCarrot
+  time: 15
+  group: Savory
+  reagents:
+    TableSalt: 5
+  solids:
+    FoodCarrot: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeNachos
+  name: рецепт начос
+  result: FoodMealNachos
+  time: 10
+  group: Savory
+  reagents:
+    TableSalt: 1
+  solids:
+    FoodDoughTortillaFlat: 1
+    FoodPlateSmall: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeNachosCheesy
+  name: рецепт сырного начос
+  result: FoodMealNachosCheesy
+  time: 10
+  group: Savory
+  reagents:
+    TableSalt: 1
+  solids:
+    FoodCheeseSlice: 1
+    FoodDoughTortillaFlat: 1
+    FoodPlateSmall: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeNachosCuban
+  name: рецепт кубинских начос
+  result: FoodMealNachosCuban
+  time: 10
+  group: Savory
+  reagents:
+    Ketchup: 5
+  solids:
+    FoodChiliPepper: 1
+    FoodDoughTortillaFlat: 1
+    FoodPlateSmall: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipePopcorn
+  name: рецепт попкорна
+  result: FoodSnackPopcorn
+  time: 20
+  group: Savory
+  solids:
+    FoodCorn: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+  - Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipePancake
+  name: рецепт блинов
+  result: FoodBakedPancake
+  time: 5
+  group: Breakfast
+  reagents:
+    Flour: 5
+    Milk: 5
+    Egg: 6
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBlueberryPancake
+  name: рецепт блинов с черникой
+  result: FoodBakedPancakeBb
+  time: 5
+  group: Breakfast
+  reagents:
+    Flour: 5
+    Milk: 5
+    Egg: 6
+  solids:
+    FoodBerries: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeWaffles
+  name: рецепт вафель
+  result: FoodBakedWaffle
+  time: 10
+  group: Breakfast
+  reagents:
+    Flour: 5
+    Milk: 5
+    Egg: 6
+    SodaWater: 5
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeWaffleSoy
+  name: рецепт соевых вафель
+  result: FoodBakedWaffleSoy
+  time: 10
+  group: Breakfast
+  reagents:
+    Flour: 5
+    MilkSoy: 5
+    Egg: 6
+    SodaWater: 5
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCookie
+  name: рецепт печенья
+  result: FoodBakedCookie
+  resultCount: 3 # Frontier
+  time: 10 # Frontier - 5<10
+  group: BarsAndCookies
+  reagents:
+    Flour: 5
+    Sugar: 5
+  solids:
+    FoodButterSlice: 1
+    FoodSnackChocolateBar: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeSugarCookie
+  name: рецепт сахарного печенья
+  result: FoodBakedCookieSugar
+  resultCount: 2 # Frontier
+  time: 10 # Frontier - 5<10
+  group: BarsAndCookies
+  reagents:
+    Flour: 5
+    Sugar: 10
+  solids:
+    FoodButterSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeRaisinCookie
+  name: рецепт печенья с изюмом
+  result: FoodBakedCookieRaisin
+  resultCount: 2 # Frontier
+  time: 10 # Frontier - 5<10
+  group: BarsAndCookies
+  reagents:
+    Flour: 5
+    Sugar: 5
+    Raisins: 10 # Frontier
+  # solids: # Frontier
+    # FoodSnackRaisins: 1 # Frontier
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCookieOatmeal
+  name: рецепт овсяного печенья
+  result: FoodBakedCookieOatmeal
+  resultCount: 2 # Frontier
+  time: 10 # Frontier - 5<10
+  group: BarsAndCookies
+  reagents:
+    Oats: 5
+    Sugar: 5
+  solids:
+    FoodButterSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeChocolateChipPancake
+  name: рецепт блинов с шоколадной крошкой
+  result: FoodBakedPancakeCc
+  time: 5
+  group: BarsAndCookies
+  reagents:
+    Flour: 5
+    Milk: 5
+    Egg: 6
+  solids:
+    FoodSnackChocolateBar: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeAppleCake
+  name: рецепт яблочного пирога
+  result: FoodCakeApple
+  time: 5
+  group: Cake
+  solids:
+    FoodCakePlain: 1
+    FoodApple: 3
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCarrotCake
+  name: рецепт морковного пирога
+  result: FoodCakeCarrot
+  time: 5
+  group: Cake
+  solids:
+    FoodCakePlain: 1
+    FoodCarrot: 3
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeLemonCake
+  name: рецепт лимонного пирога
+  result: FoodCakeLemon
+  time: 5
+  group: Cake
+  solids:
+    FoodCakePlain: 1
+    FoodLemon: 3
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeLemoonCake
+  name: рецепт лимонного пирога
+  result: FoodCakeLemoon
+  time: 5
+  group: Cake
+  solids:
+    FoodCakePlain: 1
+    FoodLemoon: 2
+    FoodBerries: 1 #dark colouring
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeOrangeCake
+  name: рецепт апельсинового пирога
+  result: FoodCakeOrange
+  time: 5
+  group: Cake
+  solids:
+    FoodCakePlain: 1
+    FoodOrange: 3
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBlueberryCake
+  name: рецепт черничного пирога
+  result: FoodCakeBlueberry
+  time: 5
+  group: Cake
+  solids:
+    FoodCakePlain: 1
+    FoodBerries: 3
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeLimeCake
+  name: рецепт лаймового пирога
+  result: FoodCakeLime
+  time: 5
+  group: Cake
+  solids:
+    FoodCakePlain: 1
+    FoodLime: 3
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCheeseCake
+  name: рецепт сырного пирога
+  result: FoodCakeCheese
+  time: 5
+  group: Cake
+  reagents:
+    Cream: 10
+  solids:
+    FoodCakePlain: 1
+    FoodCheeseSlice: 3
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipePumpkinCake
+  name: рецепт тыквенного пирога
+  result: FoodCakePumpkin
+  time: 5
+  group: Cake
+  reagents: # Frontier
+    Everyspice: 5 # Frontier
+  solids:
+    FoodCakePlain: 1
+    FoodPumpkin: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeClownCake
+  name: рецепт торта клоуна
+  result: FoodCakeClown
+  time: 5
+  group: Cake
+  solids:
+    ClothingMaskClown: 1
+    FoodCakePlain: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCake
+  name: рецепт торта
+  result: FoodCakePlain
+  time: 15
+  group: Cake
+  solids:
+    FoodCakeBatter: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBirthdayCake
+  name: рецепт торта на день рождения
+  result: FoodCakeBirthday
+  time: 5
+  group: Cake
+  reagents:
+    Cream: 5
+  solids:
+    FoodCakePlain: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeChocolateCake
+  name: рецепт шоколадного торта
+  result: FoodCakeChocolate
+  time: 5
+  group: Cake
+  solids:
+    FoodCakePlain: 1
+    FoodSnackChocolateBar: 2
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBrainCake
+  name: рецепт торта «мозг»
+  result: FoodCakeBrain
+  time: 15
+  group: Cake
+  solids:
+    FoodCakePlain: 1
+    OrganHumanBrain: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeSlimeCake
+  name: рецепт торта слайм
+  result: FoodCakeSlime
+  time: 5
+  group: Cake
+  reagents:
+    Slime: 15
+  solids:
+    FoodCakePlain: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCatCake
+  name: рецепт торта с котом
+  result: MobCatCake
+  time: 15
+  group: Cake
+  reagents:
+    Milk: 15
+    Raisins: 10 # Frontier
+    Cognizine: 5
+  solids:
+    FoodCakePlain: 1
+    # FoodSnackRaisins: 1 # Frontier
+    OrganAnimalHeart: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBerryDelight
+  name: рецепт ягодного наслаждения
+  result: FoodCakeBerryDelight
+  time: 5
+  group: Cake
+  solids:
+    FoodCakeBlueberry: 1
+    FoodBerries: 2
+  reagents:
+    Milk: 10
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBreadDog
+  name: рецепт хлеба для собак
+  result: MobBreadDog
+  time: 15
+  group: Breads
+  reagents:
+    Cognizine: 5
+  solids:
+    FoodBreadSausage: 1
+    OrganAnimalHeart: 1
+    FoodSpaceshroomCooked: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeDumplings
+  name: рецепт пельменей
+  result: FoodBakedDumplings
+  time: 15
+  group: Savory
+  reagents:
+    Water: 10
+    UncookedAnimalProteins: 6
+  solids:
+    FoodDoughSlice: 3
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBrownies
+  name: рецепт брауни
+  result: FoodBakedBrownieBatch
+  time: 25
+  group: BarsAndCookies
+  reagents:
+    Flour: 15
+    Sugar: 30
+    Egg: 18
+  solids:
+    FoodButter: 2
+    FoodSnackChocolateBar: 2
+  recipeType: Oven # Frontier
+
+#Donks i guess
+- type: microwaveMealRecipe
+  id: RecipeWarmDonkpocket
+  name: рецепт теплого донка в кармане
+  result: FoodDonkpocketWarm
+  time: 5
+  group: Savory
+  solids:
+    FoodDonkpocket: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeWarmDankpocket
+  name: рецепт теплого сырого кармана
+  result: FoodDonkpocketDankWarm
+  time: 5
+  group: Savory
+  solids:
+    FoodDonkpocketDank: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeWarmDonkpocketSpicy
+  name: рецепт теплого пряного пончика
+  result: FoodDonkpocketSpicyWarm
+  time: 5
+  group: Savory
+  solids:
+    FoodDonkpocketSpicy: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeWarmDonkpocketTeriyaki
+  name: Рецепт теплого карманного терияки
+  result: FoodDonkpocketTeriyakiWarm
+  time: 5
+  group: Savory
+  solids:
+    FoodDonkpocketTeriyaki: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeWarmDonkpocketPizza
+  name: Рецепт теплой пиццы в кармане
+  result: FoodDonkpocketPizzaWarm
+  time: 5
+  group: Savory
+  solids:
+    FoodDonkpocketPizza: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeDonkpocketHonk
+  name: Рецепт теплого гудок-кармана
+  result: FoodDonkpocketHonkWarm
+  time: 5
+  group: Savory
+  solids:
+    FoodDonkpocketHonk: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeDonkpocketBerry
+  name: Рецепт теплого ягодного кармана
+  result: FoodDonkpocketBerryWarm
+  time: 5
+  group: Savory
+  solids:
+    FoodDonkpocketBerry: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeDonkpocketStonk
+  name: рецепт теплого кармана
+  result: FoodDonkpocketStonkWarm
+  time: 5
+  group: Savory
+  solids:
+    FoodDonkpocketStonk: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeDonkpocketCarp
+  name: рецепт теплого карпа
+  result: FoodDonkpocketCarpWarm
+  time: 5
+  group: Savory
+  solids:
+    FoodDonkpocketCarp: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeDonkpocketMoth
+  name: рецепт теплого кармана от моли
+  result: FoodDonkpocketMothWarm
+  time: 5
+  solids:
+    FoodDonkpocketMoth: 1
+  recipeType: Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeHotChili
+  name: рецепт острого перца чили
+  result: FoodSoupChiliHot
+  time: 20
+  group: Soup
+  solids:
+    FoodBowlBig: 1
+    FoodChiliPepper: 1
+    FoodMeatCutlet: 1
+    FoodOnionSlice: 1
+    FoodTomato: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeColdChili
+  name: рецепт холодного перца чили
+  result: FoodSoupChiliCold
+  time: 5
+  group: Soup
+  reagents:
+    Nitrogen: 5
+  solids:
+    FoodSoupChiliHot: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeClownTears
+  name: рецепт слез клоуна
+  result: FoodSoupClown
+  time: 15
+  group: Soup
+  solids:
+    FoodBowlBig: 1
+    FoodOnionSlice: 1
+    FoodTomato: 1
+    BikeHorn: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeChiliClown
+  name: рецепт чили кон карнавал
+  result: FoodSoupChiliClown
+  time: 30
+  group: Soup
+  solids:
+    FoodBowlBig: 1
+    FoodChiliPepper: 1
+    FoodMeatCutlet: 1
+    FoodOnionSlice: 1
+    FoodTomato: 1
+    ClothingShoesClown: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeQueso
+  name: рецепт кесо
+  result: FoodMealQueso
+  time: 15
+  group: Soup
+  #todo Add blackpepper
+  #reagents:
+    #blackpepper: 5
+  solids:
+    FoodChiliPepper: 1
+    FoodCheeseSlice: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeRibs
+  name: Рецепт ребрышек барбекю
+  result: FoodMealRibs
+  time: 15
+  group: Savory
+  reagents:
+    BbqSauce: 5
+  solids:
+    FoodMeat: 2
+    FoodKebabSkewer: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeEnchiladas
+  name: рецепт энчиладас
+  result: FoodMealEnchiladas
+  time: 20
+  group: Savory
+  solids:
+    FoodChiliPepper: 2
+    FoodMeatCutlet: 1
+    FoodCorn: 1
+  recipeType: Oven # Frontier
+
+# SALADS: These should be moved out of the microwave as soon as possible
+- type: microwaveMealRecipe
+  id: RecipeHerbSalad
+  name: рецепт салата с травами
+  result: FoodSaladHerb
+  time: 5
+  group: Salad
+  solids:
+    FoodBowlBig: 1
+    FoodAmbrosiaVulgaris: 3
+    FoodApple: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeValidSalad
+  name: правильный рецепт салата
+  result: FoodSaladValid
+  time: 5
+  group: Salad
+  solids:
+    FoodBowlBig: 1
+    FoodAmbrosiaVulgaris: 3
+    FoodPotato: 1
+    FoodMeatMeatball: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeColeslaw
+  name: рецепт салата из капусты
+  result: FoodSaladColeslaw
+  time: 5
+  group: Salad
+  reagents:
+    Vinaigrette: 5
+  solids:
+    FoodBowlBig: 1
+    FoodOnionRed: 1
+    FoodCabbage: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCaesarSalad
+  name: рецепт салата цезарь
+  result: FoodSaladCaesar
+  time: 5
+  group: Salad
+  reagents:
+    OilOlive: 5
+  solids:
+    FoodBowlBig: 1
+    FoodOnionRedSlice: 1
+    FoodBreadPlainSlice: 1
+    FoodCheeseSlice: 1
+    FoodCabbage: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCitrusSalad
+  name: рецепт цитрусового салата
+  result: FoodSaladCitrus
+  time: 5
+  group: Salad
+  solids:
+    FoodBowlBig: 1
+    FoodOrange: 1
+    FoodLemon: 1
+    FoodLime: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeKimchiSalad
+  name: рецепт салата кимчи
+  result: FoodSaladKimchi
+  time: 5
+  group: Salad
+  reagents:
+    Vinegar: 5
+  solids:
+    FoodBowlBig: 1
+    FoodCarrot: 1
+    FoodCabbage: 1
+    FoodGarlic: 1
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeFruitSalad
+  name: рецепт фруктового салата
+  result: FoodSaladFruit
+  time: 5
+  group: Salad
+  solids:
+    FoodBowlBig: 1
+    FoodOrange: 1
+    FoodApple: 1
+    FoodGrape: 1
+    FoodWatermelonSlice: 2
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeJungleSalad
+  name: рецепт салата джунгли
+  result: FoodSaladJungle
+  time: 5
+  group: Salad
+  solids:
+    FoodBowlBig: 1
+    FoodBanana: 1
+    FoodApple: 1
+    FoodGrape: 1
+    FoodWatermelonSlice: 2
+  recipeType: Assembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeWatermelonFruitBowlSalad
+  name: Рецепт фруктовой тарелки из арбуза
+  result: FoodSaladWatermelonFruitBowl
+  time: 5
+  group: Salad
+  solids:
+    FoodWatermelon: 1
+    FoodApple: 1
+    FoodBanana: 1
+    FoodLemon: 1
+    FoodOrange: 1
+    FoodAmbrosiaVulgaris: 1
+  recipeType: Assembler # Frontier
+
+# Muffins
+
+- type: microwaveMealRecipe
+  id: RecipeMuffin
+  name: рецепт маффинов
+  result: FoodBakedMuffin
+  time: 15
+  group: Dessert
+  solids:
+    FoodPlateMuffinTin: 1
+    FoodDoughSlice: 1
+  reagents:
+    Sugar: 10
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMuffinChocolate
+  name: рецепт шоколадных маффинов
+  result: FoodBakedMuffinChocolate
+  time: 15
+  group: Dessert
+  solids:
+    FoodPlateMuffinTin: 1
+    FoodDoughSlice: 1
+    FoodSnackChocolateBar: 1
+  reagents:
+    Sugar: 10
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMuffinBerry
+  name: рецепт ягодных маффинов
+  result: FoodBakedMuffinBerry
+  time: 15
+  group: Dessert
+  solids:
+    FoodPlateMuffinTin: 1
+    FoodDoughSlice: 1
+    FoodBerries: 1
+  reagents:
+    Sugar: 10
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMuffinBanana
+  name: рецепт банановых маффинов
+  result: FoodBakedMuffinBanana
+  time: 15
+  group: Dessert
+  solids:
+    FoodPlateMuffinTin: 1
+    FoodDoughSlice: 1
+    FoodBanana: 1
+  reagents:
+    Sugar: 10
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMuffinCherry
+  name: рецепт вишневых маффинов
+  result: FoodBakedMuffinCherry
+  time: 15
+  group: Dessert
+  solids:
+    FoodPlateMuffinTin: 1
+    FoodDoughSlice: 1
+    FoodCherry: 3
+  reagents:
+    Sugar: 10
+  recipeType: Oven # Frontier
+
+# NOT ACTUAL FOOD
+
+- type: microwaveMealRecipe
+  id: RecipeDriedTeaLeaves
+  name: Рецепт сушеных чайных листьев
+  result: LeavesTeaDried
+  time: 10
+  solids:
+    LeavesTea: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+  - Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeDriedTobacco
+  name: Рецепт сушеных табачных листьев
+  result: LeavesTobaccoDried
+  time: 10
+  group: Medicinal
+  solids:
+    LeavesTobacco: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+  - Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeDriedCannabis
+  name: Рецепт сушеных листьев конопли
+  result: LeavesCannabisDried
+  time: 10
+  group: Medicinal
+  solids:
+    LeavesCannabis: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+  - Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeDriedCannabisRainbow
+  name: Рецепт сушеных радужных листьев конопли
+  result: LeavesCannabisRainbowDried
+  time: 10
+  group: Medicinal
+  solids:
+    LeavesCannabisRainbow: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+  - Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTrashBakedBananaPeel
+  name: рецепт запеченной банановой кожуры
+  result: TrashBakedBananaPeel
+  time: 5
+  solids:
+    TrashBananaPeel: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+  - Microwave # Frontier
+
+# Suppermatter
+- type: microwaveMealRecipe
+  id: RecipeSuppermatter
+  name: рецепт суперматерии
+  result: FoodCakeSuppermatter
+  time: 30
+  solids:
+    FoodCakeBatter: 2
+  reagents:
+    Sugar: 30
+    Nitrogen: 10
+    Plasma: 10
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeFoodBakedChevreChaud
+  name: рецепт шевр шо
+  result: FoodBakedChevreChaud
+  time: 5
+  group: Savory
+  solids:
+    FoodChevreSlice: 1
+    FoodBreadBaguetteSlice: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+  - Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCookedSpaceshroom
+  name: рецепт приготовления космических грибов
+  result: FoodSpaceshroomCooked
+  time: 5
+  group: Moth
+  solids:
+    FoodSpaceshroom: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+  - Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCannabisButter
+  name: рецепт масла каннабиса
+  result: FoodCannabisButter
+  time: 15
+  solids:
+    FoodButter: 1
+    LeavesCannabis: 6
+  recipeType: # Frontier
+  - Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCannabisBrownies
+  name: рецепт брауни с каннабисом
+  result: FoodBakedCannabisBrownieBatch
+  time: 25
+  group: BarsAndCookies
+  reagents:
+    Flour: 15
+    Sugar: 30
+    Egg: 18
+  solids:
+    FoodCannabisButter: 2
+    FoodSnackChocolateBar: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCornInButter
+  name: рецепт кукурузы в сливочном масле
+  result: FoodMealCornInButter
+  time: 10
+  group: Savory
+  solids:
+    FoodCorn: 1
+    FoodPlate: 1
+    FoodButter: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+  - Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipePeaSoup
+  name: рецепт горохового супа
+  result: FoodSoupPea
+  time: 10
+  group: Soup
+  solids:
+    FoodPeaPod: 2
+    FoodBowlBig: 1
+  reagents:
+    Water: 10
+  recipeType: # Frontier
+  - Oven # Frontier
+  - Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTacoShell
+  name: рецепт оболочки тако
+  result: FoodTacoShell
+  time: 5
+  group: Breads
+  solids:
+    FoodDoughTortillaFlat: 1 # one third of a standard bread dough recipe
+  recipeType: # Frontier
+  - Oven # Frontier
+  - Microwave # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTacoBeef
+  name: рецепт тако с говядиной
+  result: FoodTacoBeef
+  time: 10
+  group: Savory
+  solids:
+    FoodTacoShell: 1
+    FoodMeatCutlet: 1
+    FoodCheeseSlice: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTacoChicken
+  name: рецепт тако с курицей
+  result: FoodTacoChicken
+  time: 10
+  group: Savory
+  solids:
+    FoodTacoShell: 1
+    FoodMeatChickenCutlet: 1
+    FoodCheeseSlice: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTacoFish
+  name: рецепт тако с рыбой
+  result: FoodTacoFish
+  time: 10
+  group: Savory
+  solids:
+    FoodTacoShell: 1
+    FoodMeatFish: 1
+    FoodOnionSlice: 2
+    FoodTomato: 1
+    FoodCabbage: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTacoRat
+  name: рецепт крысиного тако
+  result: FoodTacoRat
+  time: 10
+  group: Savory
+  solids:
+    FoodTacoShell: 1
+    FoodCheeseSlice: 1
+    FoodMeatRat: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTacoBeefSupreme
+  name: Превосходный рецепт тако с говядиной
+  result: FoodTacoBeefSupreme
+  time: 10
+  group: Savory
+  solids:
+    FoodTacoShell: 1
+    FoodCheeseSlice: 1
+    FoodMeatCutlet: 1
+    FoodTomato: 1
+    FoodCabbage: 1
+    FoodOnionSlice: 2
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTacoChickenSupreme
+  name: Превосходный рецепт тако с говядиной
+  result: FoodTacoChickenSupreme
+  time: 10
+  group: Savory
+  solids:
+    FoodTacoShell: 1
+    FoodCheeseSlice: 1
+    FoodMeatChickenCutlet: 1
+    FoodTomato: 1
+    FoodCabbage: 1
+    FoodOnionSlice: 2
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeTacoDragon
+  name: рецепт Драко
+  result: FoodTacoDragon
+  time: 10
+  group: Savory
+  solids:
+    FoodTacoShell: 1
+    FoodMeatDragonCutlet: 2
+    FoodChiliPepper: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCroissant
+  name: рецепт круассана
+  result: FoodBakedCroissant
+  time: 5
+  group: Dessert
+  solids:
+    FoodCroissantRaw: 1
+    FoodButterSlice: 1
+  recipeType: # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCroissantCotton
+  name: рецепт хлопкового круассана
+  result: FoodBakedCroissantCotton
+  time: 5
+  group: Moth
+  solids:
+    FoodCroissantRawCotton: 1
+    FoodButterSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeThrowingCroissant
+  name: рецепт круассанов
+  result: WeaponCroissant
+  secretRecipe: true
+  time: 5
+  group: Secret
+  solids:
+    FoodCroissantRaw: 1
+    FoodButterSlice: 1
+    ShardGlass: 1
+  recipeType: Oven # Frontier
+
+
+- type: microwaveMealRecipe
+  id: RecipeInertAnomalyMeat
+  name: рецепт аномалии инертного мяса
+  result: FoodMeatAnomaly
+  time: 5
+  group: Savory
+  solids:
+    AnomalyCoreFleshInert: 1
+  recipeType: # Frontier
+  - Microwave # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeAnomalyMeat
+  name: рецепт мясной аномалии
+  result: FoodMeatAnomaly
+  time: 5
+  group: Savory
+  solids:
+    AnomalyCoreFlesh: 1
+  recipeType: # Frontier
+  - Microwave # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeAnomalyMeatCooked
+  name: рецепт приготовленной мясной аномалии
+  result: FoodMeatAnomalyCooked
+  time: 5
+  group: Savory
+  solids:
+    FoodMeatAnomaly: 1
+  recipeType: # Frontier
+  - Microwave # Frontier
+  - Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeGrilledCheeseSandwich
+  name: рецепт сэндвича с сыром на гриле
+  result: FoodBakedGrilledCheeseSandwich
+  time: 10
+  solids:
+    FoodBreadPlainSlice: 2
+    FoodCheeseSlice: 1
+    FoodButterSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeGrilledCheeseSandwichCotton
+  name: Рецепт сэндвича с сыром и хлопком на гриле
+  result: FoodBakedGrilledCheeseSandwichCotton
+  time: 10
+  solids:
+    FoodBreadCottonSlice: 2
+    FoodCheeseSlice: 1
+    FoodButterSlice: 1
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBreakfastAmerican
+  name: Рецепт полного американского завтрака
+  result: FoodBreakfastAmerican
+  time: 30
+  group: Savory
+  reagents:
+    Egg: 12
+  solids:
+    FoodMeatBacon: 2
+    FoodPotato: 1
+    FoodBakedPancake: 2
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeBreakfastEnglish
+  name: Рецепт полного английского завтрака
+  result: FoodBreakfastEnglish
+  time: 30
+  group: Savory
+  reagents:
+    Egg: 12
+  solids:
+    FoodMeatBacon: 1
+    FoodMeat: 1
+    FoodTomato: 1
+    FoodSoybeans: 2 # replace these with green beans once those become a thing
+  recipeType: Oven # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeMoproach # TODO: Move this to be an actual surgery instead, once surgery gets implemented.
+  name: рецепт мопрака
+  result: MobMoproach
+  time: 30
+  group: Other
+  reagents:
+    SpaceCleaner: 15
+  solids:
+    MobMothroach: 1
+    OrganAnimalHeart: 1
+    MoproachShoes: 1
+  recipeType: MedicalAssembler # Frontier
+
+- type: microwaveMealRecipe
+  id: RecipeCottonCake
+  name: рецепт ватного пирога
+  result: FoodCakeCotton
+  time: 5
+  group: Cake
+  reagents:
+    Fiber: 10
+  solids:
+    FoodCakePlain: 1
+  recipeType: Assembler # Frontier

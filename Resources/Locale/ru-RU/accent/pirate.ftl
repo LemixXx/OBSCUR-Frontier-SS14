@@ -1,0 +1,139 @@
+# Russian localization. Portions adapted from Frontier en-US and community ru-RU translations:
+# Corvax/Syndicate (MIT), Forge Station, Sector Frontier 14, Monolith-DS (AGPL 3.0); see LEGAL.md and ATTRIBUTION.txt.
+
+accent-pirate-prefix-1 = Йо-хо-хо,
+
+accent-pirate-prefix-2 = Тысяча чертей,
+
+accent-pirate-prefix-3 = Якорь мне в бухту,
+
+accent-pirate-prefix-4 = Йарррр,
+
+accent-pirate-replaced-1 = мой
+
+accent-pirate-replacement-1 = мойный
+
+accent-pirate-replaced-2 = ты
+
+accent-pirate-replacement-2 = тыч
+
+accent-pirate-replaced-3 = привет
+
+accent-pirate-replacement-3 = ахой
+
+accent-pirate-replaced-4 = да
+
+accent-pirate-replacement-4 = так точно
+
+accent-pirate-replaced-5 = есть
+
+accent-pirate-replacement-5 = есть
+
+accent-pirate-replaced-6 = там
+
+accent-pirate-replacement-6 = там
+
+accent-pirate-replaced-7 = друг
+
+accent-pirate-replacement-7 = дружище
+
+accent-pirate-replaced-8 = чувак
+
+accent-pirate-replacement-8 = салага
+
+accent-pirate-replaced-9 = приятель
+
+accent-pirate-replacement-9 = дружище
+
+accent-pirate-replaced-10 = здравствуй
+
+accent-pirate-replacement-10 = ахой
+
+accent-pirate-replaced-11 = эй
+
+accent-pirate-replacement-11 = эгей
+
+accent-pirate-replaced-12 = деньги
+
+accent-pirate-replacement-12 = дублоны
+
+accent-pirate-replaced-13 = наличка
+
+accent-pirate-replacement-13 = дублоны
+
+accent-pirate-replaced-14 = ящик
+
+accent-pirate-replacement-14 = сундук
+
+accent-pirate-replaced-15 = сокровище
+
+accent-pirate-replacement-15 = клад
+
+accent-pirate-replaced-16 = внимание
+
+accent-pirate-replacement-16 = свистать всех наверх
+
+accent-pirate-replaced-17 = глупый
+
+accent-pirate-replacement-17 = сухопутный
+
+accent-pirate-replaced-18 = еблан
+
+accent-pirate-replacement-18 = сухопутная крыса
+
+accent-pirate-replaced-19 = твой
+
+accent-pirate-replacement-19 = твой
+
+accent-pirate-replaced-20 = песня
+
+accent-pirate-replacement-20 = шанти
+
+accent-pirate-replaced-21 = музыка
+
+accent-pirate-replacement-21 = шанти
+
+accent-pirate-replaced-22 = нет
+
+accent-pirate-replacement-22 = никак нет
+
+accent-pirate-replaced-23 = капитаном
+
+accent-pirate-replacement-23 = кэпом
+
+accent-pirate-replaced-24 = ой
+
+accent-pirate-replacement-24 = тысяча чертей
+
+accent-pirate-replaced-25 = ауч
+
+accent-pirate-replacement-25 = разрази меня гром
+
+accent-pirate-replaced-26 = пассажир
+
+accent-pirate-replacement-26 = сухопутный
+
+accent-pirate-replaced-27 = капитан
+
+accent-pirate-replacement-27 = кэп
+
+accent-pirate-replaced-28 = пистолет
+
+accent-pirate-replacement-28 = пистоль
+
+accent-pirate-replaced-29 = ружье
+
+accent-pirate-replacement-29 = мушкет
+
+accent-pirate-replaced-30 = патроны
+
+accent-pirate-replacement-30 = порох
+
+accent-pirate-replaced-31 = оружие
+
+accent-pirate-replacement-31 = мушкеты
+
+accent-pirate-replaced-32 = патрон
+
+accent-pirate-replacement-32 = порох
+

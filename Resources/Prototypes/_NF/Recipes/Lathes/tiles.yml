@@ -1,0 +1,367 @@
+# Base prototypes
+
+- type: latheRecipe
+  abstract: true
+  id: NFBaseFloorTileRecipe
+  categories: [Tiles]
+  applyMaterialDiscount: false
+  completetime: 0.5
+  materials:
+    Steel: 25
+
+- type: latheRecipe
+  abstract: true
+  id: NFBaseFloorTileSilverRecipe
+  categories: [Tiles]
+  parent: NFBaseFloorTileRecipe
+  materials:
+    Silver: 25
+
+- type: latheRecipe
+  abstract: true
+  id: NFBaseFloorTileGoldRecipe
+  categories: [Tiles]
+  parent: NFBaseFloorTileRecipe
+  materials:
+    Gold: 25
+
+- type: latheRecipe
+  abstract: true
+  id: NFBaseFloorTileWoodRecipe
+  categories: [Tiles]
+  parent: NFBaseFloorTileRecipe
+  materials:
+    Wood: 25
+
+- type: latheRecipe
+  abstract: true
+  id: NFBaseFloorTileClothRecipe
+  categories: [Tiles]
+  parent: NFBaseFloorTileRecipe
+  materials:
+    Cloth: 100
+
+- type: latheRecipe
+  abstract: true
+  id: NFBaseFloorTileBioRecipe
+  categories: [Tiles]
+  parent: NFBaseFloorTileRecipe
+  materials:
+    Biomass: 2
+
+# Recipes
+
+- type: latheRecipe
+  id: FloorTileItemMetalDiamond
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemMetalDiamond
+  categories: [Tiles]
+  materials:
+    Steel: 50
+
+- type: latheRecipe
+  id: FloorTileItemFreezer
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemFreezer
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemShowroom
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemShowroom
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemGCircuit
+  parent: NFBaseFloorTileSilverRecipe
+  result: FloorTileItemGCircuit
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemBCircuit
+  parent: NFBaseFloorTileSilverRecipe
+  result: FloorTileItemBCircuit
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemRCircuit
+  parent: NFBaseFloorTileSilverRecipe
+  result: FloorTileItemRCircuit
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemGold
+  parent: NFBaseFloorTileGoldRecipe
+  result: FloorTileItemGold
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemMono
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemMono
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemLino
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemLino
+  categories: [Tiles]
+  materials:
+    Plastic: 25
+
+- type: latheRecipe
+  id: FloorTileItemHydro
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemHydro
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemLime
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemLime
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemShuttleWhite
+  parent: NFBaseFloorTileSilverRecipe
+  result: FloorTileItemShuttleWhite
+  categories: [Tiles]
+
+#- type: latheRecipe
+#  id: FloorTileStackShuttleBlue
+#  parent: NFBaseFloorTileSilverRecipe
+#  result: FloorTileStackShuttleBlue
+
+#- type: latheRecipe
+#  id: FloorTileStackShuttleOrange
+#  parent: NFBaseFloorTileSilverRecipe
+#  result: FloorTileStackShuttleOrange
+
+- type: latheRecipe
+  id: FloorTileItemShuttlePurple
+  parent: NFBaseFloorTileSilverRecipe
+  result: FloorTileItemShuttlePurple
+  categories: [Tiles]
+
+#- type: latheRecipe
+#  id: FloorTileStackShuttleRed
+#  parent: NFBaseFloorTileSilverRecipe
+#  result: FloorTileStackShuttleRed
+
+- type: latheRecipe
+  id: FloorTileItemEighties
+  parent: NFBaseFloorTileClothRecipe
+  result: FloorTileItemEighties
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemArcadeBlue
+  parent: NFBaseFloorTileClothRecipe
+  result: FloorTileItemArcadeBlue
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemArcadeBlue2
+  parent: NFBaseFloorTileClothRecipe
+  result: FloorTileItemArcadeBlue2
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemArcadeRed
+  parent: NFBaseFloorTileClothRecipe
+  result: FloorTileItemArcadeRed
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemBoxing
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemBoxing
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemGym
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemGym
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemBlue
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemBlue
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemMining
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemMining
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemMiningDark
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemMiningDark
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemMiningLight
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemMiningLight
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemBar
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemBar
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemClown
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemClown
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemMime
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemMime
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemKitchen
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemKitchen
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemLaundry
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemLaundry
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemSilver
+  parent: NFBaseFloorTileSilverRecipe
+  result: FloorTileItemSilver
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorCarpetItemSkyBlue
+  parent: NFBaseFloorTileClothRecipe
+  result: FloorCarpetItemSkyBlue
+  categories: [Carpets]
+
+- type: latheRecipe
+  id: FloorTileItemCarpetClown
+  parent: NFBaseFloorTileClothRecipe
+  result: FloorTileItemCarpetClown
+  categories: [Carpets]
+
+- type: latheRecipe
+  id: FloorTileItemCarpetOffice
+  parent: NFBaseFloorTileClothRecipe
+  result: FloorTileItemCarpetOffice
+  categories: [Carpets]
+
+- type: latheRecipe
+  id: FloorTileItemFlesh
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemFlesh
+  categories: [Tiles]
+  materials:
+    Meaterial: 100
+
+- type: latheRecipe
+  id: FloorTileItemGoldMono
+  parent: NFBaseFloorTileGoldRecipe
+  result: FloorTileItemGoldMono
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemSilverMono
+  parent: NFBaseFloorTileSilverRecipe
+  result: FloorTileItemSilverMono
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemGreenMono
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemGreenMono
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemLightBlueMono
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemLightBlueMono
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemLightGreenMono
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemLightGreenMono
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemLightPinkMono
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemLightPinkMono
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemLightYellowMono
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemLightYellowMono
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemOrangeMono
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemOrangeMono
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemSus
+  parent: NFBaseFloorTileClothRecipe
+  result: FloorTileItemSus
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemLightRedMono
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemLightRedMono
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemRedMono
+  parent: NFBaseFloorTileRecipe
+  result: FloorTileItemRedMono
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemCheckerboardWood
+  parent: NFBaseFloorTileWoodRecipe
+  result: FloorTileItemCheckerboardWood
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemLightMosaicWood
+  parent: NFBaseFloorTileWoodRecipe
+  result: FloorTileItemLightMosaicWood
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemFancyWood
+  parent: NFBaseFloorTileWoodRecipe
+  result: FloorTileItemFancyWood
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemVersaillesWood
+  parent: NFBaseFloorTileWoodRecipe
+  result: FloorTileItemVersaillesWood
+  categories: [Tiles]
+
+- type: latheRecipe
+  id: FloorTileItemCheese
+  parent: NFBaseFloorTileBioRecipe
+  result: FloorTileItemCheese
+  categories: [Tiles]

@@ -1,0 +1,31 @@
+<Document>
+  # СЛУЖЕБНЫЙ ШАТТЛ КЛАССА СТРИНГЕР
+  <Box>
+  <GuideEntityEmbed Entity="NFPosterContrabandLvhiSpace" Caption=""/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapStringer" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Маленький
+
+	[color=#a4885c]Рекомендуемый экипаж:[/color] 2+
+
+	[color=#a4885c]Тип генератора энергии:[/color] Уран
+
+	[color=#a4885c]Экспедиции:[/color] Нет
+
+	[color=#a4885c]Консоль IFF:[/color] Нет
+
+  «Небольшой шаттл со студией звукозаписи и комнатой для интервью, оборудованной голопадом для прямых звонков во время выступлений, а также отделом новостей. Производство Langstad-Voigt Heavy Industries».
+
+  # Советы по эксплуатации шаттлов LVHI Stringer:
+  - Оптимальная [bold]Заданная мощность[/bold] (кВт) для генераторного агрегата составляет [color=#a4885c]22 [bold]кВт[/bold][/color]. Если вы добавили дополнительные машины, проверьте шаттл [bold]Бюро БТР[/bold], чтобы отслеживать потребляемую мощность шаттла и соответствующим образом отрегулировать [bold]Заданную мощность[/bold] генератора. Более общую информацию об электросети и других системах жизнеобеспечения см. в статьях справочника [textlink="Power" link="Power"] и [textlink="Preflight Checklist" link="PreflightChecklist"/].
+  - В кабине две кнопки: та, что в желто-черной рамке, управляет жалюзи окон. Кнопка с серой рамкой управляет мини-якорем.
+  <Box>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Shutters"/>
+  <GuideEntityEmbed Entity="ButtonFrameGrey" Caption="Toggle Thrusters and Gyroscope"/>
+  </Box>
+  - Основы [bold]пилотирования шаттла[/bold] см. в [textlink="Piloting" link="Piloting"] и [textlink="Sector Topology" link="SectorTopology"/].
+  - Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или повышать в должности членов экипажа по своему желанию. Для получения дополнительной информации см. [textlink="Hiring" link="Hiring"].
+
+</Document>

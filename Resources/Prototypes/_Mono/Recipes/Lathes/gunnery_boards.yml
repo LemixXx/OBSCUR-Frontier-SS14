@@ -1,0 +1,44 @@
+# Gunnery control server / console circuitboards (Monolith-DS, adapted for Frontier lathe materials)
+
+- type: latheRecipe
+  parent: [ BaseGoldCircuitboardRecipe, BaseMachineRecipeCategory ]
+  id: MachineGCSLowCircuitboard
+  result: MachineGCSLowCircuitboard
+  completetime: 4
+
+- type: latheRecipe
+  parent: [ BaseGoldCircuitboardRecipe, BaseMachineRecipeCategory ]
+  id: MachineGCSMediumCircuitboard
+  result: MachineGCSMediumCircuitboard
+  completetime: 4
+
+- type: latheRecipe
+  parent: [ BaseGoldCircuitboardRecipe, BaseMachineRecipeCategory ]
+  id: MachineGCSHighCircuitboard
+  result: MachineGCSHighCircuitboard
+  completetime: 6
+
+- type: latheRecipe
+  parent: [ BaseGoldCircuitboardRecipe, BaseMachineRecipeCategory ]
+  id: MachineGCSOmegaCircuitboard
+  result: MachineGCSOmegaCircuitboard
+  completetime: 10
+
+- type: latheRecipe
+  parent: [ BaseGoldCircuitboardRecipe, BaseMachineRecipeCategory ]
+  id: MachineGCSStationCircuitboard
+  result: MachineGCSStationCircuitboard
+  completetime: 8
+
+- type: latheRecipe
+  parent: [ BaseGoldCircuitboardRecipe, BaseSecurityComputerRecipeCategory ]
+  id: GunneryControlComputerCircuitboard
+  result: GunneryControlComputerCircuitboard
+  completetime: 6
+
+- type: latheRecipe
+  parent: BaseGoldCircuitboardRecipe
+  id: WeaponTurretM25Circuitboard
+  result: WeaponTurretM25Circuitboard
+  categories:
+  - Machines

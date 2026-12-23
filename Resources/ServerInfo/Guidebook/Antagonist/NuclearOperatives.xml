@@ -1,0 +1,119 @@
+<Document>
+  # Ядерные оперативники
+
+  <Box>
+    [color=#999999][italic]"OPERATIVES STANDBY. YOUR OBJECTIVES ARE SIMPLE.[/italic][/color]
+  </Box>
+  <Box>
+    [color=#999999][italic]DELIVER THE PAYLOAD AND GET OUT BEFORE THE PAYLOAD DETONATES. BEGIN MISSION."[/italic][/color]
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="PosterContrabandEnlistGorlex" Caption=""/>
+  </Box>
+
+  Вас выбрали ядерным оперативником [color=#ff0000]Синдиката[/color]. У вас одна цель: взорвать один из лучших кораблей сектора ядерным взрывным устройством.
+
+  ## Оперативники
+  Ваша команда состоит из нескольких ролей:
+  - [bold]Оперативники[/bold] - линейные бойцы, берущие на себя рутину.
+  - [bold]Агент[/bold] - работает с реагентами, делает лекарства или химоружие.
+  - [bold]Командир[/bold] - разрабатывает план и руководит командой.
+
+  <Box>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndie"/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndieMedic" Caption="corpsman's hardsuit"/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndieCommander" Caption="commander's hardsuit"/>
+  </Box>
+
+  Если вы получили роль агента или командира, но не готовы, кто-то из товарищей может взять ответственность.
+
+  ## Диск
+
+  Каждый оперативник начинает с [color=cyan]пеленгатора[/color]. Включите его и держите при себе - он всегда указывает на [color=cyan]ядерный диск аутентификации[/color].
+  Диск принадлежит [color=yellow]Капитану[/color], который почти всегда носит его при себе. Следуйте стрелке пеленгатора и [italic]любой ценой достаньте его[/italic].
+
+  <Box>
+    <GuideEntityEmbed Entity="PinpointerNuclear"/>
+    <GuideEntityEmbed Entity="NukeDisk"/>
+  </Box>
+
+  ## Подготовка
+  У каждого есть [color=cyan]аплинк[/color], чтобы купить всё необходимое, аналогично [textlink="предателям" link="Traitors"].
+
+  <Box>
+    <GuideEntityEmbed Entity="BaseUplinkRadio" Caption="your uplink"/>
+  </Box>
+
+  Доступно то же, что и предателям, но с лучшим качеством и большим числом телекристаллов.
+  <Box>
+    <GuideEntityEmbed Entity="WeaponLightMachineGunL6" Caption="Weaponry"/>
+    <GuideEntityEmbed Entity="AmmoBox762x39mmFMJ" Caption="Ammo"/>
+    <GuideEntityEmbed Entity="C4" Caption="Explosives"/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitJuggernaut" Caption="Wearables"/>
+    <GuideEntityEmbed Entity="Stimpack" Caption="Chemicals"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ChameleonProjector" Caption="Deception"/>
+    <GuideEntityEmbed Entity="Emag" Caption="Disruption"/>
+    <GuideEntityEmbed Entity="MacroBombImplanter" Caption="Implants"/>
+    <GuideEntityEmbed Entity="BorgChassisSyndicateAssault" Caption="Allies"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesOutlawGlasses" Caption="Pointless"/>
+  </Box>
+
+  Нужно решить, [color=red]объявлять войну[/color] или нет. Это даёт команде [bold]по 40 телекристаллов[/bold] каждому, но экипаж сразу узнает о вас и успеет подготовиться.
+
+  [bold]Командир[/bold] - единственный, кто может объявить войну. Решайте быстро, [italic]предложение ограничено по времени[/italic]!
+  <Box>
+    <GuideEntityEmbed Entity="NukeOpsDeclarationOfWar"/>
+  </Box>
+
+  ## Доставка к станции
+  План есть, снаряжение есть - приступайте.
+
+  Возьмите [bold]джетпак[/bold] из арсенала и направляйтесь всей группой к [color=cyan]шаттлу[/color].
+  На борту есть, в числе прочего, [bold]компьютер IFF[/bold], позволяющий скрываться от других кораблей и масс-сканеров при выключенных [italic]Show IFF[/italic] и [italic]Show Vessel[/italic].
+
+  Когда готовы, выходите в БСС к станции и подлетайте на джетпаках. Не забудьте код, пеленгаторы и бомбу, если берёте её.
+
+  <Box>
+    <GuideEntityEmbed Entity="JetpackBlack"/>
+    <GuideEntityEmbed Entity="ComputerIFFSyndicate"/>
+  </Box>
+
+  ## Ядерка и процедура подрыва
+  На шаттле лежит лист с [color=cyan]кодами аутентификации[/color]. [bold]Проверьте, совпадает ли ID бомбы с вашим шаттлом[/bold] - иначе будете взводить станционную.
+
+  - Достаньте [bold]диск аутентификации[/bold] и вставьте в бомбу.
+  - Введите [bold]код аутентификации[/bold] и нажмите "[bold]E[/bold]" на клавиатуре.
+  - [bold]Для запуска самоуничтожения нажмите [color=#EB2D3A]ARM[/color][/bold]. Через 300 секунд бомба взорвётся.
+  - [bold]Обороняйте бомбу[/bold], даже ценой жизни. Возвращение не входит в требования миссии.
+  - На [bold]разминирование[/bold] у противника уходит 30 секунд. Перевзвод возможен, но шансы на успех падают, если вы это допустили.
+  - При перевзводе таймер продолжит отсчёт с прежнего места.
+
+  <Box>
+    <GuideEntityEmbed Entity="NuclearBomb" Caption="The Nuclear Fission Explosive"/>
+  </Box>
+
+  ## Условия победы
+
+  Победитель объявляется на экране конца раунда с указанием масштаба победы.
+
+  [bold][color=red]Syndicate Major Victory![/color][/bold]
+  - Бомба взорвалась на станции.
+  - Эвакуация прошла, но бомба остаётся взведённой.
+  - Бомба взведена и доставлена на Центральное Командование на шаттле эвакуации.
+
+  [bold][color=red]Syndicate Minor Victory[/color][/bold]
+  - Экипаж эвакуируется, но все оперативники выживают.
+  - Экипаж эвакуируется, часть оперов погибает, но экипаж теряет диск.
+
+  [bold][color=#999999]Neutral Victory[/color][/bold]
+  - Бомба взорвалась вне станции.
+
+  [bold][color=green]Crew Minor Victory[/color][/bold]
+  - Экипаж эвакуируется с диском, часть оперов погибает.
+
+  [bold][color=green]Crew Major Victory![/color][/bold]
+  - Все оперативники мертвы.
+  - Экипаж взрывает аванпост ядерных оперов их же бомбой.
+</Document>

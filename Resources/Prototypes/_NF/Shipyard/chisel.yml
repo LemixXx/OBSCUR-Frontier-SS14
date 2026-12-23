@@ -1,0 +1,45 @@
+# Author Info
+# GitHub: Blackszedows (https://github.com/Blackszedows)
+# Discord: ???
+
+# Maintainer Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Chisel
+  parent: BaseVessel
+  name: ICR Chisel
+  description: Стандартное малогабаритное судно, изначально предназначавшееся для помощи в утилизации кораблей, теперь модифицировано для использования в качестве многоцелевого спасательного/горнодобывающего/грузового шаттла.
+  price: 34500 # 32407 x 1.05 = 34028
+  category: Small
+  group: Shipyard
+  shuttlePath: /Maps/_NF/Shuttles/chisel.yml
+  guidebookPage: ShipyardChisel
+  class:
+  - Salvage
+  - Cargo #??? Smug
+  engine:
+  - Uranium
+
+- type: gameMap
+  id: Chisel
+  mapName: 'ICR Chisel'
+  mapPath: /Maps/_NF/Shuttles/chisel.yml
+  minPlayers: 0
+  stations:
+    Chisel:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Chisel {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

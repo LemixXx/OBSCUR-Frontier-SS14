@@ -1,0 +1,71 @@
+- type: cargoProduct
+  id: CargoBarreSpaceCleaner
+  name: бочка с очистителем космоса
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/blue.rsi
+    state: icon
+  product: ChemicalBarrelSpaceCleaner
+  cost: 3500
+  category: cargoproduct-category-name-service
+  group: market
+
+- type: cargoProduct
+  id: ServiceVehicleJanicart
+  abstract: true
+  icon:
+    sprite: Objects/Vehicles/janicart.rsi
+    state: icon
+  product: CrateVehicleJanicart
+  cost: 1500
+  category: cargoproduct-category-name-service
+  group: market
+
+- type: cargoProduct
+  id: ServiceColoredLightsReplacement
+  icon:
+    sprite: Objects/Power/light_bulb.rsi
+    state: normal
+  product: CrateServiceReplacementColoredLights
+  cost: 600
+  category: Service
+  group: market
+
+- type: cargoProduct
+  id: ServiceReplacementNavigationLights
+  icon:
+    sprite: Objects/Power/light_bulb.rsi
+    state: normal
+  product: CrateServiceReplacementNavigationLights
+  cost: 600
+  category: Service
+  group: market
+
+- type: cargoProduct
+  id: ServiceReplacementCoolLights
+  icon:
+    sprite: Objects/Power/light_bulb.rsi
+    state: normal
+  product: CrateServiceReplacementCoolLights
+  cost: 600
+  category: Service
+  group: market
+
+- type: cargoProduct
+  id: ServiceReplacementConstructionLights
+  icon:
+    sprite: Objects/Power/light_bulb.rsi
+    state: normal
+  product: CrateServiceReplacementConstructionLights
+  cost: 600
+  category: Service
+  group: market
+
+- type: cargoProduct
+  id: ServiceReplacementPartyLights
+  icon:
+    sprite: Objects/Power/light_bulb.rsi
+    state: normal
+  product: CrateServiceReplacementPartyLights
+  cost: 600
+  category: Service
+  group: market

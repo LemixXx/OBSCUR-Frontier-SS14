@@ -1,0 +1,44 @@
+# Author Info
+# GitHub: arimah
+# Discord: arimah
+
+# Maintainer Info
+# GitHub: arimah
+# Discord: arimah
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Ceres
+  parent: BaseVessel
+  name: BB Ceres
+  description: Высококлассный корабль-ресторан среднего размера с достаточным количеством сидячих мест, встроенной ботанией и столовой для VIP-гостей.
+  price: 70000 # ~10% markup, big luxury restaurant
+  category: Medium
+  group: Shipyard
+  shuttlePath: /Maps/_NF/Shuttles/ceres.yml
+  guidebookPage: ShipyardCeres
+  class:
+  - Kitchen
+  engine:
+  - Uranium
+
+- type: gameMap
+  id: Ceres
+  mapName: 'BB Ceres'
+  mapPath: /Maps/_NF/Shuttles/ceres.yml
+  minPlayers: 0
+  stations:
+    Ceres:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Ceres {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

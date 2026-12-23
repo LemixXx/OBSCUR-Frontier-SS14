@@ -1,0 +1,37 @@
+<Control xmlns="https://spacestation14.io">
+    <!-- Primary container -->
+    <BoxContainer Orientation="Vertical" HorizontalExpand="True">
+        <!-- Marking lists -->
+        <BoxContainer Orientation="Horizontal" SeparationOverride="5" HorizontalExpand="True">
+            <!-- Unused markings -->
+            <BoxContainer Orientation="Vertical" HorizontalExpand="True" MinSize="0 0">
+                <BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+                    <Label Text="{Loc 'markings-unused'}" HorizontalAlignment="Stretch" HorizontalExpand="True" StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+                    <Label Name="CMarkingPoints" Text="uwu" HorizontalAlignment="Right" StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2" />
+                </BoxContainer>
+
+                <OptionButton Name="CMarkingCategoryButton" StyleClasses="LuaMEditorOption" HorizontalExpand="True" />
+                <LineEdit Name="CMarkingSearch" PlaceHolder="{Loc 'markings-search'}" StyleClasses="LuaMEditorInput" HorizontalExpand="True" />
+
+                <ItemList Name="CMarkingsUnused" VerticalExpand="True" HorizontalExpand="True" MinSize="170 250" StyleClasses="LuaMEditor5MarkingList LuaMEditor4List" />
+                <Button Name="CMarkingAdd" Text="{Loc 'markings-add'}" StyleClasses="LuaMLobbyButton" HorizontalExpand="True" />
+            </BoxContainer>
+
+            <!-- Used markings -->
+            <BoxContainer Orientation="Vertical" HorizontalExpand="True" MinSize="0 0">
+                <Label Text="{Loc 'markings-used'}" StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D" />
+
+                <ItemList Name="CMarkingsUsed" VerticalExpand="True" HorizontalExpand="True" MinSize="170 250" StyleClasses="LuaMEditor5MarkingList LuaMEditor4List" />
+
+                <BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+                    <Button Name="CMarkingRankUp" Text="{Loc 'markings-rank-up'}" StyleClasses="LuaMLobbyButton" HorizontalExpand="True" />
+                    <Button Name="CMarkingRankDown" Text="{Loc 'markings-rank-down'}" StyleClasses="LuaMLobbyButton" HorizontalExpand="True" />
+                </BoxContainer>
+                <Button Name="CMarkingRemove" Text="{Loc 'markings-remove'}" StyleClasses="LuaMLobbyButton" HorizontalExpand="True" />
+            </BoxContainer>
+        </BoxContainer>
+
+        <!-- Colors -->
+        <BoxContainer Name="CMarkingColors" Orientation="Vertical" Visible="False" HorizontalExpand="True" />
+    </BoxContainer>
+</Control>

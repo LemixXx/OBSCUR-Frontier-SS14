@@ -1,0 +1,43 @@
+<Document>
+  # Пневматический клапан
+  Пневматический клапан — двунаправленный клапан, управляемый давлением на входе управления.
+  <Box>
+    <GuideEntityEmbed Entity="PressureControlledValve"/>
+  </Box>
+
+  У пневмоклапана три соединения: вход, выход и управление.
+  Сторона «вход» — это из двух портов «вход/выход» та, где выше давление; она может меняться, делая клапан двунаправленным.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Вход/Выход"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Управление" Rotation="90"/>
+    <GuideEntityEmbed Entity="PressureControlledValve" Caption=""/>
+    <GuideEntityEmbed Entity="FloorTileItemSteel" Caption=""/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Вход/Выход"/>
+  </Box>
+
+  Клапан [color=green]открывается[/color], когда давление на выходе ниже давления на управлении на [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] кПа[/color].
+
+  Клапан [color=red]закрывается[/color], когда давление на выходе сравняется с давлением на управлении с точностью до [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] кПа[/color].
+
+  Например, при управляющем давлении 500 кПа клапан откроется, когда давление на выходе станет 500 кПа − [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] кПа[/color] или ниже, и закроется, когда давление на выходе станет 500 кПа − [color=orange][protodata="PressureControlledValve" comp="PressureControlledValve" member="Threshold"/] кПа[/color] или выше.
+
+  Управляющее давление задаётся соединением с трубосетью, поэтому его можно оперативно менять [textlink="насосом" link="Pumps"] или другим источником регулировки давления.
+
+  ## Отличия от насосов
+
+  Пневмоклапан отличается от [textlink="насоса" link="Pumps"], который перекачивает газ, совершая работу.
+  Пневмоклапан — пассивное устройство, оно двигает газ за счёт более высокого входного давления, поэтому иногда заполняет объёмы быстрее, чем [textlink="насос" link="Pumps"].
+
+  Например, пневмоклапан с управлением 500 кПа заполнит объём быстрее, чем [textlink="насос" link="Pumps"] с настройкой 500 кПа.
+  Однако [textlink="насос" link="Pumps"] лучше держит заданное давление.
+
+  Применение, например:
+  - Автоматический сброс газов из камеры сгорания по управляющему давлению
+  - Быстрое заполнение объёма настраиваемым управляющим давлением
+
+</Document>

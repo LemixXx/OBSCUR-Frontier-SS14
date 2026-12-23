@@ -1,0 +1,41 @@
+<Document>
+  # Трубосети (Pipe Networks)
+  Трубосети — «Pipenets» — это взаимосвязанные [textlink="трубы" link="Pipes"], обычно под одну задачу.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeHalf" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeBend" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeFourway" Caption=""/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption=""/>
+    <GuideEntityEmbed Entity="GasVolumePump" Caption=""/>
+  </Box>
+
+  Трубосети используются по всей станции для подачи, отвода и вообще перемещения газа.
+  Отличные примеры — магистраль распределения (Distro) и сеть отвода (Wastenet), подающие воздух и забирающие отработанный газ соответственно.
+
+  ## Как работают трубосети
+  В SS14 трубосети ведут себя как единый [color=#a4885c]объём[/color] с входами/выходами на концах сети.
+  При нагнетании или откачке газа [textlink="насосом" link="Pumps"] меняется состояние всей сети, а не только участка возле насоса.
+
+  Трубосети разделяются только устройствами, которые способны прерывать поток, или некоторыми особыми устройствами.
+  Например, [textlink="Pressure Pump" link="Pumps"] не пропускает газ, пока не запитан и ему есть что качать.
+
+  Примеры устройств, разделяющих трубосети:
+  - [textlink="Давленческие и объёмные насосы" link="Pumps"]
+  - [textlink="Смесители и фильтры" link="MixingAndFiltering"]
+  - [textlink="Любые клапаны" link="Valves"]
+  - [textlink="Радиаторы" link="Radiators"]
+
+  Ниже пример, как [textlink="насос" link="Pumps"] разделяет единый контур на два отдельных:
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Сеть 1" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption="Разделитель" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="" Rotation="90"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Сеть 2" Rotation="90"/>
+  </Box>
+
+</Document>

@@ -1,0 +1,55 @@
+<Document>
+  # Контрабандный шаттл класса «рыба-меч»
+  <Box>
+  <GuideEntityEmbed Entity="PaperDeadDropFax" Caption="Trace"/>
+  <GuideEntityEmbed Entity="CrateTradeContrabandSecure5" Caption="Collect"/>
+  <GuideEntityEmbed Entity="MechEmu" Caption="Secure"/>
+  <GuideEntityEmbed Entity="CrateStorageRack" Caption="Transport"/>
+  <GuideEntityEmbed Entity="Telecrystal1" Caption="Profit"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="BannerSyndicate" Caption="Glory to The Syndicate!"/>
+  </Box>
+
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapSwordfish" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 2-4.
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  [color=#a4885c]Консоль IFF:[/color] Да
+
+  # Краткое описание трансфера
+
+  «Киберсан-меч-рыба» — грузовой вариант устаревшего бомбардировщика-торпедоносца».
+
+  [italic]Еще один качественный корабль от корпорации Cybersun.[/italic]
+
+  # Функции корабля
+
+  <Box>
+    <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Airlock lockdown"/>
+    <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Blast doors or shutters"/>
+    <GuideEntityEmbed Entity="TwoWayLever" Caption="Conveyor belt control"/>
+  </Box>
+
+# Пилотирование
+
+[textlink="Piloting" link="Piloting"/]
+
+[textlink="Sector Topology" link="SectorTopology"/]
+
+# Набираем команду
+
+[textlink="Hiring" link="Hiring"/]
+
+Как владелец судна Синдиката, вы имеете право нанимать, увольнять, понижать в должности или повышать по службе членов экипажа по своему желанию.
+
+# ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+[textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

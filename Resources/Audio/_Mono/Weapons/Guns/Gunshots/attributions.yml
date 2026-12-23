@@ -1,0 +1,24 @@
+- files: ["uaf_57mm.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from UAF"
+  source: "https://fractalsoftworks.com/forum/index.php?topic=12709.0"
+
+- files: ["120mm_mortar.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from Aurora.3"
+  source: "https://github.com/Aurorastation/Aurora.3/blob/master/sound/weapons/gunshot/ship_weapons/120mm_mortar.ogg"
+
+- files: ["leviathan_fire.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from Aurora.3"
+  source: "https://github.com/Aurorastation/Aurora.3/blob/master/sound/weapons/gunshot/ship_weapons/leviathan_fire.ogg"
+
+- files: ["cannon.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from Aurora.3"
+  source: "https://github.com/Aurorastation/Aurora.3/blob/master/sound/weapons/gunshot/cannon.ogg"
+
+- files: ["slammer.ogg"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Taken from Aurora.3"
+  source: "https://github.com/Aurorastation/Aurora.3/blob/master/sound/weapons/gunshot/slammer.ogg"

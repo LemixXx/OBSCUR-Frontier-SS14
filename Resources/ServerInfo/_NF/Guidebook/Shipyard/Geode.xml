@@ -1,0 +1,50 @@
+<Document>
+  # ТОРГОВЫЙ ШАТТЛ КЛАССА ГЕОД
+  <Box>
+    <GuideEntityEmbed Entity="WallRock" Caption="CERTIFIABLY"/>
+    <GuideEntityEmbed Entity="BannerGoblin01" Caption="LEGITIMATE"/>
+    <GuideEntityEmbed Entity="WallRock" Caption="UNDERTAKINGS"/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-2
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  # Краткое описание трансфера
+
+  «Встроенное в скалу лучшими гоблинскими инженерами, это судно имеет все необходимое торговцу для ведения бизнеса. Если вам нужно место для хранения товаров, спросите кузена!»
+
+  # Функции корабля
+
+  <Box>
+    <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Bolt Exterior Airlocks"/>
+    <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Open/Shut Shutters"/>
+  </Box>
+  «В баре, на мостике и в инженерных помещениях есть кнопки блокировки жалюзи, отмеченные желтой рамкой. Дополнительная кнопка, расположенная у правого стыковочного порта, закрывает ставни над окнами стыковочного иллюминатора».
+
+  # ПОЛУЧЕНИЕ МАКСИМАЛЬНОГО ИЗ ВАШЕГО РОКА
+  <Box>
+    <GuideEntityEmbed Entity="Pickaxe"/>
+    <GuideEntityEmbed Entity="WallRock"/>
+  </Box>
+  «Поскольку шаттл класса «Жеода» встроен в ядро ​​реального астероида, пользователям предлагается максимально эффективно использовать доступное пространство. Используя новейшую технологию Goblinate, все внешние камни поддерживаются слоем палубной обшивки, чтобы избежать неприятных космических происшествий».
+
+  # Функции корабля
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+</Document>

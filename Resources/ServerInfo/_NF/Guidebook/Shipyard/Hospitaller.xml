@@ -1,0 +1,31 @@
+<Document>
+  # СПАСАТЕЛЬНЫЙ ШАТТЛ КЛАССА «ГОСПИТАЛЛЕР»
+  <Box Margin="-130">
+  <GuideEntityEmbed Entity="ShuttleBannerNFSD" Caption=""/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapHospitaller" Caption="" Margin="-20"/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Маленький
+
+  [color=#a4885c]Флотский шаттл:[/color] Нет
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-2
+
+  [color=#a4885c]Тип генератора энергии:[/color] ВСУ
+
+  [color=#a4885c]Экспедиции:[/color] Нет
+
+  [color=#a4885c]Консоль IFF:[/color] Нет
+
+  [color=#a4885c]Минимальный уровень доступа:[/color] Заместитель
+
+  «Небольшой охранный медицинский корабль, предназначенный для экстренного реагирования и поисково-спасательных операций».
+
+  # Советы по управлению шаттлами NSF Hospitaller
+  - Госпитальер поддерживает мощность до [color=#a4885c]12 [bold]кВт[/bold][/color] на своих ВСУ шаттла. Не рекомендуется превышать это значение из-за небольшого внутреннего пространства. Более общую информацию об электросети и других системах жизнеобеспечения см. в статьях справочника [textlink="Power" link="Power"] и [textlink="Preflight Checklist" link="PreflightChecklist"/].
+  - Основы [bold]пилотирования шаттла[/bold] см. в [textlink="Piloting" link="Piloting"] и [textlink="Sector Topology" link="SectorTopology"/].
+  - Основы [bold]перевозки грузов[/bold] см. в [textlink="Cargo Hauling" link="CargoHauling"].
+  - Основы [bold]экспедиционного дайвинга[/bold] см. в [textlink="Expeditions" link="Expeditions"].
+  - Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или повышать в должности членов экипажа по своему желанию. Для получения дополнительной информации см. [textlink="Hiring" link="Hiring"].
+</Document>

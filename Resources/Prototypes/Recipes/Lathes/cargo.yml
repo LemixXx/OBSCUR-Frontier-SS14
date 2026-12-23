@@ -1,0 +1,16 @@
+- type: latheRecipe
+  id: ConveyorBeltAssembly
+  result: ConveyorBeltAssembly
+  categories: [Parts]
+  completetime: 4
+  materials:
+    Steel: 250
+    Plastic: 50
+
+- type: latheRecipe
+  id: AppraisalTool
+  result: AppraisalTool
+  categories: [Tools]
+  completetime: 4
+  materials:
+    Steel: 500

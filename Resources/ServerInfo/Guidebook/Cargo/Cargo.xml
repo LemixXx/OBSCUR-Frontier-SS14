@@ -1,0 +1,90 @@
+<Document>
+  # Карго
+
+  Отдел снабжения, также известный как [color=cyan]Карго[/color], обеспечивает станцию необходимыми ресурсами, такими как топливо и сырьё, и ресурсами для комфорта, такими как лотерейные билеты и плюшевые игрушки.
+
+  Для этого они зарабатывают [color=cyan]спессо[/color] (валюта станции) разными способами: берут баунти, продают разные вещи и занимаются утилизацией. Это позволяет им закупать широкий спектр снаряжения вне станции для нужд любого члена экипажа. Задача Карго — удовлетворять потребности всей станции.
+
+  ## Персонал
+
+  Карго состоит из [color=cyan]техников карго[/color] и [color=cyan]специалистов по утилизации[/color] под руководством [color=cyan]квартирмейстера[/color].
+
+  <Box>
+    <GuideEntityEmbed Entity="ToyFigurineCargoTech" Caption="Cargo Tech"/>
+    <GuideEntityEmbed Entity="ToyFigurineSalvage" Caption="Salvage"/>
+    <GuideEntityEmbed Entity="ToyFigurineQuartermaster" Caption="QM"/>
+  </Box>
+
+  ## Как зарабатывать
+
+  Главная проблема любого отдела Карго — нехватка денег.
+
+  Карго зарабатывает, продавая вещи на [color=cyan]Торговой станции[/color]. Почти всё на станции имеет экономическую ценность, которую можно увидеть через [color=cyan]оценочный инструмент[/color]. Эта ценность ещё выше, если продавать как часть [textlink="баунти" link="CargoBounties"].
+
+  <Box>
+    <GuideEntityEmbed Entity="AppraisalTool"/>
+    <GuideEntityEmbed Entity="CargoPallet"/>
+    <GuideEntityEmbed Entity="CrateGenericSteel"/>
+  </Box>
+
+  Найдя что‑то ценное, доставьте это в [color=cyan]карго‑отсек[/color]. Если вещь помещается в [color=cyan]ящик[/color], возьмите пустой ящик и сложите туда предметы.
+
+  Если [color=cyan]шаттл карго[/color] отсутствует, можно сложить всё, что вы хотите продать, на [color=cyan]грузовые поддоны[/color]. Когда шаттл пришвартуется к станции, загрузите на него ящики и всё остальное к продаже.
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerPalletConsole"/>
+    <GuideEntityEmbed Entity="CargoPalletSell"/>
+    <GuideEntityEmbed Entity="ComputerCargoOrders"/>
+  </Box>
+
+  После загрузки шаттла перелетите на Торговую станцию. Там перенесите продаваемые предметы на зелёные [color=cyan]поддоны продажи[/color], затем подойдите к [color=cyan]компьютеру продаж карго[/color] и нажмите [italic]«Sell»[/italic].
+
+  Теперь можно взять полученные спессо, вернуться на станцию и внести их через [color=cyan]компьютер заявок карго[/color].
+
+  Дополнительно можно зарабатывать, выполняя [textlink="баунти" link="CargoBounties"] или продавая ценные вещи из [textlink="утилизации" link="Salvage"].
+
+  ## Заказы
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerCargoOrders"/>
+  </Box>
+
+  Любой заказ начинается у [color=cyan]компьютера заявок карго[/color]. В первую очередь для заказа нужны спессо. Если у карго нет денег — раздобудьте.
+
+  Карго само решает, выполнять ли конкретную заявку. Если со спессо туго, можно отклонять не первоочередные запросы.
+
+  Чтобы оформить заказ, нажмите на нужный товар, укажите получателя, впишите причину и нажмите «Approve».
+
+  Иногда есть публичный компьютер заявок карго — тогда остаётся лишь одобрять заказы, которые игроки подают сами.
+
+  <Box>
+    <GuideEntityEmbed Entity="CargoPalletBuy"/>
+    <GuideEntityEmbed Entity="PaperCargoInvoice"/>
+  </Box>
+
+  Затем заказ нужно доставить обратно на станцию с [color=cyan]Торговой станции[/color].
+
+  На Торговой станции, на [color=cyan]поддонах закупки[/color], будет ящик с заказом. Загрузите его на шаттл и вернитесь.
+
+  По прибытии в док карго прочтите [color=cyan]накладную[/color] на ящике, чтобы узнать адресата. Затем доставьте.
+
+  ## Пилотирование
+
+  Заказы доставляются с орбитальной [color=cyan]Торговой станции[/color] и перевозятся на главную станцию [color=cyan]шаттлом карго[/color]. Шаттл сам не летает — его нужно пилотировать вручную или удалённо.
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerShuttleCargo"/>
+  </Box>
+
+  Чтобы пилотировать шаттл, найдите [color=cyan]консоль шаттла карго[/color]. Одна стоит в карго‑отсеке, другая — на самом шаттле.
+
+  После взаимодействия с компьютером вы увидите навигационный экран шаттла. Шаги полёта до Торговой станции и обратно:
+
+  - Переключитесь на экран [color=yellow]«DOCK»[/color] и [color=yellow]отстыкуйте[/color] все шлюзы между шаттлом и станцией.
+  - Теперь можно пилотировать. [italic]Помните: в космосе сохраняется импульс[/italic].
+  - Управление: [color=yellow][keybind="ShuttleStrafeUp"][/color] и [color=yellow][keybind="ShuttleStrafeDown"][/color] — движение вперёд/назад, [color=yellow][keybind="ShuttleStrafeLeft"][/color] и [color=yellow][keybind="ShuttleStrafeRight"][/color] — влево/вправо, [color=yellow][keybind="ShuttleRotateLeft"][/color] и [color=yellow][keybind="ShuttleRotateRight"][/color] — поворот; тормоз — [color=yellow][keybind="ShuttleBrake"][/color].
+  - Долетите до [color=cyan]Торговой станции[/color].
+  - Прибыв, [color=yellow]пристукуйтесь[/color] к шлюзам — готово.
+
+  [textlink="Узнайте о баунти — способе максимизировать прибыль на станции." link="CargoBounties"]
+</Document>

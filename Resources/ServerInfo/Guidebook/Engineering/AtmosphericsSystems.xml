@@ -1,0 +1,57 @@
+<Document>
+  # Системы атмосферики
+  В арсенале атмосферики много устройств для перемещения, управления и манипуляций с газом.
+  Обычно они работают вместе, чтобы поддерживать безопасную, пригодную для дыхания среду для экипажа, или решать конкретные задачи.
+
+  В этом разделе — обзор систем, связей между ними и того, как их использовать оптимально.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeHalf" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeBend" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Caption=""/>
+    <GuideEntityEmbed Entity="GasPipeFourway" Caption=""/>
+    <GuideEntityEmbed Entity="GasPressurePump" Caption=""/>
+    <GuideEntityEmbed Entity="GasVolumePump" Caption=""/>
+  </Box>
+  <Box>
+    ## Сети труб
+  </Box>
+  <Box>
+    [color=#999999][italic]Взаимосвязанные трубы под одну задачу — иначе «трубосети» (Pipenets)[/italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ComputerAlert" Caption=""/>
+    <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
+  </Box>
+  <Box>
+    ## Мониторинг и управление устройствами
+  </Box>
+  <Box>
+    [color=#999999][italic]Надзор и управление устройствами, обслуживающими локальную атмосферу[/italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="Firelock" Caption=""/>
+    <GuideEntityEmbed Entity="FireAlarm" Caption=""/>
+  </Box>
+  <Box>
+    ## Контроль пожаров и газов
+  </Box>
+  <Box>
+    [color=#999999][italic]Средства для предотвращения утечек газа и пожаров[/italic][/color]
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="GasMinerOxygenStation" Caption=""/>
+    <GuideEntityEmbed Entity="AirCanister" Caption=""/>
+  </Box>
+  <Box>
+    ## Добыча и хранение газов
+  </Box>
+  <Box>
+    [color=#999999][italic]Добываем газ для нужд станции и складываем про запас[/italic][/color]
+  </Box>
+
+</Document>

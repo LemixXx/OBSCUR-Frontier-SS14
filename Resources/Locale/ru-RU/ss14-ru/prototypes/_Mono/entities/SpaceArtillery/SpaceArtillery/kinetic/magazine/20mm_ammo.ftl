@@ -1,0 +1,16 @@
+# Портировано из Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - см. LEGAL.md (_Mono).
+
+ent-Magazine20mm = автозарядник цельных снарядов 14x97мм
+    .desc = Автозарядник с бесконечным запасом цельных снарядов 14x97мм. Подходит для корабельной артиллерии.
+    .ammo-loader-type = Контейнер (цельные)
+    .ammo-loader-caliber = 14x97мм
+    .ammo-loader-weight = 8 кг
+
+ent-Magazine20mmAS = автозарядник противощитовых снарядов 14x97мм
+    .desc = Автозарядник с 1250 противощитовыми снарядами 14x97мм. Подходит для корабельной артиллерии.
+    .ammo-loader-type = Контейнер (противощитовые)
+    .ammo-loader-caliber = 14x97мм
+    .ammo-loader-weight = 8,5 кг
+
+ent-20mmCartridge = цельный снаряд 14x97мм
+ent-20mmCartridgeAS = противощитовой снаряд 14x97мм

@@ -1,0 +1,53 @@
+<Document>
+  # Революционеры
+
+  <Box>
+    [color=#999999][italic]"Viva la revolución!!"[/italic][/color]
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="PosterContrabandRevolt" Caption=""/>
+  </Box>
+
+  Революционеры — конверсионные антагонисты при поддержке [color=#ff0000]Синдиката[/color], чья задача — взять станцию под контроль. Без хитрых трюков — только идея и сила численности.
+
+  ## Цели
+  Вы должны обратить, заковать или убить весь [textlink="состав командования" link="Command"] на станции в любом порядке.
+
+  Ваша цель [bold]не разрушить станцию[/bold], а [italic]захватить её[/italic], поэтому минимизируйте ущерб.
+
+  [bold]Революция провалится[/bold], если все [bold][color=#5e9cff]главревы[/color][/bold] погибнут — тогда все [color=red]революционеры[/color] деконвертируются.
+
+  ## Главревы и конверт
+  [bold][color=#5e9cff]Главревы[/color][/bold] выбираются в начале смены и начинают с [color=cyan]вспышки[/color] и [color=cyan]очков[/color].
+
+  <Box>
+    <GuideEntityEmbed Entity="Flash"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesSunglasses"/>
+  </Box>
+
+  Конвертите членов экипажа, атакуя их [bold]вспышкой[/bold] в [color=#ff0000]harm mode[/color].
+  Но [bold]вы не сконвертите цель с [color=cyan]защитой от вспышки[/color][/bold], например в очках или сварочной маске.
+
+  <Box>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesSunglasses"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesSecurity"/>
+    <GuideEntityEmbed Entity="ClothingHeadHatWelding"/>
+  </Box>
+
+  Ещё преграда — [color=cyan]имплантеры майндшилда[/color]. Они:
+  - Предотвращают конверт в [color=red]революционера[/color]
+  - Деконвертят революционеров
+  - [bold]Видимо разрушаются при имплантации в [color=#5e9cff]главрева[/color][/bold], выдавая вас
+  - НЕ защищают от ослепления вспышкой
+
+  Считайте, что у [color=#cb0000]СБ[/color] и [color=#1b67a5]командования[/color] майндшилды уже стоят, [bold]но их можно вынуть пустым имплантером из Медбея (MedFab).[/bold]
+
+  <Box>
+    <GuideEntityEmbed Entity="MindShieldImplanter"/>
+  </Box>
+
+  ## Революционер
+  [color=red]Революционер[/color] — это член экипажа, обращённый [bold][color=#5e9cff]главревом[/color][/bold].
+
+  [bold][color=red]Революционеры[/color] сами не конвертят,[/bold] но отлично выполняют грязную работу и приказы.
+</Document>

@@ -1,0 +1,11 @@
+<Document>
+  # Экспедиционные корабли
+
+Звезды можно нанести на карту, но миры под ними остаются дикими. Верфь «Лагерь наёмников» снабжает пионеров средствами, позволяющими спуститься к невостребованным границам, проложить путь через неизведанное и вернуться с историями, которые стоит рассказать. Пыль на ваших ботинках — доказательство того, что вы побывали в новом месте.
+
+  <Box>
+    <GuideEntityEmbed Entity="NFWeaponRifleAssaultGestio" Caption=""/>
+    <GuideEntityEmbed Entity="VendingMachinePickNPackPOI" Caption=""/>
+    <GuideEntityEmbed Entity="ComputerShipyardExpedition" Caption=""/>
+  </Box>
+</Document>

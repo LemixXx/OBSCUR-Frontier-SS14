@@ -1,0 +1,286 @@
+- type: latheRecipe
+  id: SheetSteel
+  result: SheetSteel1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawIron: 100
+    Coal: 30
+
+- type: latheRecipe
+  id: SheetSteel30
+  result: SheetSteel
+  categories: [Materials]
+  completetime: 2
+  materials:
+    RawIron: 3000
+    Coal: 1000
+
+- type: latheRecipe
+  id: SheetGlass1
+  result: SheetGlass1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawQuartz: 100
+
+- type: latheRecipe
+  id: SheetGlass30
+  result: SheetGlass
+  categories: [Materials]
+  completetime: 2
+  materials:
+    RawQuartz: 3000
+
+# This version is for the autolathe
+- type: latheRecipe
+  id: SheetRGlass
+  result: SheetRGlass1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    Glass: 100
+    Steel: 50
+
+# This version is for the ore processor
+- type: latheRecipe
+  id: SheetRGlassRaw
+  result: SheetRGlass1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawQuartz: 100
+    RawIron: 50
+    Coal: 15
+
+- type: latheRecipe
+  id: SheetRGlass30
+  result: SheetRGlass
+  categories: [Materials]
+  completetime: 2
+  materials:
+    RawQuartz: 3000
+    RawIron: 1500
+    Coal: 500
+
+- type: latheRecipe
+  id: SheetPGlass1
+  result: SheetPGlass1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawQuartz: 100
+    RawPlasma: 100
+
+- type: latheRecipe
+  id: SheetPGlass30
+  result: SheetPGlass
+  categories: [Materials]
+  completetime: 2
+  materials:
+    RawQuartz: 3000
+    RawPlasma: 3000
+
+- type: latheRecipe
+  id: SheetRPGlass1
+  result: SheetRPGlass1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawQuartz: 100
+    RawPlasma: 100
+    RawIron: 50
+    Coal: 15
+
+- type: latheRecipe
+  id: SheetRPGlass30
+  result: SheetRPGlass
+  categories: [Materials]
+  completetime: 2
+  materials:
+    RawQuartz: 3000
+    RawPlasma: 3000
+    RawIron: 1500
+    Coal: 500
+
+- type: latheRecipe
+  id: SheetPlasma1
+  result: SheetPlasma1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawPlasma: 100
+
+- type: latheRecipe
+  id: SheetPlasma30
+  result: SheetPlasma
+  categories: [Materials]
+  completetime: 2
+  materials:
+    RawPlasma: 3000
+
+- type: latheRecipe
+  id: SheetPlasteel1
+  result: SheetPlasteel1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawPlasma: 100
+    RawIron: 200 #Twice as durable as steel, Twice the material cost
+    Coal: 30
+
+- type: latheRecipe
+  id: SheetPlasteel30
+  result: SheetPlasteel
+  categories: [Materials]
+  completetime: 2 # Frontier: 5<2
+  materials:
+    RawPlasma: 3000
+    RawIron: 6000 #Twice as durable as steel, Twice the material cost
+    Coal: 1000
+
+- type: latheRecipe
+  id: SheetUranium30
+  result: SheetUranium
+  categories: [Materials]
+  completetime: 2
+  materials:
+    RawUranium: 3000
+
+- type: latheRecipe
+  id: SheetUGlass1
+  result: SheetUGlass1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawUranium: 100
+    RawQuartz: 100
+
+- type: latheRecipe
+  id: SheetUGlass30
+  result: SheetUGlass
+  categories: [Materials]
+  completetime: 2
+  materials:
+    RawUranium: 3000
+    RawQuartz: 3000
+
+- type: latheRecipe
+  id: SheetRUGlass1
+  result: SheetRUGlass1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawUranium: 100
+    RawQuartz: 100
+    RawIron: 50
+    Coal: 15
+
+- type: latheRecipe
+  id: SheetRUGlass30
+  result: SheetRUGlass
+  categories: [Materials]
+  completetime: 2
+  materials:
+    RawUranium: 3000
+    RawQuartz: 3000
+    RawIron: 1500
+    Coal: 500
+
+- type: latheRecipe
+  id: IngotGold30
+  result: IngotGold
+  categories: [Materials]
+  completetime: 2
+  materials:
+    RawGold: 3000
+
+- type: latheRecipe
+  id: IngotSilver30
+  result: IngotSilver
+  categories: [Materials]
+  completetime: 2
+  materials:
+    RawSilver: 3000
+
+- type: latheRecipe
+  id: MaterialBananium10
+  result: MaterialBananium
+  categories: [Materials]
+  completetime: 2
+  materials:
+    RawBananium: 3000
+
+- type: latheRecipe
+  id: MaterialDiamond
+  result: MaterialDiamond1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawDiamond: 100
+
+- type: latheRecipe
+  id: SheetUranium1
+  result: SheetUranium1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawUranium: 100
+
+- type: latheRecipe
+  id: IngotGold1
+  result: IngotGold1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawGold: 100
+
+- type: latheRecipe
+  id: IngotSilver1
+  result: IngotSilver1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawSilver: 100
+
+- type: latheRecipe
+  id: SheetPlastic
+  result: SheetPlastic1
+  categories: [Materials]
+  applyMaterialDiscount: false
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    Plastic: 100
+
+- type: latheRecipe
+  id: MaterialBananium1
+  result: MaterialBananium1
+  categories: [Materials]
+  completetime: 0.06 # Frontier: 0<0.06 (~2/30)
+  materials:
+    RawBananium: 100
+
+- type: latheRecipe
+  id: MaterialSheetMeat
+  result: MaterialSheetMeat1
+  categories: [Materials]
+  completetime: 6.4
+  materials:
+    Meaterial: 200
+
+- type: latheRecipe
+  abstract: true # Frontier: replaced by NFSheetPaperFromWood
+  id: SheetPaper
+  result: SheetPaper1
+  categories: [Materials]
+  completetime: 1
+  materials:
+    Wood: 50
+
+- type: latheRecipe
+  id: MaterialClothCotton
+  result: MaterialCloth1
+  categories: [Materials]
+  completetime: 1
+  materials:
+    Cotton: 200 #my pyrocloth keeps catching on fire whenever I make it!

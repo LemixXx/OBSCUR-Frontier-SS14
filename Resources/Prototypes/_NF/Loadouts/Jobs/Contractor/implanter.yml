@@ -1,0 +1,70 @@
+#T0
+- type: loadout
+  id: ContractorMedicalTrackingImplanter
+  name: имплантолог медицинского отслеживания
+  implants:
+  - MedicalTrackingImplanter
+
+#T1
+- type: loadout
+  id: ContractorLightImplanter
+  name: легкий имплантатор
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 1000
+  implants:
+  - LightImplanter
+
+- type: loadout
+  id: ContractorBikeHornImplanter
+  name: имплантатор для велосипедного рожка
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 1000
+  implants:
+  - BikeHornImplanter
+
+- type: loadout 
+  id: ContractorWehImplanter
+  name: мы имплантатор
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 1000
+  implants:
+  - WehImplanter
+
+- type: loadout
+  id: ContractorSadTromboneImplanter
+  name: грустный имплантант тромбона
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT1
+  price: 1000
+  implants:
+  - SadTromboneImplanter
+
+#T2
+- type: loadout
+  id: ContractorMimePowersImplanter
+  name: имплантатор мимических обетов
+  description: Для начинающего мима. Примите свою клятву сегодня.
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 5000
+  implants:
+  - MimePowersImplanter
+
+- type: loadout
+  id: ContractorBibleUserImplanter
+  name: насаждающий веру
+  description: Для начинающего капеллана. Совершайте чудеса, обращайте в свою веру и расширяйте свою паству.
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: ContractorT2
+  price: 5000
+  implants:
+  - BibleUserImplanter

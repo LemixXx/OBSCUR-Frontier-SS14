@@ -1,0 +1,8 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Frontier adaptation: the donor renamed FrontierUplinkCoin to FederationMilitaryCredit for its uplinks.
+# Here the existing FUC currency stays in place, and FederationMilitaryCredit is added as a separate
+# non-withdrawable currency used by the Federation wanted bounty/reward display.
+- type: currency
+  id: FederationMilitaryCredit
+  displayName: store-currency-display-security-telecrystal
+  canWithdraw: false

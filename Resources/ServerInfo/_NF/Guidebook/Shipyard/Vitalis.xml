@@ -1,0 +1,48 @@
+<Document>
+  # МЕДИЦИНСКИЙ ШАТЛ «ВИТАЛИС-КЛАСС»
+  <Box>
+    <GuideEntityEmbed Entity="hydroponicsTray"/>
+    <GuideEntityEmbed Entity="ComputerCrewMonitoring" Caption="crew monitor"/>
+    <GuideEntityEmbed Entity="RollerBed"/>
+    <GuideEntityEmbed Entity="CryoPod"/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-3
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  # Краткое описание трансфера
+
+  Vitalis — это судно медицинского обеспечения среднего размера, предназначенное для криогенного развертывания и поддержки медицинского персонала.
+
+  # Функции корабля
+
+  # Медицинский
+
+  [textlink="Medicine" link="Medical Doctor"/]
+
+  [textlink="Chemistry" link="Chemist"/]
+
+  [textlink="Chemicals" link="Chemicals"/]
+
+  [textlink="Cryogenics" link="Cryogenics"/]
+
+  [textlink="Botany" link="Botany"/]
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+</Document>

@@ -1,0 +1,18 @@
+- type: entity
+  id: MachineGCSExtraCircuitboard
+  parent: BaseMachineCircuitboard
+  name: extra-high-power gunnery control server board
+  description: A machine board for a GCS.
+  components:
+  # LuaM-start: contextual guidebook route.
+  # LuaM-end
+  - type: Sprite
+    state: security
+  - type: MachineBoard
+    prototype: GunneryServerExtra
+    requirements:
+      Capacitor: 2
+      Manipulator: 2
+    stackRequirements:
+      Glass: 10
+      Steel: 10

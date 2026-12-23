@@ -1,0 +1,20 @@
+- type: loadout
+  id: MercenaryClothingMaskGasMercenary
+  price: 0
+  storage:
+    back:
+    - ClothingMaskGasMercenary
+
+- type: loadout
+  id: MercenaryClothingMaskGasSecurity
+  price: 0
+  storage:
+    back:
+    - ClothingMaskGasSecurity
+
+- type: loadout
+  id: MercenaryClothingMaskBalaclavaBlack
+  price: 0
+  storage:
+    back:
+    - ClothingMaskBalaclavaBlack

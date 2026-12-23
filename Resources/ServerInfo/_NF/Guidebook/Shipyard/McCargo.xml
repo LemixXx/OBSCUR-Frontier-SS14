@@ -1,0 +1,48 @@
+<Document>
+  # MCCARGO ФРАНШИЗА ШАТТЛ
+  <Box>
+  <GuideEntityEmbed Entity="ClothingHeadHatMcCrown"/>
+  <GuideEntityEmbed Entity="HappyHonkMcCargo"/>
+  <GuideEntityEmbed Entity="CrateFoodMcCargo"/>
+  <GuideEntityEmbed Entity="KitchenDeepFryer"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapMcCargo" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-4.
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  # Краткое описание трансфера
+
+  «Ваша собственная франшиза McCargo™»
+
+  # Функции корабля
+
+  # Развлечение
+
+  [textlink="Food Recipes" link="FoodRecipes"/]
+
+  [textlink="Drinks" link="Drinks"/]
+
+  [textlink="Botany" link="Botany"/]
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

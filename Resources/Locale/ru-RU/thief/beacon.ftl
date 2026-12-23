@@ -1,0 +1,15 @@
+# Russian localization. Portions adapted from Frontier en-US and community ru-RU translations:
+# Corvax/Syndicate (MIT), Forge Station, Sector Frontier 14, Monolith-DS (AGPL 3.0); see LEGAL.md and ATTRIBUTION.txt.
+
+thief-fulton-set = Координаты доставки установлены.
+
+thief-fulton-clear = Координаты доставки удалены.
+
+thief-fulton-examined-set = Координаты введены. Блюспейс телепортация ближайших объектов будет выполнена, когда эвакуационный шаттл отправится.
+
+thief-fulton-examined-unset = Координаты маяка не установлены.
+
+thief-fulton-verb-text = Установить координаты
+
+thief-fulton-verb-message = Установить координаты вашего воровского убежища, куда в конце раунда будут отправлены все близлежащие предметы.
+

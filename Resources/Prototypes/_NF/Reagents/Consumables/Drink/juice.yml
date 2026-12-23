@@ -1,0 +1,20 @@
+# Juices
+- type: reagent
+  id: JuicePear
+  name: reagent-name-juice-pear
+  parent: BaseJuice
+  desc: reagent-desc-juice-pear
+  physicalDesc: reagent-physical-desc-cloudy
+  flavor: pear
+  color: "#F8E08E"
+  recognizable: true
+
+- type: reagent
+  id: JuicePomegranate
+  name: reagent-name-juice-pomegranate
+  parent: BaseJuice
+  desc: reagent-desc-juice-pomegranate
+  physicalDesc: reagent-physical-desc-crisp
+  flavor: pomegranate
+  color: "#A8151A"
+  recognizable: true

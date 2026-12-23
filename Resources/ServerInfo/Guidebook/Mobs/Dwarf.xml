@@ -1,0 +1,10 @@
+<Document>
+  # Дворфы
+
+  <Box>
+    <GuideEntityEmbed Entity="MobDwarf" Caption=""/>
+  </Box>
+
+  Во многом похожи на людей, но лучше переносят алкоголь и лечатся им.
+
+</Document>

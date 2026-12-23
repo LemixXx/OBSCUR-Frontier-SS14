@@ -1,0 +1,26 @@
+- type: entity
+  id: ActionHairball
+  parent: BaseAction # Frontier, Wizden#27422 compliance
+  name: Cough Up Hairball
+  description: Purge some of your chemstream, and gain a cool hairball to throw at people.
+  components:
+  - type: Action # Frontier, Wizden#27422 compliance, InstantAction<Action
+    icon:
+      sprite: Nyanotrasen/Objects/Specific/Species/felinid.rsi
+      state: icon
+    useDelay: 30
+  - type: InstantAction # Frontier, Wizden#27422 compliance
+    event: !type:CoughItemActionEvent
+
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_DV).
+- type: entity
+  parent: BaseAction
+  id: ActionChitzite
+  name: Cough Up Chitzite
+  description: Purge the excess radiation build-up from your body, and gain a cool danger rock.
+  components:
+  # Frontier: charges/maxCharges/enabled gating dropped (no charges system in frontier); see ChitinidSystem.OnChitzite.
+  - type: InstantAction
+    icon: { sprite: _DV/Objects/Specific/Species/chitinid.rsi, state: chitzite }
+    useDelay: 300
+    event: !type:ChitziteActionEvent

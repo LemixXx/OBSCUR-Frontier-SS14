@@ -1,0 +1,38 @@
+<Document>
+  # Шаттл «Клоун» класса «HONKER»
+  <Box>
+  <GuideEntityEmbed Entity="VendingMachineTheater"/>
+  <GuideEntityEmbed Entity="StatueBananiumClown"/>
+  <GuideEntityEmbed Entity="CrateToyBox"/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapHonker" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Маленький
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-2
+
+  [color=#a4885c]Тип генератора энергии:[/color] Плазма
+
+  # Краткое описание трансфера
+
+  «ХОНК-ХОК-ХОК-ХИК-ХИК-Х-Х-Х-Х»
+
+  # Функции корабля
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+</Document>

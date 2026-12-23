@@ -1,0 +1,49 @@
+// Copyright Rane (elijahrane@gmail.com) 2025
+// All rights reserved. Relicensed under AGPL with permission
+
+using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom;
+
+namespace Content.Server._Mono.FireControl;
+
+[RegisterComponent]
+public sealed partial class FireControllableComponent : Component
+{
+    /// <summary>
+    /// Reference to the controlling server, if any.
+    /// </summary>
+    [ViewVariables]
+    public EntityUid? ControllingServer = null;
+
+    /// <summary>
+    /// When the weapon can next be fired
+    /// </summary>
+    [DataField(customTypeSerializer: typeof(TimeOffsetSerializer))]
+    public TimeSpan NextFire = TimeSpan.Zero;
+
+    /// <summary>
+    /// Extra cooldown between firing, in seconds. When 0 the weapon fires at its Gun fireRate.
+    /// </summary>
+    [DataField]
+    public float FireCooldown = 0f;
+
+    /// <summary>
+    /// Skip LOS check for this weapon.
+    /// </summary>
+    [DataField]
+    public bool IgnoreLos = false;
+
+    // LuaM
+    /// <summary>
+    /// When the weapon last fired, shown on the gunnery console as the start of its reload.
+    /// </summary>
+    [ViewVariables]
+    public TimeSpan LastShot = TimeSpan.Zero;
+
+    // LuaM-start
+    /// <summary>
+    /// Fire control processing power used by this weapon. When unset, it comes from the weapon's ship gun class.
+    /// </summary>
+    [DataField]
+    public int? ProcessingPowerCost;
+    // LuaM-end
+}

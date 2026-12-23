@@ -1,0 +1,7 @@
+- type: latheRecipePack
+  id: MonoShieldBoards
+  recipes:
+  - MachineShieldMS100Circuitboard
+  - MachineShieldMS250Circuitboard
+  - MachineShieldMS500Circuitboard
+  - MachineShieldCIC150Circuitboard

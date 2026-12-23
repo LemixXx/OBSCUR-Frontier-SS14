@@ -1,0 +1,505 @@
+# OBSCUR: compact replacements for donor-only prototypes still referenced by WG planet biomes/caverns.
+- type: tile
+  id: FloorAsteroidSandPlanet
+  parent: FloorAsteroidSand
+
+- type: tile
+  id: FloorAsteroidSandUnvariantizedPlanet
+  parent: FloorAsteroidSandBorderless
+
+- type: tile
+  id: FloorDesertRocky
+  parent: FloorLowDesert
+
+- type: tile
+  id: FloorRiverbed
+  parent: FloorPlanetDirt
+
+- type: tile
+  id: RMCPlanetHybrisaAsphalt
+  parent: FloorAsphalt
+
+- type: entity
+  id: FloraRockSolidPlanet
+  parent: FloraRockSolid
+  suffix: planet
+
+- type: entity
+  id: FloraOrakimPlant
+  parent: FloraTree
+  name: orakim plant
+
+- type: entity
+  id: FloraPilumaPlant
+  parent: FloraTree
+  name: piluma plant
+
+- type: entity
+  id: DesertSand1
+  parent: BaseItem
+  name: sand
+
+- type: entity
+  id: MobLetoferolBeast
+  parent: MobCarp
+
+- type: entity
+  id: MobLetoferolHorror
+  parent: MobCarp
+
+- type: entity
+  id: WallRockAndesiteCopper
+  parent: WallRock
+
+- type: entity
+  id: WallRockSandCopper
+  parent: WallRock
+
+- type: entity
+  id: WallRockAndesiteQuartzGolem
+  parent: WallRock
+
+- type: entity
+  id: WallRockBasaltBluespace
+  parent: WallRock
+
+- type: entity
+  id: WallRockChromiteBluespace
+  parent: WallRock
+
+- type: entity
+  id: WallRockChromiteArtifactAnomaly
+  parent: WallRock
+
+- type: entity
+  id: WallRockBasaltPlasmaGolem
+  parent: WallRock
+
+- type: entity
+  id: WallRockSnowBluespace
+  parent: WallRock
+
+- type: entity
+  id: WallRockSandGoldCrabNF
+  parent: WallRock
+
+- type: entity
+  id: ChimeraFleshKudzu
+  name: chimera hive biomass
+  parent: BaseKudzu
+  description: A rapidly growing cluster of chimera biomass.
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Wall
+  components:
+  - type: WGPlanetBiomassRestriction
+
+# OBSCUR: lightweight replacements for donor-only prototypes referenced by WG planet POI maps.
+- type: entity
+  id: N14ChairMetalBlue
+  parent: Chair
+  name: blue metal chair
+
+- type: entity
+  id: N14ChairMetalBlueBroken
+  parent: Chair
+  name: broken blue metal chair
+
+- type: entity
+  id: N14DecorFloorTrashbags6
+  parent: BaseItem
+
+- type: entity
+  id: N14PlantpotBroken4
+  parent: BaseStructure
+
+- type: entity
+  id: N14ToiletWater
+  parent: BaseStructure
+
+- type: entity
+  id: WGSpawnMobPlanetPdv
+  parent: MarkerBase
+
+- type: entity
+  id: SpawnMobWeaponTurretPDV
+  parent: MarkerBase
+
+- type: entity
+  id: WeaponShotgunSultanPulsar
+  parent: BaseItem
+
+- type: entity
+  id: Shower
+  parent: BaseStructure
+
+- type: entity
+  id: LuaMVehicleHumveeARC
+  parent: BaseStructure
+
+- type: entity
+  id: N14TableDeskMetalDirty
+  parent: BaseStructure
+
+- type: entity
+  id: N14WallmountVentOpen
+  parent: BaseStructure
+
+- type: entity
+  id: WallConcrete
+  parent: BaseWall
+  components:
+  - type: Sprite
+    sprite: _NF/Structures/Walls/solid.rsi
+  - type: Icon
+    sprite: _NF/Structures/Walls/solid.rsi
+    state: full
+
+# OBSCUR: lightweight replacements for remaining donor-only prototypes referenced by WG planet POI/comms maps (engine 284.0.9).
+- type: entity
+  id: BottleBomb
+  parent: BaseItem
+
+- type: entity
+  id: CMSemioticMedical
+  parent: SignMedical
+
+- type: entity
+  id: CMSemioticOutpatient
+  parent: SignMedical
+
+- type: entity
+  id: CMSemioticRad_haz
+  parent: SignBiohazard
+
+- type: entity
+  id: ChemMasterFilled
+  parent: ChemMaster
+
+- type: entity
+  id: CrateServiceJanitorialSupplies2
+  parent: CrateServiceJanitorialSupplies
+
+- type: entity
+  id: CrateWood
+  parent: CrateGeneric
+
+- type: entity
+  id: EpinephrineChemistryBottle
+  parent: ChemistryBottleEpinephrine
+
+- type: entity
+  id: LuaMSpawnerVehicleMedicalParking
+  parent: MarkerBase
+
+- type: entity
+  id: LuaMSpawnerVehicleSportsCar
+  parent: MarkerBase
+
+- type: entity
+  id: LuaMVehicleBuggy
+  parent: VehicleATV
+
+- type: entity
+  id: MachineThermobath
+  parent: BaseStructure
+
+- type: entity
+  id: Magazine45_ACPPistolHighCapacityEmpty
+  parent: MagazinePistol
+
+- type: entity
+  id: Magazine762x39mmLowCapacityEmpty
+  parent: MagazineRifle
+
+- type: entity
+  id: N14BarricadeTanktrapRusty
+  parent: Barricade
+
+- type: entity
+  id: N14BedWood
+  parent: BubberBedWood
+
+- type: entity
+  id: N14Bookshelf
+  parent: Bookshelf
+
+- type: entity
+  id: N14BookshelfDestroyed
+  parent: Bookshelf
+
+- type: entity
+  id: N14ChairArmchair
+  parent: ComfyChair
+
+- type: entity
+  id: N14ChairMetalFolding
+  parent: Chair
+
+- type: entity
+  id: N14ChairMetalGreenUnfinished
+  parent: Chair
+
+- type: entity
+  id: N14ChairWood
+  parent: ChairWood
+
+- type: entity
+  id: N14ChairWoodSettler
+  parent: ChairWood
+
+- type: entity
+  id: N14ClosetFridgeDirty
+  parent: ClosetSteelBase
+
+- type: entity
+  id: N14ClosetFridgeWideDirty
+  parent: ClosetSteelBase
+
+- type: entity
+  id: N14ClosetGeneric
+  parent: ClosetSteelBase
+
+- type: entity
+  id: N14ClosetSafe
+  parent: ClosetSteelBase
+
+- type: entity
+  id: N14DoorShutterFramedRoller
+  parent: ShuttersNormal
+
+- type: entity
+  id: N14DoorShutterRoller
+  parent: ShuttersNormal
+
+- type: entity
+  id: N14DoorWoodHousePainted
+  parent: WoodDoor
+
+- type: entity
+  id: N14DoorWoodRoomDamaged
+  parent: WoodDoor
+
+- type: entity
+  id: N14GrandfatherClock
+  parent: BaseStructure
+
+- type: entity
+  id: N14JunkBed1
+  parent: BaseStructure
+
+- type: entity
+  id: N14JunkCabinet
+  parent: Dresser
+
+- type: entity
+  id: N14JunkClock
+  parent: WallClock
+
+- type: entity
+  id: N14JunkDresser
+  parent: Dresser
+
+- type: entity
+  id: N14JunkMachine
+  parent: BaseStructure
+
+- type: entity
+  id: N14JunkTable
+  parent: Table
+
+- type: entity
+  id: N14JunkTire3
+  parent: DarkPackTire
+
+- type: entity
+  id: N14LightSmall
+  parent: SmallLight
+
+- type: entity
+  id: N14LightSmallEmpty
+  parent: PoweredSmallLightEmpty
+
+- type: entity
+  id: N14LootShelfWood1
+  parent: ShelfWood
+
+- type: entity
+  id: N14PlantpotBroken5
+  parent: N14PlantpotBroken4
+
+- type: entity
+  id: N14QuadWasteBarrels
+  parent: BaseStructure
+
+- type: entity
+  id: N14RugBrownFancy
+  parent: DarkPackRugOrnate
+
+- type: entity
+  id: N14RugMat
+  parent: DarkPackRugOrnate
+
+- type: entity
+  id: N14RugMatVulgar2
+  parent: DarkPackRugOrnate
+
+- type: entity
+  id: N14RugMatWelcome
+  parent: DarkPackRugOrnate
+
+- type: entity
+  id: N14RugRed
+  parent: DarkPackRugOrnate
+
+- type: entity
+  id: N14ShelfWood1
+  parent: ShelfWood
+
+- type: entity
+  id: N14TableCounterBar
+  parent: Table
+
+- type: entity
+  id: N14TableDeskWood
+  parent: Table
+
+- type: entity
+  id: N14TableDeskWood2
+  parent: Table
+
+- type: entity
+  id: N14TableMetalGrate
+  parent: Table
+
+- type: entity
+  id: N14TableWoodStand
+  parent: Table
+
+- type: entity
+  id: N14TelevisionTiny
+  parent: DarkPackTelevision
+
+- type: entity
+  id: N14Torch
+  parent: Torch
+
+- type: entity
+  id: N14TorchWall
+  parent: DarkPackWallTorch
+
+- type: entity
+  id: N14TripleYellowBarrels2
+  parent: BaseStructure
+
+- type: entity
+  id: N14WallDecorCalendar
+  parent: BaseStructure
+
+- type: entity
+  id: N14WallDecorCalendar1
+  parent: BaseStructure
+
+- type: entity
+  id: N14WallDecorClock
+  parent: WallClock
+
+- type: entity
+  id: N14WallSidingGreenSlanted
+  parent: BaseWall
+  components:
+  - type: Sprite
+    sprite: _NF/Structures/Walls/solid.rsi
+  - type: Icon
+    sprite: _NF/Structures/Walls/solid.rsi
+    state: full
+
+- type: entity
+  id: N14WallWoodAltSlanted
+  parent: WallWood
+
+- type: entity
+  id: N14WindowHouse
+  parent: Window
+
+- type: entity
+  id: N14WindowHouseWood
+  parent: Window
+
+- type: entity
+  id: N14WindowHouseWoodBroken
+  parent: Window
+
+- type: entity
+  id: NecrosolChemistryBottle
+  parent: BaseChemistryBottleFilled
+
+- type: entity
+  id: OmnizineChemistryBottle
+  parent: ChemistryBottleOmnizine
+
+- type: entity
+  id: PaperCup
+  parent: DrinkWaterCup
+
+- type: entity
+  id: PillCanisterStrange
+  parent: PillCanister
+
+- type: entity
+  id: PosterLegit12_gauge
+  parent: PosterLegitDejaVu
+
+- type: entity
+  id: PosterLegitSMPills
+  parent: PosterLegitDejaVu
+
+- type: entity
+  id: PoweredStrobeExteriorEnabled
+  parent: PoweredStrobeExterior
+
+- type: entity
+  id: RandomBook
+  parent: BaseItem
+
+- type: entity
+  id: ReinforcedWindowOutpost
+  parent: ReinforcedWindow
+
+- type: entity
+  id: RipleyMKIIChassis
+  parent: BaseStructure
+
+- type: entity
+  id: ShipVoucherCaelestinusT1
+  parent: ShipVoucherCentcomm
+
+- type: entity
+  id: SmallLightDim
+  parent: PoweredDimSmallLight
+
+- type: entity
+  id: VendingMachineBaristaShip
+  parent: VendingMachineChefvend
+
+- type: entity
+  id: WGPoiFuelTrader
+  parent: MarkerBase
+
+- type: entity
+  id: WGPoiInnkeeper
+  parent: MarkerBase
+
+- type: entity
+  id: WGPoiMechanic
+  parent: MarkerBase
+
+- type: entity
+  id: WeaponLaserCellRevolver
+  parent: BaseItem
+
+- type: entity
+  id: WeaponRifleGestio
+  parent: BaseItem
+

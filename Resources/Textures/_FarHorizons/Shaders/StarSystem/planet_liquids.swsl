@@ -1,0 +1,61 @@
+uniform highp float liquidLevel;
+uniform highp float riverFrequency;
+uniform highp float riverThreshold;
+uniform highp vec3 liquidColor;
+uniform highp vec3 liquidShallowColor;
+uniform highp float liquidSpecularity;
+uniform bool isLiquidEmissive;
+uniform highp float liquidEmission;
+
+// LuaM-start
+// x: channel, y: light spill. Filter both banks so subpixel rivers
+// lose peak brightness as they widen, preserving their integrated coverage.
+highp vec2 getRiverMasks(highp float valley, highp float height, highp float texelSpan) {
+    if (riverFrequency <= 0.0 || riverThreshold <= 0.0 || liquidLevel <= 0.0)
+        return vec2(0.0);
+
+    highp float lowland = 1.0 - smoothstep(0.03, 0.24, height - liquidLevel);
+    highp float width = riverThreshold * lowland * 0.16;
+    highp float radius = width * 0.75 + 0.004;
+    highp vec2 scale = vec2(1.0, 0.27);
+    highp vec2 distanceToCenter = valley * scale;
+    highp vec2 blur = max(vec2(width * 0.25 + 0.004), scale * min(1.35 * texelSpan, 0.24));
+    return lowland * (smoothstep(-blur, blur, distanceToCenter + radius)
+                    - smoothstep(-blur, blur, distanceToCenter - radius));
+}
+// LuaM-end
+
+highp vec3 shadeLiquid(
+    highp float liquidDepth,
+    highp vec3 surfaceNormal,
+    highp vec3 viewDir,
+    highp vec3 lightDir3D,
+    highp vec3 incomingLight,
+    highp float shadowFactor
+) {
+    highp vec3 baseCol = mix(liquidShallowColor, liquidColor, smoothstep(0.0, 0.4, liquidDepth));
+
+    highp vec3 halfVector = normalize(lightDir3D + viewDir);
+    highp float NdotH = clamp(dot(surfaceNormal, halfVector), 0.0, 1.0);
+    highp float specExponent = max(1.0, liquidSpecularity);
+    highp float spec = pow(NdotH, specExponent) * shadowFactor;
+    
+    highp float NdotV = clamp(dot(surfaceNormal, viewDir), 0.0, 1.0);
+    highp float fresnel = pow(1.0 - NdotV, 3.0);
+    highp vec3 specColor = incomingLight * spec * (0.3 + 0.7 * fresnel);
+
+    highp float NdotL = clamp(dot(surfaceNormal, lightDir3D), 0.0, 1.0);
+    highp vec3 litLiquid = baseCol * (NdotL * shadowFactor * incomingLight + vec3(0.02));
+
+    litLiquid += specColor;
+
+    // LuaM-start: retain the liquid hue on the night side without a neon rim.
+    if (isLiquidEmissive) {
+        highp vec3 molten = mix(liquidColor, liquidShallowColor, 0.68 - 0.48 * liquidDepth);
+        highp vec3 glow = mix(molten, vec3(1.0), 0.105) * liquidEmission;
+        litLiquid = litLiquid * 0.57 + glow * (1.22 - 0.32 * liquidDepth);
+    }
+    // LuaM-end
+
+    return litLiquid;
+}

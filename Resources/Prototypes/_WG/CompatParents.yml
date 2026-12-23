@@ -1,0 +1,84 @@
+# OBSCUR: lightweight replacements for donor-only base prototypes that WG content inherits from.
+- type: entity
+  id: BaseFlora
+  abstract: true
+  components:
+  - type: Sprite
+    noRot: true
+    sprite: Objects/Decoration/Flora/flora_rockssolid.rsi
+  - type: Clickable
+  - type: Transform
+  - type: SpriteFade
+
+- type: entity
+  id: BaseWallTierOne
+  abstract: true
+  parent: BaseWall
+  name: default wall
+  description: Keeps the air in and the chimera out.
+  placement:
+    mode: SnapgridCenter
+    snap:
+    - Wall
+
+- type: entity
+  id: CMFence
+  parent: BaseFenceMetal
+
+- type: entity
+  id: RMCFenceBroken
+  parent: BaseStructure
+  placement:
+    mode: SnapgridCenter
+
+- type: entity
+  id: RMCPropBase
+  abstract: true
+  parent: BaseStructure
+  placement:
+    mode: SnapgridCenter
+
+- type: entity
+  id: RMCContainerBase
+  abstract: true
+  parent: BaseStructure
+  name: cargo container
+  description: A huge industrial shipping container.
+  placement:
+    mode: SnapgridCenter
+
+- type: entity
+  id: MonoFloorWaterEntity
+  parent: FloorWaterEntity
+
+- type: entity
+  id: WallConcreteIndestructible
+  parent: BaseWall
+  name: concrete wall
+  description: A concrete wall.
+  components:
+  - type: Sprite
+    sprite: _NF/Structures/Walls/solid.rsi
+  - type: Icon
+    sprite: _NF/Structures/Walls/solid.rsi
+    state: full
+
+- type: entity
+  id: WeaponTurretLaserTSFMC
+  name: laser turret
+  parent:
+  - BaseTurretSearchBeam
+  - BaseWeaponTurretEnergyNF
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _NF/Objects/Weapons/Guns/Turrets/laser.rsi
+  - type: Gun
+    fireRate: 2
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/laser.ogg
+      params:
+        variation: 0.125
+  - type: HitscanBatteryAmmoProvider
+    proto: NFRedLightLaser
+    fireCost: 10

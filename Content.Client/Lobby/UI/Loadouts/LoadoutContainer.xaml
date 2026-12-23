@@ -1,0 +1,19 @@
+<BoxContainer Name="Container" xmlns="https://spacestation14.io"
+         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+         xmlns:graphics="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+         Orientation="Horizontal"
+         SeparationOverride="6"
+         HorizontalExpand="True"
+         MouseFilter="Ignore"
+         Margin="0 0 0 5">
+    <Label Name="Price" MinSize="64 28" VerticalExpand="True" HorizontalAlignment="Left" VerticalAlignment="Center" Align="Right"
+           StyleClasses="LuaMLobbyBody" FontColorOverride="#FFB3B3"/>
+    <Button Name="SelectButton" ToggleMode="True" Margin="0 0 5 0" HorizontalExpand="True" MinSize="0 36"
+            StyleClasses="LuaMEditorCard"/>
+    <PanelContainer SetSize="56 56" MinSize="56 56" MaxSize="56 56" HorizontalAlignment="Right">
+        <PanelContainer.PanelOverride>
+            <graphics:StyleBoxFlat BackgroundColor="#14090B" BorderColor="#4D2A2A" BorderThickness="1" />
+        </PanelContainer.PanelOverride>
+        <SpriteView Name="Sprite" Scale="4 4" MouseFilter="Stop"/>
+    </PanelContainer>
+</BoxContainer>

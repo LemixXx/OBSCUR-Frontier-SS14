@@ -1,0 +1,216 @@
+# Cybernetic prosthetic limbs, attachable via surgery (see SurgerySystem "attach" operations).
+# Visual layer prototypes live in Resources/Prototypes/_Starlight/Cyberlimbs/cyberlimbs.yml
+# (ported from Starlight, MIT Modified) and sprites in
+# Resources/Textures/_Starlight/Mobs/Species/Cyberlimbs/parts.rsi (CC-BY-SA-3.0).
+
+- type: entity
+  id: LeftArmCyber
+  name: left cybernetic arm
+  parent: PartSilicon
+  description: A cybernetic left arm. Can be surgically attached to a patient missing a left arm.
+  components:
+  - type: BodyPart
+    partType: Arm
+    symmetry: Left
+  - type: Sprite
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: l_arm
+  - type: Icon
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: l_arm
+  - type: StaticPrice
+    price: 150
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Iron
+        Quantity: 30
+  - type: Cyberlimb
+    visualLayer: CyberLArm
+    childPrototype: LeftHandCyber
+    childType: Hand
+
+- type: entity
+  id: RightArmCyber
+  name: right cybernetic arm
+  parent: PartSilicon
+  description: A cybernetic right arm. Can be surgically attached to a patient missing a right arm.
+  components:
+  - type: BodyPart
+    partType: Arm
+    symmetry: Right
+  - type: Sprite
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: r_arm
+  - type: Icon
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: r_arm
+  - type: StaticPrice
+    price: 150
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Iron
+        Quantity: 30
+  - type: Cyberlimb
+    visualLayer: CyberRArm
+    childPrototype: RightHandCyber
+    childType: Hand
+
+- type: entity
+  id: LeftHandCyber
+  name: left cybernetic hand
+  parent: PartSilicon
+  description: A cybernetic left hand. Can be surgically attached to a patient missing a left hand.
+  components:
+  - type: BodyPart
+    partType: Hand
+    symmetry: Left
+  - type: Sprite
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: l_hand
+  - type: Icon
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: l_hand
+  - type: StaticPrice
+    price: 100
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Iron
+        Quantity: 20
+  - type: Cyberlimb
+    visualLayer: CyberLHand
+
+- type: entity
+  id: RightHandCyber
+  name: right cybernetic hand
+  parent: PartSilicon
+  description: A cybernetic right hand. Can be surgically attached to a patient missing a right hand.
+  components:
+  - type: BodyPart
+    partType: Hand
+    symmetry: Right
+  - type: Sprite
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: r_hand
+  - type: Icon
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: r_hand
+  - type: StaticPrice
+    price: 100
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Iron
+        Quantity: 20
+  - type: Cyberlimb
+    visualLayer: CyberRHand
+
+- type: entity
+  id: LeftLegCyber
+  name: left cybernetic leg
+  parent: PartSilicon
+  description: A cybernetic left leg. Can be surgically attached to a patient missing a left leg.
+  components:
+  - type: BodyPart
+    partType: Leg
+    symmetry: Left
+  - type: MovementBodyPart
+    sprintSpeed: 4.725
+  - type: Sprite
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: l_leg
+  - type: Icon
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: l_leg
+  - type: StaticPrice
+    price: 200
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Iron
+        Quantity: 40
+  - type: Cyberlimb
+    visualLayer: CyberLLeg
+    childPrototype: LeftFootCyber
+    childType: Foot
+
+- type: entity
+  id: RightLegCyber
+  name: right cybernetic leg
+  parent: PartSilicon
+  description: A cybernetic right leg. Can be surgically attached to a patient missing a right leg.
+  components:
+  - type: BodyPart
+    partType: Leg
+    symmetry: Right
+  - type: MovementBodyPart
+    sprintSpeed: 4.725
+  - type: Sprite
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: r_leg
+  - type: Icon
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: r_leg
+  - type: StaticPrice
+    price: 200
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Iron
+        Quantity: 40
+  - type: Cyberlimb
+    visualLayer: CyberRLeg
+    childPrototype: RightFootCyber
+    childType: Foot
+
+- type: entity
+  id: LeftFootCyber
+  name: left cybernetic foot
+  parent: PartSilicon
+  description: A cybernetic left foot. Can be surgically attached to a patient missing a left foot.
+  components:
+  - type: BodyPart
+    partType: Foot
+    symmetry: Left
+  - type: Sprite
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: l_foot
+  - type: Icon
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: l_foot
+  - type: StaticPrice
+    price: 100
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Iron
+        Quantity: 20
+  - type: Cyberlimb
+    visualLayer: CyberLFoot
+
+- type: entity
+  id: RightFootCyber
+  name: right cybernetic foot
+  parent: PartSilicon
+  description: A cybernetic right foot. Can be surgically attached to a patient missing a right foot.
+  components:
+  - type: BodyPart
+    partType: Foot
+    symmetry: Right
+  - type: Sprite
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: r_foot
+  - type: Icon
+    sprite: _Starlight/Mobs/Species/Cyberlimbs/parts.rsi
+    state: r_foot
+  - type: StaticPrice
+    price: 100
+  - type: Extractable
+    juiceSolution:
+      reagents:
+      - ReagentId: Iron
+        Quantity: 20
+  - type: Cyberlimb
+    visualLayer: CyberRFoot

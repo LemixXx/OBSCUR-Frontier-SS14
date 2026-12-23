@@ -1,0 +1,27 @@
+<Document>
+  # Нианы
+
+  <Box>
+    <GuideEntityEmbed Entity="MobMoth" Caption=""/>
+  </Box>
+
+  <!-- Frontier: moth diet
+  They can eat cotton, fabrics and clothing, but virtually none of the food that others would consider "edible". They prefer a somewhat lower temperature range than humans.
+  -->
+  Нианы могут есть хлопок и получать питание из растительных волокон, которые другие виды не переваривают. Предпочитают чуть более прохладный климат, чем люди.
+  <!-- End Frontier: moth diet -->
+  Их насекомья кровь не метаболизируется из железа, как обычная.
+
+  Крылья дают лучшую разгонную динамику при отсутствии гравитации на станции, но в открытом космосе без снаряжения они всё ещё не двигаются.
+
+  Получают [color=#1e90ff]на 30% меньше урона холодом[/color], но [color=#ffa500]на 30% больше урона ожогами и легче загораются[/color].
+
+  ## Flight
+
+  This species is capable of flight on planets and other areas with altitude. Read the Flight entry for more information.
+
+  ## Flight
+
+  This species is capable of flight on planets and other areas with altitude. Read the Flight entry for more information.
+
+</Document>

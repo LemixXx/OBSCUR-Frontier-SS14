@@ -1,0 +1,34 @@
+<Document>
+  # ЭКСПЕДИЦИОННЫЙ ШАТЛОН КЛАССА «БРИГАНД»
+  <Box>
+  <GuideEntityEmbed Entity="NFPosterContrabandLvhiPlanetCore" Caption=""/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapBrigand" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+	[color=#a4885c]Рекомендуемый экипаж:[/color] 3-6
+
+	[color=#a4885c]Тип генератора энергии:[/color] AME
+
+	[color=#a4885c]Экспедиции:[/color] Да
+
+	[color=#a4885c]Консоль IFF:[/color] Нет
+
+  «Гражданская переделка старого военного легкого фрегата времен первых дней распространения человечества к звездам. Оригинальная конструкция легкого фрегата была создана в эпоху технологий, предшествовавших сверхсветовым технологиям. Изготовлено компанией Langstad-Voigt Heavy Industries».
+
+  # Советы по управлению шаттлами LVHI Brigand
+  - Оптимальная [bold]Заданная мощность[/bold] (кВт) для генераторного агрегата составляет [color=#a4885c]35 [bold]кВт[/bold][/color]. Если вы добавили дополнительные машины, проверьте шаттл [bold]Бюро БТР[/bold], чтобы отслеживать потребляемую мощность шаттла и соответствующим образом отрегулировать [bold]Заданную мощность[/bold] генератора. Более общую информацию об электросети и других системах жизнеобеспечения см. в статьях справочника [textlink="Power" link="Power"] и [textlink="Preflight Checklist" link="PreflightChecklist"/].
+  - В кабине две кнопки: та, что в желто-черной рамке, управляет жалюзи окон. Кнопка с серой рамкой управляет мини-якорем.
+  <Box>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="EVA Access"/>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Shutters"/>
+  <GuideEntityEmbed Entity="ButtonFrameGrey" Caption="Toggle Mini Anchor"/>
+  </Box>
+  - Основы [bold]пилотирования шаттла[/bold] см. в [textlink="Piloting" link="Piloting"] и [textlink="Sector Topology" link="SectorTopology"/].
+  - Основы [bold]перевозки грузов[/bold] см. в [textlink="Cargo Hauling" link="CargoHauling"].
+  - Основы [bold]экспедиционного дайвинга[/bold] см. в [textlink="Expeditions" link="Expeditions"].
+  - Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или повышать в должности членов экипажа по своему желанию. Для получения дополнительной информации см. [textlink="Hiring" link="Hiring"].
+
+</Document>

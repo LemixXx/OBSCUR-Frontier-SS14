@@ -1,0 +1,10 @@
+# Портировано из Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - см. LEGAL.md (_Mono).
+
+ent-Magazine35mm = автозарядник цельных снарядов 25x170мм
+    .desc = Автозарядник с бесконечным запасом цельных снарядов 25x170мм. Подходит для корабельной артиллерии.
+ent-35mmCartridge = бронебойный снаряд 35x228мм
+    .desc = { ent-BaseCartridge.desc }
+ent-Magazine35mmHE = автозарядник фугасных снарядов 25x170мм
+    .desc = Автозарядник с 2000 фугасными снарядами 25x170мм. Подходит для корабельной артиллерии.
+ent-35mmCartridgeHE = фугасный снаряд 35x228мм
+    .desc = { ent-BaseCartridge.desc }

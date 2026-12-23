@@ -1,0 +1,5 @@
+# Monolith-DS ship weapon categories
+
+- type: latheCategory
+  id: ShipAmmo
+  name: lathe-category-ship-ammo

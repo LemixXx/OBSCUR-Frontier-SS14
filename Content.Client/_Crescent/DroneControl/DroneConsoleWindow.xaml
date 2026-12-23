@@ -1,0 +1,77 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                    xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                    xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+                    xmlns:ui="clr-namespace:Content.Client.Shuttles.UI"
+                    Title="{Loc 'luam-drone-console-title'}"
+                    SetSize="1000 600"
+                    MinSize="800 500">
+    <!-- LuaM: localized Title, list header and buttons.
+         OBSCUR brand: deep indigo shell + red-accent cards as the shuttle pilot console. -->
+    <PanelContainer HorizontalExpand="True" VerticalExpand="True">
+        <PanelContainer.PanelOverride>
+            <gfx:StyleBoxFlat BackgroundColor="#050510" />
+        </PanelContainer.PanelOverride>
+        <GridContainer Columns="2" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" Margin="6">
+
+            <BoxContainer Orientation="Vertical"
+                          MinWidth="250"
+                          HorizontalExpand="False"
+                          Margin="0 0 6 0">
+                <PanelContainer HorizontalExpand="True" Margin="0 0 0 4">
+                    <PanelContainer.PanelOverride>
+                        <gfx:StyleBoxFlat BackgroundColor="#0A0A1F" BorderColor="#331A3D" BorderThickness="1" />
+                    </PanelContainer.PanelOverride>
+                    <BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                        <PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                            <PanelContainer.PanelOverride>
+                                <gfx:StyleBoxFlat BackgroundColor="#CC1A1A" />
+                            </PanelContainer.PanelOverride>
+                        </PanelContainer>
+                        <Label Text="{Loc 'luam-drone-console-linked-drones'}" FontColorOverride="#FF7A7A" Align="Center" HorizontalExpand="True" ClipText="True"/>
+                    </BoxContainer>
+                </PanelContainer>
+                <PanelContainer HorizontalExpand="True" VerticalExpand="True">
+                    <PanelContainer.PanelOverride>
+                        <gfx:StyleBoxFlat BackgroundColor="#12122A" BorderColor="#331A3D" BorderThickness="1" />
+                    </PanelContainer.PanelOverride>
+                    <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True" Margin="6 4">
+                        <PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                            <PanelContainer.PanelOverride>
+                                <gfx:StyleBoxFlat BackgroundColor="#CC1A1A" />
+                            </PanelContainer.PanelOverride>
+                        </PanelContainer>
+                        <ScrollContainer VerticalExpand="True">
+                            <BoxContainer Name="DroneListContainer" Orientation="Vertical"/>
+                        </ScrollContainer>
+                    </BoxContainer>
+                </PanelContainer>
+
+                <BoxContainer Orientation="Horizontal" HorizontalAlignment="Center" Margin="0 4 0 0">
+                    <Button Name="SelectAllBtn" Text="{Loc 'luam-drone-console-select-all'}" HorizontalExpand="True" StyleClasses="OpenRight" Margin="0 0 2 0"/>
+                    <Button Name="DeselectAllBtn" Text="{Loc 'luam-drone-console-clear'}" HorizontalExpand="True" StyleClasses="OpenLeft" Margin="2 0 0 0"/>
+                </BoxContainer>
+
+                <!-- OBSCUR drones: connection/selection status + order hints.
+                     Text is set from code (state-dependent); keys live in the
+                     additive drone-console-fix.ftl locale files. -->
+                <Label Name="StatusLabel"
+                       HorizontalExpand="True"
+                       Margin="0 6 0 0"
+                       FontColorOverride="#FFB3B3"/>
+                <Label Text="{Loc 'drone-console-fix-hint'}"
+                       HorizontalExpand="True"
+                       Margin="0 4 0 0"
+                       FontColorOverride="#8A93B2"/>
+            </BoxContainer>
+
+            <!-- Mono - wrap -->
+            <LayoutContainer>
+                <ui:ShuttleNavControl Name="NavRadar"
+                                      HorizontalExpand="True"
+                                      VerticalExpand="True"
+                                      MinHeight="400"/>
+            </LayoutContainer>
+
+        </GridContainer>
+    </PanelContainer>
+</controls:FancyWindow>

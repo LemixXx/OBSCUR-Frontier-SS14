@@ -1,0 +1,79 @@
+- type: entity
+  id: WeaponTurretASM220Base # LuaM: WeaponTurretASM220 > WeaponTurretASM220Base, shared with the movable crafted version
+  abstract: true # LuaM
+  name: ASM-220 "Trident" Torpedo Rack
+  parent:
+  - BallisticArtilleryBaseCartridge # LuaM: BallisticArtilleryUnanchorableCartridge > BallisticArtilleryBaseCartridge, RequiresGrid moved to WeaponTurretASM220
+  - BallisticArtilleryTier4HP
+  description: A heavy built-in torpedo rack for cruisers which relies on manual loading, usually done at harbor. Despite this, it has the largest missiles in the sector.
+  components:
+  # LuaM-start: contextual guidebook route.
+  # LuaM-end
+  - type: StaticPrice
+    price: 10000
+  - type: Sprite
+    sprite: _Mono/Objects/ShuttleWeapons/asm220.rsi
+    layers:
+    - state: space_artillery
+  - type: Appearance
+  - type: AmmoCounter
+  - type: WirelessNetworkConnection
+    range: 500
+  - type: Gun
+    fireRate: 0.1
+    cameraRecoilScalar: 0.1
+    soundGunshot:
+      path: /Audio/Weapons/Guns/Gunshots/rocket_launcher.ogg
+    soundEmpty:
+      path: /Audio/Weapons/Guns/EmptyAlarm/smg_empty_alarm.ogg
+  - type: SpaceArtillery
+    powerChargeRate: 500
+    powerUsePassive: 2500
+    powerUseActive: 0
+  - type: BallisticAmmoProvider
+    whitelist:
+      tags:
+      - Asm220Torpedo
+    capacity: 4
+    soundInsert:
+      path: /Audio/Items/rped.ogg
+  - type: Actions
+  - type: RadarBlip
+    radarColor: "#ff9d00"
+    scale: 0.95
+    visibleFromOtherGrids: true
+  - type: ShipGunType
+    shipType: Missile
+  - type: ShipGunClass
+    shipClass: Medium
+  # LuaM-start: 12 fire control points instead of the 6 of its weapon class
+  - type: FireControllable
+    processingPowerCost: 12
+  # LuaM-end
+
+- type: entity
+  id: WeaponTurretASM220Station
+  suffix: Supercap/Station, Infinite HE, I'll kill you if you put this on a normal capital. Bolted. # LuaM: added Bolted
+  parent:
+  - WeaponTurretASM220
+  description: A heavy built-in torpedo rack for cruisers which relies on manual loading, usually done at harbor. Despite this, it has the largest missiles in the sector. This one is connected to a system for autoloading the VLS from a capital or stations reserves.
+  components:
+  - type: BallisticAmmoProvider
+    whitelist:
+      tags:
+      - Asm220Torpedo
+    capacity: 4
+    soundInsert:
+      path: /Audio/Items/rped.ogg
+    infiniteUnspawned: True
+    proto: Asm220TorpedoHE
+  - type: ShipGunClass
+    shipClass: Heavy
+# LuaM-start: mapped guns stay bolted to the grid, the movable crafted ones are in _LuaM/Entities/SpaceArtillery/movable.yml
+- type: entity
+  id: WeaponTurretASM220
+  parent: WeaponTurretASM220Base
+  suffix: Bolted
+  components:
+  - type: RequiresGrid
+# LuaM-end

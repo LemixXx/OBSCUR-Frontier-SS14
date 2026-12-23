@@ -1,0 +1,46 @@
+<Document>
+  # ИССЛЕДОВАТЕЛЬСКИЙ ШАТЛОН КЛАССА «ФЕНИКС»
+  <Box>
+    <GuideEntityEmbed Entity="ComplexXenoArtifactItem"/>
+    <GuideEntityEmbed Entity="MachineArtifactAnalyzer"/>
+    <GuideEntityEmbed Entity="ComputerTabletopAnalysisConsole"/>
+    <GuideEntityEmbed Entity="ExosuitFabricator"/>
+    <GuideEntityEmbed Entity="VendingMachineRobotics"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ShuttleMapPhoenix" Caption=""/>
+  </Box>
+
+  [color=#a4885c]Размер корабля:[/color] Большой
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 2-3
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  # Краткое описание трансфера
+  
+  «Исследовательско-спасательное судно, предназначенное для исследования дальнего космоса».
+
+  # Функции шаттла
+
+  # Наука
+
+  [textlink="Science" link="Science"/]
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

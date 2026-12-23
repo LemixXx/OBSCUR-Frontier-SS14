@@ -1,0 +1,34 @@
+<Document>
+# Письмо
+
+Используя ручку, вы можете писать на бумаге или в книгах. В каждом КПК есть запасная ручка.
+
+## Форматирование
+
+Вы можете использовать следующие знаки:
+
+- [color=tan]\[color=color\]\[\/color\][/color] — для изменения цвета текста
+  Основные цвета:
+  • [color=red]red[/color] (красный) • [color=blue]blue[/color] (синий) • [color=green]green[/color] (зелёный) • [color=yellow]yellow[/color] (жёлтый)
+  • [color=orange]orange[/color] (оранжевый) • [color=purple]purple[/color] (фиолетовый) • [color=pink]pink[/color] (розовый) • [color=cyan]cyan[/color] (бирюзовый)
+  • [color=lime]lime[/color] (лайм) • [color=brown]brown[/color] (коричневый) • [color=gray]gray[/color] (серый) • [color=black]black[/color] (чёрный)
+  • [color=white]white[/color] (белый) • [color=gold]gold[/color] (золотой) • [color=silver]silver[/color] (серебряный) • [color=tan]tan[/color] (загар)
+- [color=tan]\[head=n\]\[\/head\][/color] — где [italic]n[/italic] — уровень заголовка (1 – 3)
+- [color=tan]\[bullet\/\][/color] — для вставки маркера (полезно для списков)
+- [color=tan][bold]\[bold\]\[\/bold\][/bold][/color], [color=tan][italic]\[italic\]\[\/italic\][/italic][/color] — для выделения
+<!-- DS14-start -->
+- [color=tan]\[shift\]\[\/shift\][/color] — чтобы убрать дополнительный межстрочный интервал внутри блока
+- [color=tan]\[small=n\]\[\/small\][/color] — где [italic]n[/italic] степень уменьшения текста (1 – 6; минимальный размер 6 пикселей)
+- [color=tan]\[conf=n\]\[\/conf\][/color] — где [italic]n[/italic] сила неровного торопливого почерка (1 – 10; рисунок одинаков для всех)
+- [color=tan]\[cut\]\[\/cut\][/color] — чтобы перечеркнуть текст сплошной линией
+- [color=tan]\[uline\]\[\/uline\][/color] — чтобы подчеркнуть текст сплошной линией
+<!-- DS14-end -->
+
+Вы можете комбинировать теги [bold][italic]жирного и курсивного[/italic][/bold], или использовать сокращение [color=tan][bolditalic]\[bolditalic\][/bolditalic][/color].
+
+Цвет поддерживает как шестнадцатеричные значения, так и большинство названий HTML цветов. Например:
+
+- [color=#ff0000]\[color=#ff0000\]\[\/color\][/color]
+- [color=red]\[color=red\]\[\/color\][/color]
+
+</Document>

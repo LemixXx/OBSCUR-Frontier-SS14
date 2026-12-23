@@ -1,0 +1,114 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_Goobstation).
+- type: entity
+  id: PartTajaran
+  parent: [BaseItem, BasePart] # Frontier: consistency with BasePart parts
+  name: "Tajaran body part"
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Mobs/Species/Tajaran/parts.rsi
+  - type: Icon
+    sprite: _Goobstation/Mobs/Species/Tajaran/parts.rsi
+  - type: BodyPart
+  - type: Damageable
+    damageModifierSet: Tajaran
+
+- type: entity
+  id: TorsoTajaran
+  name: tajaran torso
+  parent: [PartTajaran, BaseTorso]
+  components:
+  - type: Sprite
+    state: "torso_m"
+  - type: Icon
+    state: "torso_m"
+
+- type: entity
+  id: HeadTajaran
+  name: tajaran head
+  parent: [PartTajaran, BaseHead]
+  components:
+  - type: Sprite
+    state: "head_m"
+  - type: Icon
+    state: "head_m"
+
+- type: entity
+  id: LeftArmTajaran
+  name: left tajaran arm
+  parent: [PartTajaran, BaseLeftArm]
+  components:
+  - type: Sprite
+    state: "l_arm"
+  - type: Icon
+    state: "l_arm"
+
+- type: entity
+  id: RightArmTajaran
+  name: right tajaran arm
+  parent: [PartTajaran, BaseRightArm]
+  components:
+  - type: Sprite
+    state: "r_arm"
+  - type: Icon
+    state: "r_arm"
+
+- type: entity
+  id: LeftHandTajaran
+  name: left tajaran hand
+  parent: [PartTajaran, BaseLeftHand]
+  components:
+  - type: Sprite
+    state: "l_hand"
+  - type: Icon
+    state: "l_hand"
+
+- type: entity
+  id: RightHandTajaran
+  name: right tajaran hand
+  parent: [PartTajaran, BaseRightHand]
+  components:
+  - type: Sprite
+    state: "r_hand"
+  - type: Icon
+    state: "r_hand"
+
+- type: entity
+  id: LeftLegTajaran
+  name: left tajaran leg
+  parent: [PartTajaran, BaseLeftLeg]
+  components:
+  - type: Sprite
+    state: "l_leg"
+  - type: Icon
+    state: "l_leg"
+
+- type: entity
+  id: RightLegTajaran
+  name: right tajaran leg
+  parent: [PartTajaran, BaseRightLeg]
+  components:
+  - type: Sprite
+    state: "r_leg"
+  - type: Icon
+    state: "r_leg"
+
+- type: entity
+  id: LeftFootTajaran
+  name: left tajaran foot
+  parent: [PartTajaran, BaseLeftFoot]
+  components:
+  - type: Sprite
+    state: "l_foot"
+  - type: Icon
+    state: "l_foot"
+
+- type: entity
+  id: RightFootTajaran
+  name: right tajaran foot
+  parent: [PartTajaran, BaseRightFoot]
+  components:
+  - type: Sprite
+    state: "r_foot"
+  - type: Icon
+    state: "r_foot"

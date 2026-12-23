@@ -1,0 +1,69 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Frontier adaptation: only the Cowboy + generic modifier traits whose systems were ported.
+# Donor-only dependencies dropped: IPC speciesBlacklist (no IPC species here),
+# Hemophilia mutual exclusion (trait not ported), SeverIntegrity/SharpEye traits
+# (need Shitmed sever integrity / Mono focus toggle respectively).
+
+- type: trait
+  id: Cowboy
+  name: trait-luam-cowboy-name
+  description: trait-luam-cowboy-desc
+  category: Physical
+  cost: 0
+  components:
+  - type: Cowboy
+
+- type: trait
+  id: LuaMEnhancedMotorics
+  name: trait-luam-enhanced-motorics-name
+  description: trait-luam-enhanced-motorics-desc
+  category: Physical
+  cost: 2
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: DoAfterDelayMultiplier
+    multiplier: 0.7
+
+- type: trait
+  id: LuaMSyntheticLeukocytes
+  name: trait-luam-synthetic-leukocytes-name
+  description: trait-luam-synthetic-leukocytes-desc
+  category: Physical
+  cost: 4
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: BloodRecoveryModifier
+    bleedReductionMultiplier: 3
+    bloodlossDamageMultiplier: 0.4
+
+- type: trait
+  id: LuaMAthletic
+  name: trait-luam-athletic-name
+  description: trait-luam-athletic-desc
+  category: Physical
+  cost: 12
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: TraitSpeedModifier
+    walkModifier: 1.1
+    sprintModifier: 1.1
+  - type: NoSlip
+
+- type: trait
+  id: LuaMFastMetabolism
+  name: trait-luam-fast-metabolism-name
+  description: trait-luam-fast-metabolism-desc
+  category: Physical
+  cost: 8
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: MetabolismSpeedModifier
+    rateMultiplier: 1.25

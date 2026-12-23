@@ -1,0 +1,323 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                           xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                           xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+                           xmlns:shipyard="clr-namespace:Content.Client._NF.Shipyard.UI"
+                           SetSize="1280 760"
+                           MinSize="1000 600">
+    <PanelContainer HorizontalExpand="True" VerticalExpand="True">
+        <PanelContainer.PanelOverride>
+            <gfx:StyleBoxFlat BackgroundColor="#0A0F10" />
+        </PanelContainer.PanelOverride>
+        <BoxContainer Orientation="Vertical" Margin="8">
+            <!-- Header -->
+            <PanelContainer HorizontalExpand="True" Margin="0 0 0 6">
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0F1618" BorderColor="#2A3A3D" BorderThickness="1" />
+                </PanelContainer.PanelOverride>
+                <BoxContainer Orientation="Vertical" Margin="8 5">
+                    <PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#E0407A" />
+                        </PanelContainer.PanelOverride>
+                    </PanelContainer>
+                    <BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+                        <Label Name="HeaderTitle"
+                               Text="{Loc 'hud-shipyard-title'}"
+                               FontColorOverride="#39D0C3" />
+                        <Label Name="HeaderSubtitle"
+                               Text=""
+                               FontColorOverride="#93A5A3"
+                               HorizontalExpand="True"
+                               Align="Right"
+                               Margin="8 0 0 0"
+                               ClipText="True" />
+                    </BoxContainer>
+                </BoxContainer>
+            </PanelContainer>
+
+            <!-- Main three columns -->
+            <BoxContainer Orientation="Horizontal" VerticalExpand="True">
+                <!-- Left: catalog -->
+                <PanelContainer MinSize="300 0" Margin="0 0 6 0">
+                    <PanelContainer.PanelOverride>
+                        <gfx:StyleBoxFlat BackgroundColor="#0F1618" BorderColor="#2A3A3D" BorderThickness="1" />
+                    </PanelContainer.PanelOverride>
+                    <BoxContainer Orientation="Vertical" Margin="7">
+                        <LineEdit Name="SearchBar"
+                                  PlaceHolder="{Loc 'hud-shipyard-search-placeholder'}"
+                                  HorizontalExpand="True" />
+                        <OptionButton Name="Categories"
+                                      Prefix="{Loc 'shipyard-console-menu-size-label'}"
+                                      HorizontalExpand="True"
+                                      Margin="0 6 0 0" />
+                        <OptionButton Name="Classes"
+                                      Prefix="{Loc 'shipyard-console-menu-class-label'}"
+                                      HorizontalExpand="True"
+                                      Margin="0 4 0 0" />
+                        <OptionButton Name="Engines"
+                                      Prefix="{Loc 'shipyard-console-menu-engine-label'}"
+                                      HorizontalExpand="True"
+                                      Margin="0 4 0 0" />
+                        <OptionButton Name="SortBy"
+                                      Prefix="{Loc 'shipyard-console-menu-sortby-label'}"
+                                      HorizontalExpand="True"
+                                      Visible="False" />
+                        <Label Name="CatalogTitle"
+                               Text=""
+                               FontColorOverride="#39D0C3"
+                               Margin="0 8 0 4"
+                               ClipText="True" />
+                        <ScrollContainer HorizontalExpand="True" VerticalExpand="True">
+                            <BoxContainer Name="Vessels"
+                                          Orientation="Vertical"
+                                          HorizontalExpand="True"
+                                          VerticalExpand="True">
+                                <!-- Vessels get added here by code -->
+                            </BoxContainer>
+                        </ScrollContainer>
+                    </BoxContainer>
+                </PanelContainer>
+
+                <!-- Center: preview (PanelContainer stacks all children over the preview) -->
+                <PanelContainer HorizontalExpand="True" VerticalExpand="True" Margin="0 0 6 0">
+                    <PanelContainer.PanelOverride>
+                        <gfx:StyleBoxFlat BackgroundColor="#0F1618" BorderColor="#2A3A3D" BorderThickness="1" />
+                    </PanelContainer.PanelOverride>
+                    <shipyard:VesselPreviewControl Name="VesselPreview"
+                                                   Access="Public"
+                                                   HorizontalExpand="True"
+                                                   VerticalExpand="True" />
+                    <Label Name="PreviewPlaceholder"
+                           Text="{Loc 'hud-shipyard-select-vessel'}"
+                           FontColorOverride="#93A5A3"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"
+                           MouseFilter="Ignore" />
+                    <BoxContainer Orientation="Vertical" Margin="8" MouseFilter="Ignore">
+                        <BoxContainer Orientation="Vertical" MouseFilter="Ignore">
+                            <Label Name="PreviewTitle"
+                                   Text=""
+                                   FontColorOverride="#39D0C3"
+                                   MouseFilter="Ignore"
+                                   ClipText="True" />
+                            <Label Name="PreviewSubtitle"
+                                   Text=""
+                                   FontColorOverride="#93A5A3"
+                                   MouseFilter="Ignore"
+                                   ClipText="True" />
+                        </BoxContainer>
+                        <Control VerticalExpand="True" MouseFilter="Ignore" />
+                        <BoxContainer Orientation="Horizontal"
+                                      HorizontalAlignment="Right"
+                                      MouseFilter="Ignore">
+                            <Button Name="FitPreviewButton"
+                                    Access="Public"
+                                    Text="{Loc 'hud-shipyard-zoom-fit'}"
+                                    Margin="0 0 6 0" />
+                            <Button Name="ZoomOutButton"
+                                    Access="Public"
+                                    Text="{Loc 'hud-shipyard-zoom-out'}"
+                                    MinWidth="36"
+                                    Margin="0 0 6 0" />
+                            <Button Name="ZoomInButton"
+                                    Access="Public"
+                                    Text="{Loc 'hud-shipyard-zoom-in'}"
+                                    MinWidth="36" />
+                        </BoxContainer>
+                    </BoxContainer>
+                </PanelContainer>
+
+                <!-- Right: details (fixed width: selection/text changes must not shift the dock map) -->
+                <PanelContainer MinWidth="340" MaxWidth="340">
+                    <PanelContainer.PanelOverride>
+                        <gfx:StyleBoxFlat BackgroundColor="#0F1618" BorderColor="#2A3A3D" BorderThickness="1" />
+                    </PanelContainer.PanelOverride>
+                    <ScrollContainer HorizontalExpand="True" VerticalExpand="True">
+                        <BoxContainer Orientation="Vertical" Margin="7" HorizontalExpand="True" MaxWidth="312">
+                            <BoxContainer Orientation="Horizontal">
+                                <Label Text="{Loc 'hud-shipyard-stat-size'}"
+                                       FontColorOverride="#93A5A3"
+                                       HorizontalExpand="True" />
+                                <Label Name="StatSizeValue" Text="—" Align="Right" ClipText="True" />
+                            </BoxContainer>
+                            <BoxContainer Orientation="Horizontal" Margin="0 3 0 0">
+                                <Label Text="{Loc 'hud-shipyard-stat-class'}"
+                                       FontColorOverride="#93A5A3"
+                                       HorizontalExpand="True" />
+                                <Label Name="StatClassValue" Text="—" Align="Right" ClipText="True" />
+                            </BoxContainer>
+                            <BoxContainer Orientation="Horizontal" Margin="0 3 0 0">
+                                <Label Text="{Loc 'hud-shipyard-stat-engine'}"
+                                       FontColorOverride="#93A5A3"
+                                       HorizontalExpand="True" />
+                                <Label Name="StatEngineValue" Text="—" Align="Right" ClipText="True" />
+                            </BoxContainer>
+                            <BoxContainer Orientation="Horizontal" Margin="0 3 0 0">
+                                <Label Text="{Loc 'hud-shipyard-stat-available'}"
+                                       FontColorOverride="#93A5A3"
+                                       HorizontalExpand="True" />
+                                <Label Name="StatAvailableValue" Text="—" Align="Right" ClipText="True" />
+                            </BoxContainer>
+
+                            <Label Text="{Loc 'hud-shipyard-description-title'}"
+                                   FontColorOverride="#39D0C3"
+                                   Margin="0 10 0 3" />
+                            <ScrollContainer MaxHeight="120" Margin="0 0 0 0">
+                                <RichTextLabel Name="PreviewDescription"
+                                       Text=""
+                                       HorizontalExpand="True" />
+                            </ScrollContainer>
+
+                            <Button Name="GuidebookButton"
+                                    Access="Public"
+                                    Text="{Loc 'shipyard-console-guidebook'}"
+                                    HorizontalAlignment="Left"
+                                    Margin="0 8 0 0" />
+
+                            <BoxContainer Name="CustomAtmosContainer" Orientation="Vertical" Margin="0 8 0 0">
+                                <shipyard:AtmosOptionButton Name="Atmosphere"
+                                                            Access="Public"
+                                                            Prefix="{Loc 'shipyard-console-menu-atmos-label'}"
+                                                            HorizontalExpand="True"
+                                                            HorizontalAlignment="Left"
+                                                            MinWidth="180"
+                                                            MaxWidth="300" />
+                            </BoxContainer>
+
+                            <Label Text="{Loc 'hud-shipyard-dock-title'}"
+                                   FontColorOverride="#39D0C3"
+                                   Margin="0 10 0 3" />
+                            <BoxContainer Orientation="Horizontal" Margin="0 0 0 3">
+                                <Label Text="{Loc 'shipyard-dock-map-title'}"
+                                       FontColorOverride="#93A5A3"
+                                       HorizontalExpand="True"
+                                       ClipText="True" />
+                                <Button Name="FitDockMapButton"
+                                        Access="Public"
+                                        Text="{Loc 'shipyard-preview-fit'}" />
+                            </BoxContainer>
+                            <shipyard:StationDockMapControl Name="StationMap"
+                                                            Access="Public"
+                                                            HorizontalExpand="True"
+                                                            HorizontalAlignment="Stretch"
+                                                            MinSize="260 200"
+                                                            MaxWidth="312"
+                                                            MaxHeight="200" />
+                            <RichTextLabel Name="DockHint"
+                                   Text=""
+                                   Margin="0 4 0 0" />
+                            <Label Text="{Loc 'shipyard-dock-map-hint'}"
+                                   FontColorOverride="#93A5A3"
+                                   Margin="0 2 0 0" />
+                        </BoxContainer>
+                    </ScrollContainer>
+                </PanelContainer>
+            </BoxContainer>
+
+            <!-- Actions -->
+            <PanelContainer HorizontalExpand="True" Margin="0 6 0 4">
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0F1618" BorderColor="#2A3A3D" BorderThickness="1" />
+                </PanelContainer.PanelOverride>
+                <BoxContainer Orientation="Horizontal" Margin="8">
+                    <BoxContainer Orientation="Vertical" Margin="0 0 8 0">
+                        <Button Name="TargetIdButton"
+                                Access="Public"
+                                MinWidth="130"
+                                MinHeight="38" />
+                        <Label Name="NoIdHintLabel"
+                               Text="{Loc 'hud-shipyard-hint-no-id-short'}"
+                               FontColorOverride="#E0B020"
+                               Margin="0 3 0 0" />
+                    </BoxContainer>
+                    <controls:ConfirmButton Name="PurchaseButton"
+                                            Access="Public"
+                                            Text="{Loc 'hud-shipyard-action-purchase'}"
+                                            MinWidth="150"
+                                            MinHeight="38"
+                                            Margin="0 0 8 0" />
+                    <controls:ConfirmButton Name="SellShipButton"
+                                            Access="Public"
+                                            Text="{Loc 'hud-shipyard-action-sell'}"
+                                            MinWidth="120"
+                                            MinHeight="38"
+                                            Margin="0 0 8 0" />
+                    <controls:ConfirmButton Name="DetachButton"
+                                            Access="Public"
+                                            Text="{Loc 'hud-shipyard-action-detach'}"
+                                            MinWidth="110"
+                                            MinHeight="38"
+                                            Margin="0 0 8 0" />
+                    <controls:ConfirmButton Name="ResaveBlueprintButton"
+                                            Access="Public"
+                                            Text="{Loc 'hud-shipyard-action-resave'}"
+                                            MinWidth="170"
+                                            MinHeight="38"
+                                            Margin="0 0 8 0" />
+                    <controls:ConfirmButton Name="InstantRepairButton"
+                                            Access="Public"
+                                            Text="{Loc 'hud-shipyard-action-repair'}"
+                                            MinWidth="170"
+                                            MinHeight="38" />
+                    <BoxContainer Orientation="Vertical"
+                                  HorizontalAlignment="Right"
+                                  HorizontalExpand="True"
+                                  Margin="12 0 0 0">
+                        <Label Name="CostTitle"
+                               Text="{Loc 'hud-shipyard-cost-title'}"
+                               FontColorOverride="#93A5A3"
+                               Align="Right" />
+                        <Label Name="CostValue"
+                               Text="$0"
+                               FontColorOverride="#39D0C3"
+                               Align="Right" />
+                    </BoxContainer>
+                </BoxContainer>
+            </PanelContainer>
+
+            <!-- Account / deed / rename -->
+            <PanelContainer HorizontalExpand="True" Margin="0 0 0 4">
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0F1618" BorderColor="#2A3A3D" BorderThickness="1" />
+                </PanelContainer.PanelOverride>
+                <BoxContainer Orientation="Horizontal" Margin="8">
+                    <BoxContainer Orientation="Vertical" HorizontalExpand="True">
+                        <Label Name="BalanceLabel"
+                               Text="{Loc 'shipyard-console-no-bank'}"
+                               FontColorOverride="#D9E6E3" />
+                        <Label Name="RegisteredShuttleLabel"
+                               Text=""
+                               FontColorOverride="#D9E6E3"
+                               Margin="0 2 0 0" />
+                        <Label Name="ShipAppraisalLabel"
+                               Text=""
+                               FontColorOverride="#93A5A3"
+                               Margin="0 2 0 0" />
+                    </BoxContainer>
+                    <BoxContainer Orientation="Horizontal" VerticalAlignment="Center">
+                        <LineEdit Name="RenameInput"
+                                  PlaceHolder="{Loc 'hud-shipyard-rename-placeholder'}"
+                                  MinWidth="200" />
+                        <Button Name="RenameButton"
+                                Access="Public"
+                                Text="{Loc 'hud-shipyard-action-rename'}"
+                                Margin="6 0 0 0" />
+                    </BoxContainer>
+                </BoxContainer>
+            </PanelContainer>
+
+            <!-- Context hint + version -->
+            <BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+                <Label Name="HintLabel"
+                       Text=""
+                       FontColorOverride="#93A5A3"
+                       HorizontalExpand="True"
+                       ClipText="True" />
+                <Label Name="VersionLabel"
+                       Text="{Loc 'hud-shipyard-version'}"
+                       FontColorOverride="#5B6B6E"
+                       Margin="8 0 0 0" />
+            </BoxContainer>
+        </BoxContainer>
+    </PanelContainer>
+</controls:FancyWindow>

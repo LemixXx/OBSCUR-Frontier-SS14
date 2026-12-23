@@ -1,0 +1,45 @@
+# Author Info
+# GitHub: crystalHex (https://github.com/crystalHex)
+# Discord: ???
+
+# Maintainer Info
+# GitHub: none
+# Discord: none
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Dragonfly
+  parent: BaseVessel
+  name: DYS Dragonfly
+  description: Модульное спасательное судно, сваренное из переоборудованных корпусов меньшего размера.
+  price: 68500
+  minPriceMarkup: 1.1
+  category: Medium
+  group: Expedition
+  shuttlePath: /Maps/_NF/Shuttles/Expedition/dragonfly.yml
+  guidebookPage: ShipyardDragonfly
+  class:
+  - Expedition
+  engine:
+  - AME
+
+- type: gameMap
+  id: Dragonfly
+  mapName: 'DYS Dragonfly'
+  mapPath: /Maps/_NF/Shuttles/Expedition/dragonfly.yml
+  minPlayers: 0
+  stations:
+    Dragonfly:
+      stationProto: StandardFrontierExpeditionVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Dragonfly {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

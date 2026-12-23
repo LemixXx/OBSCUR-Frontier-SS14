@@ -1,0 +1,55 @@
+# Monolith-DS (Monolith) - personal shields. See LEGAL.md attribution table.
+# Frontier adaptation: donor fractional hardsuits and the
+# ClothingOuterHardsuitBaseNoPlateholder variant (GuideHelp, Goobstation sounds,
+# ArmorPlate storage) are not ported; one neutral carrier hardsuit below uses
+# our existing ClothingOuterHardsuitBase and atmospherics sprite/helmet.
+- type: entity
+  abstract: true
+  id: MonoEnergyShieldClothing
+  components:
+  - type: PersonalShield
+    shield:
+      requiredSlot: OUTERCLOTHING
+      maxCharge: 300
+      regenRate: 3
+      spinupTime: 1
+      breakCooldown: 15
+      powerDraw: 0.5
+  - type: ItemToggle
+    onUse: false
+    onAltUse: true
+    onActivate: false
+    soundActivate:
+      path: /Audio/Weapons/ebladeon.ogg
+    soundDeactivate:
+      path: /Audio/Weapons/ebladeoff.ogg
+    soundFailToActivate:
+      path: /Audio/Machines/button.ogg
+      params:
+        variation: 0.250
+  - type: Battery
+    maxCharge: 40
+    startingCharge: 40
+  - type: BatterySelfRecharger
+    autoRecharge: true
+    autoRechargeRate: 4
+  - type: ActionGrant
+    actions:
+    - ActionActivatePersonalShield
+  - type: ItemActionGrant
+    actions:
+    - ActionActivatePersonalShield
+
+# Neutral carrier: our hardsuit base + personal shield, atmospherics sprite/helmet.
+- type: entity
+  parent: [ClothingOuterHardsuitBase, MonoEnergyShieldClothing]
+  id: ClothingOuterHardsuitEnergyShield
+  name: energy shield hardsuit
+  description: A hardsuit fitted with a personal energy shield generator. The shield slowly consumes battery charge while active.
+  components:
+  - type: Sprite
+    sprite: Clothing/OuterClothing/Hardsuits/atmospherics.rsi
+  - type: Clothing
+    sprite: Clothing/OuterClothing/Hardsuits/atmospherics.rsi
+  - type: ToggleableClothing
+    clothingPrototype: ClothingHeadHelmetHardsuitAtmos

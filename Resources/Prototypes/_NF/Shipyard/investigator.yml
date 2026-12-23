@@ -1,0 +1,45 @@
+# Author Info
+# GitHub: UbaserB (https://github.com/UbaserB)
+# Discord: ???
+
+# Maintainer Info
+# GitHub: ???
+# Discord: ???
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Investigator
+  parent: BaseVessel
+  name: NR Investigator
+  description: Средний исследовательский шаттл, предназначенный для ксеноархеологических исследований.
+  price: 49000 #44144 + 10%
+  category: Medium
+  group: Shipyard
+  shuttlePath: /Maps/_NF/Shuttles/investigator.yml
+  guidebookPage: ShipyardInvestigator
+  class:
+  - Science
+  engine:
+  - Solar
+  - Uranium
+
+- type: gameMap
+  id: Investigator
+  mapName: 'NR Investigator'
+  mapPath: /Maps/_NF/Shuttles/investigator.yml
+  minPlayers: 0
+  stations:
+    Investigator:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Investigator {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

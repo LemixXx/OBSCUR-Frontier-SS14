@@ -1,0 +1,57 @@
+- type: soundCollection
+  id: 120mmAutocannonAK820
+  files:
+  - /Audio/Weapons/Guns/Gunshots/ship_perforator.ogg
+  - /Audio/Weapons/Guns/Gunshots/ship_duster.ogg
+  - /Audio/Weapons/Guns/Gunshots/ship_friendship.ogg
+
+- type: soundCollection
+  id: ShipGunMjolnir
+  files:
+  - /Audio/_Mono/Weapons/Guns/Gunshots/uaf_57mm.ogg
+  - /Audio/_Mono/Weapons/Guns/Gunshots/slammer.ogg
+  - /Audio/_Mono/Weapons/Guns/Gunshots/leviathan_fire.ogg
+  - /Audio/_Mono/Weapons/Guns/Gunshots/120mm_mortar.ogg
+  - /Audio/_Mono/Weapons/Guns/Gunshots/cannon.ogg
+
+- type: soundCollection
+  id: ShipGunGenericBig
+  files:
+  - /Audio/Weapons/Guns/Gunshots/ship_perforator.ogg
+  - /Audio/Weapons/Guns/Gunshots/ship_svalinn.ogg
+  - /Audio/_Mono/Weapons/Guns/Gunshots/cannon.ogg
+
+- type: soundCollection
+  id: ShipGunGenericMedium
+  files:
+  - /Audio/Weapons/Guns/Gunshots/ship_duster.ogg
+  - /Audio/Weapons/Guns/Gunshots/ship_friendship.ogg
+  - /Audio/Weapons/Guns/Gunshots/ship_perforator.ogg
+
+- type: soundCollection
+  id: ShipGunGenericSmall
+  files:
+  - /Audio/Weapons/Guns/Gunshots/ship_friendship.ogg
+  - /Audio/Weapons/Guns/Gunshots/ship_duster.ogg
+  - /Audio/Weapons/Guns/Gunshots/ship_perforator.ogg
+
+- type: soundCollection
+  id: ShipGunGenericSmallAlt
+  files:
+  - /Audio/Weapons/Guns/Gunshots/ship_duster.ogg
+  - /Audio/Weapons/Guns/Gunshots/ship_friendship.ogg
+  - /Audio/Weapons/Guns/Gunshots/rocket_launcher.ogg
+
+- type: soundCollection
+  id: ShipGunGenericTiny
+  files:
+  - /Audio/Weapons/Guns/Gunshots/ship_duster.ogg
+  - /Audio/Weapons/Guns/Gunshots/ship_friendship.ogg
+  - /Audio/Weapons/Guns/Gunshots/ship_perforator.ogg
+
+- type: soundCollection
+  id: ShipGunGenericMissile
+  files:
+  - /Audio/Weapons/Guns/Gunshots/rocket_launcher.ogg
+  - /Audio/Weapons/Guns/Gunshots/rpgfire.ogg
+  - /Audio/Weapons/Guns/Gunshots/grenade_launcher.ogg

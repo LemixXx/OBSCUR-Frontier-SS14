@@ -1,0 +1,308 @@
+- type: cargoProduct
+  id: CrateMedicalSurgery
+  icon:
+    sprite: Structures/Storage/Crates/surgery.rsi
+    state: icon
+  product: CrateMedicalSurgery
+  cost: 3000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrel
+  name: бочка (пустая)
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/white.rsi
+    state: icon
+  product: MetalBarrelWhite
+  cost: 2000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelCarbon
+  name: бочка с углеродом
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/black.rsi
+    state: icon
+  product: ChemicalBarrelCarbon
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelIodine
+  name: бочка с йодом
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/red.rsi
+    state: icon
+  product: ChemicalBarrelIodine
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelFluorine
+  name: бочка с фтором
+#  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/blue.rsi
+    state: icon
+  product: ChemicalBarrelFluorine
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelChlorine
+  name: бочка с хлором
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/green.rsi
+    state: icon
+  product: ChemicalBarrelChlorine
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelAluminium
+  name: бочка из алюминия
+#  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/white.rsi
+    state: icon
+  product: ChemicalBarrelAluminium
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelPhosphorus
+  name: бочка с фосфором
+#  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/red.rsi
+    state: icon
+  product: ChemicalBarrelPhosphorus
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelSulfur
+  name: бочка с серой
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/yellow.rsi
+    state: icon
+  product: ChemicalBarrelSulfur
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelSilicon
+  name: бочка из кремния
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/black.rsi
+    state: icon
+  product: ChemicalBarrelSilicon
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelHydrogen
+  name: бочка с водородом
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/white.rsi
+    state: icon
+  product: ChemicalBarrelHydrogen
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelLithium
+  name: бочка с литием
+#  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/grey.rsi
+    state: icon
+  product: ChemicalBarrelLithium
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelSodium
+  name: бочка натрия
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/grey.rsi
+    state: icon
+  product: ChemicalBarrelSodium
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelPotassium
+  name: бочка с калием
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/yellow.rsi
+    state: icon
+  product: ChemicalBarrelPotassium
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelRadium
+  name: бочка с радием
+#  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/green.rsi
+    state: icon
+  product: ChemicalBarrelRadium
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelIron
+  name: железная бочка
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/grey.rsi
+    state: icon
+  product: ChemicalBarrelIron
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelCopper
+  name: бочка из меди
+#  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/red.rsi
+    state: icon
+  product: ChemicalBarrelCopper
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelGold
+  name: бочка с золотом
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/yellow.rsi
+    state: icon
+  product: ChemicalBarrelGold
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelMercury
+  name: бочка с ртутью
+#  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/grey.rsi
+    state: icon
+  product: ChemicalBarrelMercury
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelSilver
+  name: бочка из серебра
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/white.rsi
+    state: icon
+  product: ChemicalBarrelSilver
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelEthanol
+  name: бочка этанола
+#  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/blue.rsi
+    state: icon
+  product: ChemicalBarrelEthanol
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelSugar
+  name: бочка с сахаром
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/white.rsi
+    state: icon
+  product: ChemicalBarrelSugar
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelNitrogen
+  name: бочка с азотом
+#  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/red.rsi
+    state: icon
+  product: ChemicalBarrelNitrogen
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelOxygen
+  name: бочка с кислородом
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/blue.rsi
+    state: icon
+  product: ChemicalBarrelOxygen
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelOil
+  name: баррель нефти
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/black.rsi
+    state: icon
+  product: ChemicalBarrelOil
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market
+
+- type: cargoProduct
+  id: CargoBarrelDiethylamine
+  name: бочка с диэтиламином
+  abstract: true
+  icon:
+    sprite: _NF/Objects/Storage/Barrels/green.rsi
+    state: icon
+  product: ChemicalBarrelDiethylamine
+  cost: 5000
+  category: cargoproduct-category-name-medical
+  group: market

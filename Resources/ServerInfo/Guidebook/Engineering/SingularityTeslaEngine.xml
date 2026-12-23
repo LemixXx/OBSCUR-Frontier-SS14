@@ -1,0 +1,87 @@
+<Document>
+  # Сингулярный / Тесла-двигатель
+
+  Эти двигатели способны дать станции практически [color=#a4885c]бесконечную мощность[/color] на всю смену — бесценный актив.
+
+  Но так же легко могут [color=red]уничтожить станцию[/color], поэтому требуют тщательной подготовки и контроля, чтобы не допустить [bold]побега[/bold].
+
+  # Подготовка
+  Базовые шаги схожи, но подсистемы и требования различаются.
+
+  ## Поле удержания
+  Много тайловое лучевое поле, которое отталкивает сингу или Теслу, не давая им уйти.
+
+  Лазеры эмиттеров и само поле наносят урон и могут отбросить в открытый космос — [color=#a4885c]не касайтесь[/color] активных узлов.
+
+  <Box>
+    <GuideEntityEmbed Entity="Emitter"/>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator"/>
+    <GuideEntityEmbed Entity="ContainmentField"/>
+  </Box>
+
+  Поля формируются между включенными генераторами поля удержания, которые питаются от эмиттеров.
+
+  Генератор поля сформирует поле, если:
+  - он включен;
+  - другой генератор находится в пределах 8 тайлов;
+  - генераторы стоят на одной кардинальной оси.
+
+  Максимальная длина поля — 7 тайлов.
+
+  Включение генератора — взаимодействием [color=yellow][bold][keybind="Use"][/bold][/color]. Он не работает, если выключен, даже под ударом эмиттера.
+
+  У генератора есть внутренний запас энергии, набираемый ударами эмиттера. Когда запас достаточен, появляется поле. Энергия постепенно распадается, поле исчезает с задержкой. Пока поле активно, генератор нельзя выключить или открепить — ждите распада.
+
+  <Box>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
+  </Box>
+
+  ## Эмиттеры
+  Устройства, питающие генераторы поля.
+
+  <Box>
+    <GuideEntityEmbed Entity="Emitter"/>
+  </Box>
+
+  Подключаются к MV-кабелю и стреляют лазерами, пока запитаны и включены.
+  Рекомендуется [color=#a4885c]заблокировать[/color] эмиттеры с помощью [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color], чтобы злоумышленники не выключили поле.
+
+  ## Ускоритель частиц
+  Многотайловая конструкция, запускающая ускоренные частицы из эмиттеров.
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEndCap" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorFuelChamber" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="CableMV" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorPowerBox" Caption="" Margin="0"/>
+  </Box>
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterStarboard" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterFore" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ParticleAcceleratorEmitterPort" Caption="" Margin="0"/>
+  </Box>
+
+  На некоторых станциях PA уже наполовину собран. Чтобы завершить:
+  - убедитесь, что под PA power box проложен MV-кабель;
+  - заанкорьте все части;
+  - добавьте LV-кабель к каждой части;
+  - закрутите панели отвёрткой;
+  - [color=#a4885c]отсканируйте узлы[/color] на пульте — без скана PA не работает; если «Incomplete», ищите, чего не хватает.
+
+  <Box>
+    <GuideEntityEmbed Entity="ParticleAcceleratorControlBox"/>
+  </Box>
+
+</Document>

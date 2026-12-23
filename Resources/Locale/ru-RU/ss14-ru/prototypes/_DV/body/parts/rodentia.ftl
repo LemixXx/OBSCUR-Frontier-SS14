@@ -1,0 +1,25 @@
+# Russian localization. Portions adapted from Monolith-DS (AGPL 3.0) community translations; see LEGAL.md and ATTRIBUTION.txt.
+ent-PartRodentia = часть тела раткина
+    .desc = { ent-BasePart.desc }
+ent-TorsoRodentia = туловище раткина
+    .desc = { ent-PartRodentia.desc }
+ent-HeadRodentia = голова раткина
+    .desc = { ent-PartRodentia.desc }
+ent-LeftArmRodentia = левая рука раткина
+    .desc = { ent-PartRodentia.desc }
+ent-RightArmRodentia = правая рука раткина
+    .desc = { ent-PartRodentia.desc }
+ent-LeftHandRodentia = левая лапка раткина
+    .desc = { ent-PartRodentia.desc }
+ent-RightHandRodentia = правая лапка раткина
+    .desc = { ent-PartRodentia.desc }
+ent-LeftLegRodentia = левая нога раткина
+    .desc = { ent-PartRodentia.desc }
+ent-RightLegRodentia = правая нога раткина
+    .desc = { ent-PartRodentia.desc }
+ent-LeftFootRodentia = левая ступня раткина
+    .desc = { ent-PartRodentia.desc }
+ent-RightFootRodentia = правая ступня раткина
+    .desc = { ent-PartRodentia.desc }
+ent-PartRodentiaBase = { ent-BaseItem }
+    .desc = { ent-BaseItem.desc }

@@ -1,0 +1,9 @@
+hud-editor-waveL-tab-skills-traits = Навыки и черты
+hud-editor-waveL-edit-traits = Изменить черты
+hud-editor-waveL-traits-hint-skills = Черты выбираются во вкладке «Навыки и черты».
+hud-editor-waveL-trait-click-hint = Нажмите на карточку черты, чтобы добавить или убрать её.
+hud-editor-waveL-trait-add = + Добавить
+hud-editor-waveL-trait-remove = − Убрать
+hud-editor-waveL-trait-no-points = Не хватает баллов: осталось {$remaining}
+hud-editor-waveL-trait-category-limit = Лимит категории достигнут
+hud-editor-waveL-traits-over-limit = Превышен лимит баллов: осталось {$remaining}. Снимите лишние черты.

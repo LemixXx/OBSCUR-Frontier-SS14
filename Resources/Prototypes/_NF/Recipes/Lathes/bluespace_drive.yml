@@ -1,0 +1,9 @@
+# OBSCUR: bluespace drive board, engineering lathe (pattern: thruster boards).
+- type: latheRecipe
+  id: BluespaceDriveCircuitboard
+  parent: [ BaseCircuitboardRecipe, BaseEngineeringMachineRecipeCategory ]
+  result: BluespaceDriveCircuitboard
+  materials:
+    Steel: 600
+    Glass: 900
+    Gold: 200

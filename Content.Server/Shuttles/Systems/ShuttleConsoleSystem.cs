@@ -1,0 +1,579 @@
+using System.Numerics; // OBSCUR autopilot: Vector2 in NavInterfaceState construction
+using Content.Server.Power.Components;
+using Content.Server.Power.EntitySystems;
+using Content.Server.Shuttles.Components;
+using Content.Server.Shuttles.Events;
+using Content.Server.Station.Systems;
+using Content.Shared._NF.Shuttles.Events; // Frontier
+using Content.Shared.ActionBlocker;
+using Content.Shared.Alert;
+using Content.Shared.Popups;
+using Content.Shared.Shuttles.BUIStates;
+using Content.Shared.Shuttles.Components;
+using Content.Shared.Shuttles.Events;
+using Content.Shared.Shuttles.Systems;
+using Content.Shared.Tag;
+using Content.Shared.Movement.Systems;
+using Content.Shared.Power;
+using Content.Shared.Shuttles.UI.MapObjects;
+using Content.Shared.Timing;
+using Robust.Server.GameObjects;
+using Robust.Shared.Collections;
+using Robust.Shared.GameStates;
+using Robust.Shared.Map;
+using Robust.Shared.Utility;
+using Content.Shared.UserInterface;
+using Robust.Shared.Prototypes;
+using Content.Shared.Access.Systems; // Frontier
+using Content.Shared.Construction.Components; // Frontier
+using Content.Shared._Crescent.ShipShields; // Forge
+using Robust.Shared.Timing; // Forge
+
+namespace Content.Server.Shuttles.Systems;
+
+public sealed partial class ShuttleConsoleSystem : SharedShuttleConsoleSystem
+{
+    [Dependency] private SharedMapSystem _mapSystem = default!;
+    [Dependency] private ActionBlockerSystem _blocker = default!;
+    [Dependency] private AlertsSystem _alertsSystem = default!;
+    [Dependency] private EntityLookupSystem _lookup = default!;
+    [Dependency] private SharedPopupSystem _popup = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private ShuttleSystem _shuttle = default!;
+    [Dependency] private StationSystem _station = default!;
+    [Dependency] private TagSystem _tags = default!;
+    [Dependency] private UserInterfaceSystem _ui = default!;
+    [Dependency] private SharedContentEyeSystem _eyeSystem = default!;
+    [Dependency] private AccessReaderSystem _access = default!;
+    [Dependency] private IGameTiming _timing = default!; // Forge
+
+    private EntityQuery<MetaDataComponent> _metaQuery;
+    private EntityQuery<TransformComponent> _xformQuery;
+
+    private readonly HashSet<Entity<ShuttleConsoleComponent>> _consoles = new();
+
+    private static readonly ProtoId<TagPrototype> CanPilotTag = "CanPilot";
+
+    public override void Initialize()
+    {
+        base.Initialize();
+
+        _metaQuery = GetEntityQuery<MetaDataComponent>();
+        _xformQuery = GetEntityQuery<TransformComponent>();
+
+        SubscribeLocalEvent<ShuttleConsoleComponent, ComponentShutdown>(OnConsoleShutdown);
+        SubscribeLocalEvent<ShuttleConsoleComponent, PowerChangedEvent>(OnConsolePowerChange);
+        SubscribeLocalEvent<ShuttleConsoleComponent, AnchorStateChangedEvent>(OnConsoleAnchorChange);
+        SubscribeLocalEvent<ShuttleConsoleComponent, ActivatableUIOpenAttemptEvent>(OnConsoleUIOpenAttemptEvent); // Lua: block UI for unpowered/unanchored/no-access users
+        SubscribeLocalEvent<ShuttleConsoleComponent, AfterActivatableUIOpenEvent>(OnConsoleUIOpenAttempt);
+        SubscribeLocalEvent<ShuttleConsoleComponent, BoundUIOpenedEvent>(OnConsoleUIOpened); // Lua: refresh gunnery panel on open
+        Subs.BuiEvents<ShuttleConsoleComponent>(ShuttleConsoleUiKey.Key, subs =>
+        {
+            subs.Event<ShuttleConsoleFTLBeaconMessage>(OnBeaconFTLMessage);
+            subs.Event<ShuttleConsoleFTLPositionMessage>(OnPositionFTLMessage);
+            subs.Event<ShuttleAutopilotSetTargetMessage>(OnAutopilotSetTarget); // OBSCUR autopilot
+            subs.Event<ShuttleAutopilotSetEnabledMessage>(OnAutopilotSetEnabled); // OBSCUR autopilot
+            subs.Event<BoundUIClosedEvent>(OnConsoleUIClose);
+        });
+
+        SubscribeLocalEvent<DroneConsoleComponent, ConsoleShuttleEvent>(OnCargoGetConsole);
+        SubscribeLocalEvent<DroneConsoleComponent, AfterActivatableUIOpenEvent>(OnDronePilotConsoleOpen);
+        Subs.BuiEvents<DroneConsoleComponent>(ShuttleConsoleUiKey.Key, subs =>
+        {
+            subs.Event<BoundUIClosedEvent>(OnDronePilotConsoleClose);
+        });
+
+        InitializeFireControl(); // Lua
+        InitializeHud(); // OBSCUR tactical HUD commands
+
+        SubscribeLocalEvent<DockEvent>(OnDock);
+        SubscribeLocalEvent<UndockEvent>(OnUndock);
+
+        SubscribeLocalEvent<PilotComponent, ComponentGetState>(OnGetState);
+        SubscribeLocalEvent<PilotComponent, StopPilotingAlertEvent>(OnStopPilotingAlert);
+
+        SubscribeLocalEvent<FTLDestinationComponent, ComponentStartup>(OnFtlDestStartup);
+        SubscribeLocalEvent<FTLDestinationComponent, ComponentShutdown>(OnFtlDestShutdown);
+
+        InitializeFTL();
+
+        InitializeNFDrone(); // Frontier: add our drone subscriptions
+    }
+
+    private void OnFtlDestStartup(EntityUid uid, FTLDestinationComponent component, ComponentStartup args)
+    {
+        RefreshShuttleConsoles();
+    }
+
+    private void OnFtlDestShutdown(EntityUid uid, FTLDestinationComponent component, ComponentShutdown args)
+    {
+        RefreshShuttleConsoles();
+    }
+
+    private void OnDock(DockEvent ev)
+    {
+        RefreshShuttleConsoles();
+    }
+
+    private void OnUndock(UndockEvent ev)
+    {
+        RefreshShuttleConsoles();
+    }
+
+    /// <summary>
+    /// Refreshes all the shuttle console data for a particular grid.
+    /// </summary>
+    public void RefreshShuttleConsoles(EntityUid gridUid)
+    {
+        var exclusions = new List<ShuttleExclusionObject>();
+        GetExclusions(ref exclusions);
+        _consoles.Clear();
+        _lookup.GetChildEntities(gridUid, _consoles);
+        DockingInterfaceState? dockState = null;
+
+        foreach (var entity in _consoles)
+        {
+            UpdateState(entity, ref dockState);
+        }
+    }
+
+    /// <summary>
+    /// Refreshes all of the data for shuttle consoles.
+    /// </summary>
+    public void RefreshShuttleConsoles()
+    {
+        var exclusions = new List<ShuttleExclusionObject>();
+        GetExclusions(ref exclusions);
+        var query = AllEntityQuery<ShuttleConsoleComponent>();
+        DockingInterfaceState? dockState = null;
+
+        while (query.MoveNext(out var uid, out _))
+        {
+            UpdateState(uid, ref dockState);
+        }
+    }
+
+    /// <summary>
+    /// Stop piloting if the window is closed.
+    /// </summary>
+    private void OnConsoleUIClose(EntityUid uid, ShuttleConsoleComponent component, BoundUIClosedEvent args)
+    {
+        if ((ShuttleConsoleUiKey)args.UiKey != ShuttleConsoleUiKey.Key)
+        {
+            return;
+        }
+
+        RemovePilot(args.Actor);
+    }
+
+    private void OnConsoleUIOpenAttemptEvent(EntityUid uid, ShuttleConsoleComponent component,
+        ActivatableUIOpenAttemptEvent args)
+    {
+        if (TryComp<ShuttleConsoleLockComponent>(uid, out var lockComp) && lockComp.Locked)
+        {
+            args.Cancel();
+            if (!args.Silent)
+                _popup.PopupEntity(Loc.GetString("shuttle-console-locked"), uid, args.User, PopupType.Small);
+            return;
+        }
+
+        if (!CanUseShuttleConsole(args.User, uid))
+            args.Cancel();
+    }
+
+    private bool CanUseShuttleConsole(EntityUid user, EntityUid uid)
+    {
+        // OBSCUR: a locked console (see ShuttleConsoleLockSystem) cannot be piloted.
+        if (TryComp<ShuttleConsoleLockComponent>(uid, out var lockComp) && lockComp.Locked)
+            return false;
+
+        return _tags.HasTag(user, CanPilotTag) &&
+               this.IsPowered(uid, EntityManager) &&
+               Transform(uid).Anchored &&
+               _blocker.CanInteract(user, uid) &&
+               _access.IsAllowed(user, uid);
+    }
+
+    private void OnConsoleUIOpenAttempt(EntityUid uid, ShuttleConsoleComponent component,
+        AfterActivatableUIOpenEvent args)
+    {
+        TryPilot(args.User, uid);
+    }
+
+    private void OnConsoleUIOpened(EntityUid uid, ShuttleConsoleComponent component, BoundUIOpenedEvent args)
+    {
+        _fireControl.RefreshShuttleConsoleWeapons(uid);
+        UpdateConsoleUi(uid);
+    }
+
+    private void OnConsoleAnchorChange(EntityUid uid, ShuttleConsoleComponent component,
+        ref AnchorStateChangedEvent args)
+    {
+        DockingInterfaceState? dockState = null;
+        UpdateState(uid, ref dockState);
+    }
+
+    private void OnConsolePowerChange(EntityUid uid, ShuttleConsoleComponent component, ref PowerChangedEvent args)
+    {
+        DockingInterfaceState? dockState = null;
+        UpdateState(uid, ref dockState);
+        _shuttle.NfSetPowered(uid, component, args.Powered); // Frontier
+    }
+
+    private bool TryPilot(EntityUid user, EntityUid uid)
+    {
+        if (!CanUseShuttleConsole(user, uid) ||
+            !TryComp<ShuttleConsoleComponent>(uid, out var component))
+        {
+            return false;
+        }
+
+        var pilotComponent = EnsureComp<PilotComponent>(user);
+        var console = pilotComponent.Console;
+
+        if (console != null)
+        {
+            RemovePilot(user, pilotComponent);
+
+            // This feels backwards; is this intended to be a toggle?
+            if (console == uid)
+                return false;
+        }
+
+        AddPilot(uid, user, component);
+        return true;
+    }
+
+    private void OnGetState(EntityUid uid, PilotComponent component, ref ComponentGetState args)
+    {
+        args.State = new PilotComponentState(GetNetEntity(component.Console));
+    }
+
+    private void OnStopPilotingAlert(Entity<PilotComponent> ent, ref StopPilotingAlertEvent args)
+    {
+        if (ent.Comp.Console != null)
+        {
+            RemovePilot(ent, ent);
+        }
+    }
+
+    /// <summary>
+    /// Returns the position and angle of all dockingcomponents.
+    /// </summary>
+    public Dictionary<NetEntity, List<DockingPortState>> GetAllDocks()
+    {
+        // TODO: NEED TO MAKE SURE THIS UPDATES ON ANCHORING CHANGES!
+        var result = new Dictionary<NetEntity, List<DockingPortState>>();
+        var query = AllEntityQuery<DockingComponent, TransformComponent, MetaDataComponent>();
+
+        while (query.MoveNext(out var uid, out var comp, out var xform, out var metadata))
+        {
+            if (xform.ParentUid != xform.GridUid)
+                continue;
+
+            // Frontier: skip unanchored docks (e.g. portable gaslocks)
+            if (HasComp<AnchorableComponent>(uid) && !xform.Anchored)
+                continue;
+            // End Frontier
+
+            var gridDocks = result.GetOrNew(GetNetEntity(xform.GridUid.Value));
+
+            var state = new DockingPortState()
+            {
+                Name = metadata.EntityName,
+                Coordinates = GetNetCoordinates(xform.Coordinates),
+                Angle = xform.LocalRotation,
+                Entity = GetNetEntity(uid),
+                GridDockedWith =
+                    _xformQuery.TryGetComponent(comp.DockedWith, out var otherDockXform) ?
+                    GetNetEntity(otherDockXform.GridUid) :
+                    null,
+                LabelName = comp.Name != null ? Loc.GetString(comp.Name) : null, // Frontier: docking labels
+                DockType = comp.DockType, // Frontier
+                ReceiveOnly = comp.ReceiveOnly, // Frontier
+                Color = comp.RadarColor,
+                HighlightedColor = comp.HighlightedRadarColor
+            };
+
+            gridDocks.Add(state);
+        }
+
+        return result;
+    }
+
+    private void UpdateState(EntityUid consoleUid, ref DockingInterfaceState? dockState)
+    {
+        EntityUid? entity = consoleUid;
+
+        var getShuttleEv = new ConsoleShuttleEvent
+        {
+            Console = entity,
+        };
+
+        RaiseLocalEvent(entity.Value, ref getShuttleEv);
+        entity = getShuttleEv.Console;
+
+        TryComp(entity, out TransformComponent? consoleXform);
+        var shuttleGridUid = consoleXform?.GridUid;
+
+        NavInterfaceState navState;
+        ShuttleMapInterfaceState mapState;
+        dockState ??= GetDockState();
+
+        if (shuttleGridUid != null && entity != null)
+        {
+            navState = GetNavState(entity.Value, dockState.Docks);
+            mapState = GetMapState(shuttleGridUid.Value);
+        }
+        else
+        {
+            navState = new NavInterfaceState(0f, null, null, new Dictionary<NetEntity, List<DockingPortState>>(), InertiaDampeningMode.Dampen, ServiceFlags.None, null, NetEntity.Invalid, true, AutopilotStatus.Idle, 0f, null); // Frontier: inertia dampening
+            mapState = new ShuttleMapInterfaceState(
+                FTLState.Invalid,
+                default,
+                new List<ShuttleBeaconObject>(),
+                new List<ShuttleExclusionObject>());
+        }
+
+        if (_ui.HasUi(consoleUid, ShuttleConsoleUiKey.Key))
+        {
+            var state = WithFireControl(consoleUid, new ShuttleBoundUserInterfaceState(navState, mapState, dockState)); // Lua
+            state.HudState = BuildHudState(consoleUid, shuttleGridUid); // OBSCUR tactical HUD snapshot
+            _ui.SetUiState(consoleUid, ShuttleConsoleUiKey.Key, state);
+        }
+    }
+
+    public override void Update(float frameTime)
+    {
+        base.Update(frameTime);
+
+        var toRemove = new ValueList<(EntityUid, PilotComponent)>();
+        var query = EntityQueryEnumerator<PilotComponent>();
+
+        while (query.MoveNext(out var uid, out var comp))
+        {
+            if (comp.Console == null)
+                continue;
+
+            if (!_blocker.CanInteract(uid, comp.Console))
+            {
+                toRemove.Add((uid, comp));
+            }
+        }
+
+        foreach (var (uid, comp) in toRemove)
+        {
+            RemovePilot(uid, comp);
+        }
+
+        HudTick(frameTime); // OBSCUR: periodic HUD refresh for open consoles
+    }
+
+    protected override void HandlePilotShutdown(EntityUid uid, PilotComponent component, ComponentShutdown args)
+    {
+        base.HandlePilotShutdown(uid, component, args);
+        RemovePilot(uid, component);
+    }
+
+    private void OnConsoleShutdown(EntityUid uid, ShuttleConsoleComponent component, ComponentShutdown args)
+    {
+        ClearPilots(component);
+    }
+
+    public void AddPilot(EntityUid uid, EntityUid entity, ShuttleConsoleComponent component)
+    {
+        if (!TryComp(entity, out PilotComponent? pilotComponent)
+        || component.SubscribedPilots.Contains(entity))
+        {
+            return;
+        }
+
+        _eyeSystem.SetZoom(entity, component.Zoom, ignoreLimits: true);
+
+        component.SubscribedPilots.Add(entity);
+
+        _alertsSystem.ShowAlert(entity, pilotComponent.PilotingAlert);
+
+        pilotComponent.Console = uid;
+        ActionBlockerSystem.UpdateCanMove(entity);
+        pilotComponent.Position = Comp<TransformComponent>(entity).Coordinates;
+        Dirty(entity, pilotComponent);
+    }
+
+    public void RemovePilot(EntityUid pilotUid, PilotComponent pilotComponent)
+    {
+        var console = pilotComponent.Console;
+
+        if (!TryComp<ShuttleConsoleComponent>(console, out var helm))
+            return;
+
+        pilotComponent.Console = null;
+        pilotComponent.Position = null;
+        _eyeSystem.ResetZoom(pilotUid);
+
+        if (!helm.SubscribedPilots.Remove(pilotUid))
+            return;
+
+        _alertsSystem.ClearAlert(pilotUid, pilotComponent.PilotingAlert);
+
+        _popup.PopupEntity(Loc.GetString("shuttle-pilot-end"), pilotUid, pilotUid);
+
+        if (pilotComponent.LifeStage < ComponentLifeStage.Stopping)
+            RemComp<PilotComponent>(pilotUid);
+    }
+
+    public void RemovePilot(EntityUid entity)
+    {
+        if (!TryComp(entity, out PilotComponent? pilotComponent))
+            return;
+
+        RemovePilot(entity, pilotComponent);
+    }
+
+    public void ClearPilots(ShuttleConsoleComponent component)
+    {
+        var query = GetEntityQuery<PilotComponent>();
+        while (component.SubscribedPilots.TryGetValue(0, out var pilot))
+        {
+            if (query.TryGetComponent(pilot, out var pilotComponent))
+                RemovePilot(pilot, pilotComponent);
+        }
+    }
+
+    /// <summary>
+    /// Specific for a particular shuttle.
+    /// </summary>
+    public NavInterfaceState GetNavState(Entity<RadarConsoleComponent?, TransformComponent?> entity, Dictionary<NetEntity, List<DockingPortState>> docks)
+    {
+        if (!Resolve(entity, ref entity.Comp1, ref entity.Comp2))
+            return new NavInterfaceState(SharedRadarConsoleSystem.DefaultMaxRange, null, null, docks, InertiaDampeningMode.Dampen, ServiceFlags.None, null, NetEntity.Invalid, true, AutopilotStatus.Idle, 0f, null); // Frontier: add inertia dampening, target
+
+        return GetNavState(
+            entity,
+            docks,
+            entity.Comp2.Coordinates,
+            entity.Comp2.LocalRotation);
+    }
+
+    public NavInterfaceState GetNavState(
+        Entity<RadarConsoleComponent?, TransformComponent?> entity,
+        Dictionary<NetEntity, List<DockingPortState>> docks,
+        EntityCoordinates coordinates,
+        Angle angle)
+    {
+        if (!Resolve(entity, ref entity.Comp1, ref entity.Comp2))
+            return new NavInterfaceState(SharedRadarConsoleSystem.DefaultMaxRange, GetNetCoordinates(coordinates), angle, docks, InertiaDampeningMode.Dampen, ServiceFlags.None, null, NetEntity.Invalid, true, AutopilotStatus.Idle, 0f, null); // Frontier: add inertial dampening, target);
+
+        // Autopilot snapshot for this grid (OBSCUR autopilot).
+        AutopilotStatus apStatus = AutopilotStatus.Idle;
+        var apDistance = 0f;
+        Vector2? apTarget = null;
+        var apReason = string.Empty;
+        var apThreat = 0f;
+        if (entity.Comp2.GridUid is { } apGrid
+            && TryComp<AutopilotComponent>(apGrid, out var apComp))
+        {
+            apStatus = apComp.Status;
+            apDistance = apComp.DistanceToTarget;
+            apThreat = apComp.ThreatLevel;
+            apTarget = apComp.HasTarget ? apComp.TargetPosition : null;
+            // Wave K: localized fail reason so NAV can explain the stop.
+            if (apComp.Status == AutopilotStatus.Failed && !string.IsNullOrEmpty(apComp.FailReason))
+            {
+                apReason = Loc.TryGetString($"shuttle-hud-autopilot-fail-{apComp.FailReason}", out var failText)
+                    ? failText
+                    : Loc.GetString("shuttle-hud-autopilot-failed-generic");
+            }
+        }
+
+        return new NavInterfaceState(
+            entity.Comp1.MaxRange,
+            GetNetCoordinates(coordinates),
+            angle,
+            docks,
+            _shuttle.NfGetInertiaDampeningMode(entity), // Frontier
+            _shuttle.NfGetServiceFlags(entity), // Frontier
+            entity.Comp1.Target, // Frontier
+            GetNetEntity(entity.Comp1.TargetEntity), // Frontier
+            entity.Comp1.HideTarget, // Frontier
+            apStatus,
+            apDistance,
+            apTarget)
+        {
+            ShieldState = GetShieldState(entity.Comp2.GridUid), // Forge-Change
+            AutopilotReason = apReason, // Wave K append-only diagnostics
+            AutopilotThreat = apThreat,
+        };
+    }
+
+    // Forge-Change-Start
+    /// <summary>
+    /// Finds the first ship shield emitter on the given grid and reports its current state.
+    /// </summary>
+    private ShipShieldState GetShieldState(EntityUid? gridUid)
+    {
+        if (gridUid == null)
+            return default;
+
+        var query = AllEntityQuery<ShipShieldEmitterComponent, TransformComponent>();
+        while (query.MoveNext(out _, out var emitter, out var emitterXform))
+        {
+            if (emitterXform.GridUid != gridUid)
+                continue;
+
+            var limit = emitter.DamageLimit > 0 ? emitter.DamageLimit : 1f;
+            var percent = Math.Clamp(1f - emitter.Damage / limit, 0f, 1f);
+            var online = emitter.Shield != null;
+
+            TimeSpan? endTime = null;
+            if (!online)
+            {
+                var healRate = emitter.HealPerSecond * emitter.UnpoweredBonus;
+                var rechargeSeconds = healRate > 0f ? emitter.Damage / healRate : 0f;
+                var seconds = MathF.Max(rechargeSeconds, emitter.OverloadAccumulator);
+                endTime = _timing.CurTime + TimeSpan.FromSeconds(seconds);
+            }
+
+            return new ShipShieldState(true, online, percent, endTime);
+        }
+
+        return default;
+    }
+    // Forge-Change-End
+
+    /// <summary>
+    /// Global for all shuttles.
+    /// </summary>
+    /// <returns></returns>
+    public DockingInterfaceState GetDockState()
+    {
+        var docks = GetAllDocks();
+        return new DockingInterfaceState(docks);
+    }
+
+    /// <summary>
+    /// Specific to a particular shuttle.
+    /// </summary>
+    public ShuttleMapInterfaceState GetMapState(Entity<FTLComponent?> shuttle)
+    {
+        FTLState ftlState = FTLState.Available;
+        StartEndTime stateDuration = default;
+
+        if (Resolve(shuttle, ref shuttle.Comp, false) && shuttle.Comp.LifeStage < ComponentLifeStage.Stopped)
+        {
+            ftlState = shuttle.Comp.State;
+            stateDuration = _shuttle.GetStateTime(shuttle.Comp);
+        }
+
+        List<ShuttleBeaconObject>? beacons = null;
+        List<ShuttleExclusionObject>? exclusions = null;
+        GetBeacons(ref beacons);
+        GetExclusions(ref exclusions);
+
+        return new ShuttleMapInterfaceState(
+            ftlState,
+            stateDuration,
+            beacons ?? new List<ShuttleBeaconObject>(),
+            exclusions ?? new List<ShuttleExclusionObject>());
+    }
+}

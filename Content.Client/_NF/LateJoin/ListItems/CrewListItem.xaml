@@ -1,0 +1,57 @@
+﻿<PanelContainer xmlns="https://spacestation14.io"
+                xmlns:graphics="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+                Access="Public"
+                Margin="0 3 0 3"
+                MinHeight="56"
+                HorizontalExpand="True">
+
+    <PanelContainer.PanelOverride>
+        <graphics:StyleBoxFlat BackgroundColor="#261517"
+                               BorderColor="#4D2A2A"
+                               BorderThickness="1 1 1 1"
+                               ContentMarginLeftOverride="8"
+                               ContentMarginRightOverride="8"
+                               ContentMarginTopOverride="4"
+                               ContentMarginBottomOverride="4" />
+    </PanelContainer.PanelOverride>
+
+    <Button Name="StationButton"
+            Access="Public"
+            ToolTip=""
+            StyleClasses="LuaMLobbyButton"
+            HorizontalExpand="True">
+
+        <BoxContainer Orientation="Horizontal" Margin="0 4 0 4" HorizontalExpand="True">
+            <TextureRect Name="StationIcon"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center"
+                         HorizontalExpand="False"
+                         VerticalExpand="True"
+                         MinSize="40 40"
+                         MaxSize="40 40"
+                         Stretch="KeepAspectCentered" />
+
+            <BoxContainer Orientation="Vertical" Margin="8 0 6 0" VerticalAlignment="Center" HorizontalExpand="True">
+
+                <Label Name="StationName"
+                       HorizontalExpand="True"
+                       ClipText="True"
+                       Align="Center"
+                       StyleClasses="LuaMLobbyBody"/>
+
+                <RichTextLabel Name="StationSubtext" HorizontalExpand="True"/>
+            </BoxContainer>
+
+            <Label Name="StationCount"
+                   HorizontalExpand="False"
+                   ClipText="True"
+                   VerticalAlignment="Center"
+                   StyleClasses="LuaMLobbyBalance"
+                   Margin="6 0 0 0" />
+
+        </BoxContainer>
+
+    </Button>
+
+
+</PanelContainer>

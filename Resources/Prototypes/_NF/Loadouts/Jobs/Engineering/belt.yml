@@ -1,0 +1,13 @@
+- type: loadout
+  id: PlantManagerClothingBeltChiefEngineerFilledBasic
+  name: Пояс для инструментов главного инженера (заполненный)
+  price: 0
+  equipment:
+    belt: ClothingBeltChiefEngineerFilledBasic
+
+- type: loadout
+  id: EngineeringClothingBeltUtilityEngineering
+  name: поясной ремень (наполненный)
+  price: 0
+  equipment:
+    belt: ClothingBeltUtilityEngineering

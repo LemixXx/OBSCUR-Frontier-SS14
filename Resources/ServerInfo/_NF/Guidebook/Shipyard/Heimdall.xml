@@ -1,0 +1,36 @@
+<Document>
+  # РАССЛЕДОВАТЕЛЬСКИЙ ШАТЛЛ КЛАССА ХЕЙМДАЛЛЬ
+  <Box Margin="-130">
+  <GuideEntityEmbed Entity="ShuttleBannerNFSD" Caption=""/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapHeimdall" Caption="" Margin="-20"/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Маленький
+
+  [color=#a4885c]Флотский шаттл:[/color] Нет
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-2
+
+  [color=#a4885c]Тип генератора энергии:[/color] Плазма
+
+  [color=#a4885c]Экспедиции:[/color] Нет
+
+  [color=#a4885c]Консоль IFF:[/color] Да
+
+  [color=#a4885c]Минимальный уровень доступа:[/color] Детектив
+
+  «Небольшой детективный катер для сбора разведывательной информации и криминалистической работы. Оборудован сканером дальнего действия, помогающим идентифицировать суда, представляющие интерес, и контролировать объекты расследования».
+
+  # Функции корабля
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Shutters"/>
+  - Есть одна кнопка в кабине и одна в служебном помещении. Оба управляют ставнями рядом с соответствующими кнопками.
+
+  # Советы по управлению шаттлами NSF Heimdall
+  - Оптимальная [bold]Заданная мощность[/bold] (кВт) для генераторного агрегата составляет [color=#a4885c]17 [bold]кВт[/bold][/color]. Если вы добавили дополнительные машины, проверьте шаттл [bold]Бюро БТР[/bold], чтобы отслеживать потребляемую мощность шаттла и соответствующим образом отрегулировать [bold]Заданную мощность[/bold] генератора. Более общую информацию об электросети и других системах жизнеобеспечения см. в статьях справочника [textlink="Power" link="Power"] и [textlink="Preflight Checklist" link="PreflightChecklist"/].
+  - Основы [bold]пилотирования шаттла[/bold] см. в [textlink="Piloting" link="Piloting"] и [textlink="Sector Topology" link="SectorTopology"/].
+  - Основы [bold]перевозки грузов[/bold] см. в [textlink="Cargo Hauling" link="CargoHauling"].
+  - Основы [bold]экспедиционного дайвинга[/bold] см. в [textlink="Expeditions" link="Expeditions"].
+  - Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или повышать в должности членов экипажа по своему желанию. Для получения дополнительной информации см. [textlink="Hiring" link="Hiring"].
+
+</Document>

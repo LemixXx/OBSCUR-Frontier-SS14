@@ -1,0 +1,47 @@
+<Document>
+# ЭКСПЕДИЦИОННЫЙ КРЕЙСЕР КЛАССА «ЯКОРЬ»
+<Box>
+<GuideEntityEmbed Entity="DiceBag" Caption="Play"/>
+<GuideEntityEmbed Entity="VendingMachineBooze" Caption="Drink"/>
+<GuideEntityEmbed Entity="MercenaryTechFab" Caption="Shoot"/>
+</Box>
+<Box>
+<GuideEntityEmbed Entity="ShuttleMapAnchor" Caption=""/>
+</Box>
+[color=#a4885c]Размер корабля:[/color] Большой
+
+[color=#a4885c]Рекомендуемый экипаж:[/color] 3-6
+
+[color=#a4885c]Тип генератора энергии:[/color] AME
+
+[color=#a4885c]Базовая потребляемая мощность:[/color] 54 кВт
+
+[color=#a4885c]Экспедиции:[/color] Да
+
+[color=#a4885c]Консоль IFF:[/color] Нет
+
+[color=#a4885c]Доступные роли:[/color] Подрядчик, Пилот, Наёмник.
+
+«Большой роскошный крейсер, способный совершать дальние путешествия по сектору и способный совершать экспедиции».
+
+# Экспедиции
+
+[textlink="Expeditions" link="Expeditions"/]
+
+# Пилотирование
+
+[textlink="Piloting" link="Piloting"/]
+
+[textlink="Sector Topology" link="SectorTopology"/]
+
+# Набираем команду
+
+[textlink="Hiring" link="Hiring"/]
+
+Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+# ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+[textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

@@ -1,0 +1,39 @@
+<Document>
+  # СПАСАТЕЛЬНЫЙ Шаттл КЛАССА БАЛКЕР
+  <Box>
+  <GuideEntityEmbed Entity="MiningDrill"/>
+  <GuideEntityEmbed Entity="OreBag"/>
+  <GuideEntityEmbed Entity="OreProcessor"/>
+  </Box>  
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapBulker" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 2-4.
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  # Краткое описание трансфера
+
+  «Среднее шахтерское судно, предназначенное для полетов в дальний космос».
+
+  # Функции корабля
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

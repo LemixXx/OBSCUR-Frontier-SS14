@@ -1,0 +1,43 @@
+<Document>
+# Служба безопасности
+Обеспечение безопасности станции и экипажа — задача номер один для [color=#cb0000]Службы безопасности[/color]. Они готовы к любой ситуации и поддерживают порядок, в том числе при массовых беспорядках.
+
+СБ противостоит [textlink="агентам Синдиката" link="Traitors"], [textlink="ядерным оперативникам" link="NuclearOperatives"], [textlink="зомби" link="Zombies"] и буйным сотрудникам.
+
+## Состав
+Персонал [color=#cb0000]СБ[/color]: кадеты, офицеры и детектив. Руководят — смотритель и глава службы безопасности.
+
+  <Box>
+    <GuideEntityEmbed Entity="ToyFigurineSecurity" Caption="Secoff"/>
+    <GuideEntityEmbed Entity="ToyFigurineDetective" Caption="Detective"/>
+    <GuideEntityEmbed Entity="ToyFigurineWarden" Caption="Warden"/>
+    <GuideEntityEmbed Entity="ToyFigurineHeadOfSecurity" Caption="HoS"/>
+  </Box>
+
+## Снаряжение
+Нелетальное силовое воздействие — шаг выше устных приказов. Электрошоковая дубинка и дизейблер ограничивают подвижность правонарушителя, наручники лишают свободы и доступа к рукам. При снятии наручников с активным [color=red]harm mode[/color] цель будет повалена на землю.
+  <Box>
+    <GuideEntityEmbed Entity="Stunbaton"/>
+    <GuideEntityEmbed Entity="Handcuffs"/>
+    <GuideEntityEmbed Entity="NFWeaponEnergyPistolDisabler"/> <!-- Frontier: WeaponDisabler < NFWeaponEnergyPistolDisabler -->
+  </Box>
+
+## Вспышки
+[color=#a4885c]Вспышки[/color] эффективны для разгона толпы и задержания особо юрких целей: их широкая зона ослепляет всех без защиты.
+Можно использовать массово ([color=yellow]Z[/color]) или ударом по цели при активном [color=red]harm mode[/color]. Локальные вспышки держатся в [color=yellow]2.5[/color] раза дольше массовых.
+[color=#cb0000]СБ[/color] и [color=#a4885c]часть[/color] персонала имеют защиту глаз от светошумовых и вспышек.
+  <Box>
+    <GuideEntityEmbed Entity="Flash"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesSecurity"/>
+    <GuideEntityEmbed Entity="GrenadeFlashBang"/>
+  </Box>
+
+## Летал
+По ситуации у [color=#cb0000]СБ[/color] есть доступ к лазерным винтовкам, дробовикам, пистолетам и автоматическим винтовкам, способным подавлять серьёзные угрозы.
+  <Box>
+    <GuideEntityEmbed Entity="NFWeaponEnergyRifleCarbine"/> <!-- Frontier: WeaponLaserCarbine < NFWeaponEnergyRifleCarbine -->
+    <GuideEntityEmbed Entity="NFWeaponShotgunKammerer"/> <!-- Frontier: WeaponShotgunKammerer < NFWeaponShotgunKammerer -->
+    <GuideEntityEmbed Entity="NFWeaponPistolMk58"/> <!-- Frontier: WeaponPistolMk58 < NFWeaponPistolMk58 -->
+    <GuideEntityEmbed Entity="NFWeaponRifleAssaultLecter"/> <!-- Frontier: WeaponRifleLecter < NFWeaponRifleAssaultLecter -->
+  </Box>
+</Document>

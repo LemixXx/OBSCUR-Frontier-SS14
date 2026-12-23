@@ -1,0 +1,407 @@
+<controls:BoxContainer Visible="False"
+       HorizontalExpand="True"
+       VerticalExpand="True"
+       VerticalAlignment="Stretch"
+       xmlns:controls="https://spacestation14.io"
+       xmlns:controls1="clr-namespace:Content.Client.UserInterface.Controls"
+       xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+       xmlns:ui="clr-namespace:Content.Client.Shuttles.UI">
+    <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True" Margin="0 0 6 0">
+        <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 4">
+            <controls:Label Name="MapTitleLabel" Text="{controls:Loc 'shuttle-console-v2-map-title-plain'}" FontColorOverride="#8098A8" VerticalAlignment="Center" MinWidth="170" Margin="0 0 8 0"/>
+            <controls:Button Name="MapLayerBeaconsButton" Text="{controls:Loc 'shuttle-console-v2-layer-beacons'}" TextAlign="Center" ToggleMode="True" Pressed="True" MinWidth="70" MinHeight="24" Margin="0 0 4 0"/>
+            <controls:Button Name="MapLayerStationsButton" Text="{controls:Loc 'shuttle-console-v2-layer-stations'}" TextAlign="Center" ToggleMode="True" Pressed="True" MinWidth="82" MinHeight="24" Margin="0 0 4 0"/>
+            <controls:Button Name="MapLayerObjectsButton" Text="{controls:Loc 'shuttle-console-v2-layer-objects'}" TextAlign="Center" ToggleMode="True" Pressed="True" MinWidth="82" MinHeight="24" Margin="0 0 4 0"/>
+            <controls:Button Name="MapLayerAnomaliesButton" Text="{controls:Loc 'shuttle-console-v2-layer-anomalies'}" TextAlign="Center" ToggleMode="True" Pressed="True" MinWidth="92" MinHeight="24" Margin="0 0 8 0"/>
+            <!-- Wave K: direct BSS jump mode (10 km ring on the map, LMB click jumps). -->
+            <controls:Button Name="MapBssJumpButton" Text="{controls:Loc 'shuttle-console-wavek-bss-jump-button'}" ToolTip="{controls:Loc 'shuttle-console-wavek-bss-jump-tooltip'}" TextAlign="Center" ToggleMode="True" MinWidth="92" MinHeight="24" Margin="0 0 8 0"/>
+            <controls:Label Name="MapZoomSpacer" HorizontalExpand="True"/>
+            <controls:Button Name="MapZoomOutButton" Text="{controls:Loc 'shuttle-console-v2-zoom-out'}" TextAlign="Center" MinWidth="32" MinHeight="24" Margin="0 0 4 0"/>
+            <controls:Label Name="MapZoomLabel" Text="100%" FontColorOverride="#8098A8" VerticalAlignment="Center" Margin="0 0 4 0"/>
+            <controls:Button Name="MapZoomInButton" Text="{controls:Loc 'shuttle-console-v2-zoom-in'}" TextAlign="Center" MinWidth="32" MinHeight="24" Margin="0 0 4 0"/>
+            <controls:Button Name="MapCenterButton" Text="{controls:Loc 'shuttle-console-v2-zoom-center'}" TextAlign="Center" MinHeight="24" Margin="0"/>
+        </controls:BoxContainer>
+        <ui:ShuttleMapControl Name="MapRadar"
+                         MouseFilter="Stop"
+                         HorizontalExpand="True"
+                         VerticalExpand="True"
+                         VerticalAlignment="Stretch"
+                         MinHeight="280"/>
+    </controls:BoxContainer>
+    <!-- OBSCUR HUD MAP: object card + ОБЪЕКТЫ/МАРШРУТ/БСС subtabs.
+         Frontier FTL controls (FTLHeading/MapFTLState/FTLBar/MapFTLButton/MapBeaconsButton/
+         MapRebuildButton/HyperspaceDestinations) are kept by name inside the БСС subtab. -->
+    <controls:ScrollContainer VerticalExpand="True" MinWidth="344" MaxWidth="344" HScrollEnabled="False" Margin="0">
+        <controls:BoxContainer Name="RightDisplayMap"
+                      VerticalAlignment="Top"
+                      Orientation="Vertical"
+                      VerticalExpand="True"
+                      HorizontalExpand="True"
+                      Margin="0 0 2 0">
+            <!-- Console v2 inspector header (mockup-map) -->
+            <controls:Label Text="{controls:Loc 'shuttle-console-v2-inspector-map'}"
+                            FontColorOverride="#52E0CF"
+                            Margin="2 2 0 0"/>
+            <controls:Label Text="{controls:Loc 'shuttle-console-v2-inspector-map-sub'}"
+                            FontColorOverride="#E8F4F8"
+                            Margin="2 0 0 6"/>
+            <!-- Object card (legacy HUD card: hidden, its controls stay wired for existing code) -->
+            <controls:PanelContainer Visible="False" HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 3">
+                        <controls:Label Name="HudObjectCardLabel" Text="{controls:Loc 'hud-map-object'}"
+                                        FontColorOverride="#52E0CF"
+                                        HorizontalExpand="True"
+                                        ClipText="True"/>
+                        <controls:Button Name="HudObjectCloseButton"
+                                         Text="×"
+                                         ToolTip="{controls:Loc 'hud-map-route-clear'}"
+                                         TextAlign="Center"
+                                         MinWidth="24"
+                                         MinHeight="20"
+                                         Margin="0"/>
+                    </controls:BoxContainer>
+                    <!-- No selection: hatched-looking placeholder tile -->
+                    <controls:PanelContainer Name="HudObjectPlaceholder" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#0E1A23" BorderColor="#1C2F3B" BorderThickness="1" />
+                        </controls:PanelContainer.PanelOverride>
+                        <controls:Label Name="HudObjectPlaceholderLabel" Text="{controls:Loc 'hud-map-object-none'}"
+                                        FontColorOverride="#647E8F"
+                                        HorizontalAlignment="Center"
+                                        HorizontalExpand="True"
+                                        Margin="0 12"/>
+                    </controls:PanelContainer>
+                    <!-- Selected object details -->
+                    <controls:BoxContainer Name="HudObjectDetails" Orientation="Vertical" HorizontalExpand="True" Visible="False">
+                        <controls:Label Name="HudObjectName"
+                                        FontColorOverride="#E8F4F8"
+                                        HorizontalExpand="True"
+                                        ClipText="True"
+                                        Margin="0 0 0 3"/>
+                        <controls:GridContainer Columns="2" HorizontalExpand="True" Margin="0 0 0 4">
+                            <controls:Label Text="{controls:Loc 'hud-map-type-label'}" FontColorOverride="#647E8F" ClipText="True"/>
+                            <controls:Label Name="HudObjectType" FontColorOverride="#E8F4F8" HorizontalAlignment="Right" HorizontalExpand="True" ClipText="True"/>
+                            <controls:Label Text="{controls:Loc 'hud-map-relation-label'}" FontColorOverride="#647E8F" ClipText="True"/>
+                            <controls:Label Name="HudObjectRelation" FontColorOverride="#E8F4F8" HorizontalAlignment="Right" HorizontalExpand="True" ClipText="True"/>
+                            <controls:Label Text="{controls:Loc 'hud-map-distance-label'}" FontColorOverride="#647E8F" ClipText="True"/>
+                            <controls:Label Name="HudObjectDistance" FontColorOverride="#E8F4F8" HorizontalAlignment="Right" HorizontalExpand="True" ClipText="True"/>
+                            <controls:Label Text="{controls:Loc 'hud-map-coords-label'}" FontColorOverride="#647E8F" ClipText="True"/>
+                            <controls:Label Name="HudObjectCoords" FontColorOverride="#E8F4F8" HorizontalAlignment="Right" HorizontalExpand="True" ClipText="True"/>
+                            <controls:Label Text="{controls:Loc 'hud-map-speed-label'}" FontColorOverride="#647E8F" ClipText="True"/>
+                            <controls:Label Name="HudObjectSpeed" FontColorOverride="#E8F4F8" HorizontalAlignment="Right" HorizontalExpand="True" ClipText="True"/>
+                            <controls:Label Text="{controls:Loc 'hud-map-class-label'}" FontColorOverride="#647E8F" ClipText="True"/>
+                            <controls:Label Name="HudObjectClassValue" FontColorOverride="#E8F4F8" HorizontalAlignment="Right" HorizontalExpand="True" ClipText="True"/>
+                        </controls:GridContainer>
+                        <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+                            <controls:Button Name="HudAutoButton"
+                                             Text="{controls:Loc 'hud-map-autopilot'}"
+                                             TextAlign="Center"
+                                             HorizontalExpand="True"/>
+                            <controls:Button Name="HudFollowButton"
+                                             Text="{controls:Loc 'hud-map-follow'}"
+                                             TextAlign="Center"
+                                             HorizontalExpand="True"
+                                             Margin="4 0 0 0"/>
+                        </controls:BoxContainer>
+                    </controls:BoxContainer>
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+            <!-- Subtabs: ОБЪЕКТЫ / МАРШРУТ / БСС (legacy, hidden: not in the mockup) -->
+            <controls:BoxContainer Visible="False" Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:Button Name="HudTabObjectsButton"
+                                 Text="{controls:Loc 'hud-map-tab-objects'}"
+                                 TextAlign="Center"
+                                 ToggleMode="True"
+                                 Pressed="True"
+                                 HorizontalExpand="True"/>
+                <controls:Button Name="HudTabRouteButton"
+                                 Text="{controls:Loc 'hud-map-tab-route'}"
+                                 TextAlign="Center"
+                                 ToggleMode="True"
+                                 HorizontalExpand="True"
+                                 Margin="4 0 0 0"/>
+                <controls:Button Name="HudTabBssButton"
+                                 Text="{controls:Loc 'hud-map-tab-bss'}"
+                                 TextAlign="Center"
+                                 ToggleMode="True"
+                                 HorizontalExpand="True"
+                                 Margin="4 0 0 0"/>
+            </controls:BoxContainer>
+            <!-- FTL status card (console v2 card 1, moved out of the hidden BSS panel so
+                 SetHudSubtab(0) can no longer hide it). Frontier code toggles
+                 FTLHeading/MapFTLState/FTLBar/MapFTLButton together by canFtl. -->
+            <controls:PanelContainer Name="FTLHeading" HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 2">
+                        <controls:Label Name="MapDisplayLabel" Text="{controls:Loc 'shuttle-console-v2-ftl-title'}"
+                                        FontColorOverride="#E8F4F8"
+                                        VerticalAlignment="Center"
+                                        HorizontalExpand="True"/>
+                        <controls:Label Name="FtlStateBadge" Text="{controls:Loc 'shuttle-console-v2-ftl-ready'}" FontColorOverride="#66E88F" VerticalAlignment="Center" MinWidth="92" Align="Right"/>
+                    </controls:BoxContainer>
+                    <controls:Label Name="MapFTLState"
+                                    Text="{controls:Loc 'shuttle-console-ftl-state-Available'}"
+                                    FontColorOverride="#66E88F"
+                                    HorizontalAlignment="Center"
+                                    HorizontalExpand="True"/>
+                    <controls:ProgressBar Name="FTLBar" HorizontalExpand="True"
+                                          Margin="0 3 0 0"
+                                          MinHeight="14"
+                                          MinValue="0.0"
+                                          MaxValue="1.0"
+                                          Value="1.0"/>
+                    <controls:Label Name="FtlTargetLabel" FontColorOverride="#52E0CF" HorizontalExpand="True" Margin="0 4 0 0"/>
+                    <controls:Label Name="FtlBlockReasonLabel" FontColorOverride="#FFBE55" HorizontalExpand="True"/>
+                    <controls:Button Name="FtlJumpButton"
+                                     Text="{controls:Loc 'shuttle-console-v2-ftl-jump'}"
+                                     TextAlign="Center"
+                                     MinHeight="38"
+                                     HorizontalExpand="True"
+                                     Margin="0 4 0 2"/>
+                    <controls:Button Name="FtlSelectPointButton"
+                                     Text="{controls:Loc 'shuttle-console-v2-ftl-select-point'}"
+                                     TextAlign="Center"
+                                     HorizontalExpand="True"
+                                     Margin="0 0 0 2"/>
+                    <!-- Fix2: visible autopilot for the selected target/point -->
+                    <controls:Label Name="MapAutopilotStatus" Text="{controls:Loc 'shuttle-autopilot-status-idle'}" FontColorOverride="#8098A8" HorizontalAlignment="Center" HorizontalExpand="True" Margin="0 2 0 2"/>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 2">
+                        <controls:Button Name="MapAutopilotButton"
+                                         Text="{controls:Loc 'hud-map-autopilot'}"
+                                         TextAlign="Center"
+                                         HorizontalExpand="True"
+                                         MinHeight="32"
+                                         Margin="0 0 4 0"/>
+                        <controls:Button Name="MapAutopilotStopButton"
+                                         Text="{controls:Loc 'shuttle-autopilot-stop'}"
+                                         TextAlign="Center"
+                                         HorizontalExpand="True"
+                                         MinHeight="32"
+                                         Margin="0"/>
+                    </controls:BoxContainer>
+                    <controls:Label Name="FtlBeltLabel" Text="{controls:Loc 'shuttle-console-v2-ftl-belts'}" FontColorOverride="#FFBE55" HorizontalExpand="True" Margin="0 0 0 2"/>
+                    <controls:PanelContainer Name="FtlConfirmPanel" Visible="False" HorizontalExpand="True" Margin="0 2 0 0">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#0E1A23" BorderColor="#FFBE55" BorderThickness="1" />
+                        </controls:PanelContainer.PanelOverride>
+                        <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="8 6">
+                            <controls:Label Name="FtlConfirmTitleLabel" Text="{controls:Loc 'shuttle-console-v2-ftl-confirm-title'}" FontColorOverride="#FFBE55"/>
+                            <controls:Label Name="FtlConfirmTextLabel" FontColorOverride="#E8F4F8" HorizontalExpand="True" Margin="0 2 0 4"/>
+                            <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True">
+                                <controls:Button Name="FtlConfirmCancelButton"
+                                                 Text="{controls:Loc 'shuttle-console-v2-confirm-cancel'}"
+                                                 TextAlign="Center" HorizontalExpand="True" MinHeight="30" Margin="0 0 6 0"/>
+                                <controls:Button Name="FtlConfirmButton"
+                                                 Text="{controls:Loc 'shuttle-console-v2-ftl-confirm'}"
+                                                 TextAlign="Center" HorizontalExpand="True" MinHeight="30" Margin="0"/>
+                            </controls:BoxContainer>
+                        </controls:BoxContainer>
+                    </controls:PanelContainer>
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+            <!-- ОБЪЕКТЫ subtab: search + grouped list (outer column scrolls) -->
+            <controls:PanelContainer Name="HudObjectsPanel" HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 3">
+                        <controls:Label Name="HudObjectsTitleLabel" Text="{controls:Loc 'shuttle-console-v2-map-objects-title'}"
+                                        FontColorOverride="#E8F4F8"
+                                        VerticalAlignment="Center"
+                                        HorizontalExpand="True"/>
+                        <controls:Label Name="MapObjectsBadge" Text="0" FontColorOverride="#8098A8" VerticalAlignment="Center" MinWidth="36" Align="Right"/>
+                    </controls:BoxContainer>
+                    <controls:LineEdit Name="HudObjectSearch"
+                                       PlaceHolder="{controls:Loc 'hud-map-search-placeholder'}"
+                                       HorizontalExpand="True"
+                                       Margin="0 0 0 3"/>
+                    <controls:BoxContainer Visible="False" Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 3">
+                        <controls:Button Name="HudFilterAllButton"
+                                         Text="{controls:Loc 'hud-map-filter-all'}"
+                                         TextAlign="Center"
+                                         ToggleMode="True"
+                                         Pressed="True"
+                                         HorizontalExpand="True"/>
+                        <controls:Button Name="HudFilterShipsButton"
+                                         Text="{controls:Loc 'hud-map-filter-ships'}"
+                                         TextAlign="Center"
+                                         ToggleMode="True"
+                                         HorizontalExpand="True"
+                                         Margin="2 0 0 0"/>
+                        <controls:Button Name="HudFilterStationsButton"
+                                         Text="{controls:Loc 'hud-map-filter-stations'}"
+                                         TextAlign="Center"
+                                         ToggleMode="True"
+                                         HorizontalExpand="True"
+                                         Margin="2 0 0 0"/>
+                        <controls:Button Name="HudFilterPlanetsButton"
+                                         Text="{controls:Loc 'hud-map-filter-planets'}"
+                                         TextAlign="Center"
+                                         ToggleMode="True"
+                                         HorizontalExpand="True"
+                                         Margin="2 0 0 0"/>
+                        <controls:Button Name="HudFilterAsteroidsButton"
+                                         Text="{controls:Loc 'hud-map-filter-asteroids'}"
+                                         TextAlign="Center"
+                                         ToggleMode="True"
+                                         HorizontalExpand="True"
+                                         Margin="2 0 0 0"/>
+                    </controls:BoxContainer>
+                    <controls:Label Name="HudObjectsSortLabel" Visible="False"
+                                    FontColorOverride="#647E8F"
+                                    HorizontalExpand="True"
+                                    Margin="0 0 0 3"/>
+                    <controls:BoxContainer Name="HudObjectsList"
+                                           Orientation="Vertical"
+                                           HorizontalExpand="True"
+                                           VerticalExpand="True"/>
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+            <!-- Fix2: sonar scan row hidden — the map and object list are always live
+                 (HudState-driven), scanning is no longer a thing the UI asks for. -->
+            <controls:BoxContainer Visible="False" Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 4">
+                <controls:Button Name="MapRebuildButton"
+                                 Text="{controls:Loc 'shuttle-console-v2-scan'}"
+                                 TextAlign="Center"
+                                 HorizontalExpand="True"
+                                 MinHeight="34"
+                                 Margin="0"/>
+                <controls:Label Name="MapSonarState" Text="{controls:Loc 'shuttle-console-v2-scan-ready'}" FontColorOverride="#8098A8" VerticalAlignment="Center" MinWidth="86" Align="Right" Margin="8 0 0 0"/>
+            </controls:BoxContainer>
+            <!-- МАРШРУТ subtab: client-side waypoint list built from target/marker -->
+            <controls:PanelContainer Name="HudRoutePanel" HorizontalExpand="True" Visible="False" Margin="0 0 0 4">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:Label Name="HudRouteTitleLabel" Text="{controls:Loc 'hud-map-route-title'}"
+                                    FontColorOverride="#52E0CF"
+                                    HorizontalExpand="True"
+                                    ClipText="True"
+                                    Margin="0 0 0 3"/>
+                    <controls:Label Name="HudRouteEmptyLabel" Text="{controls:Loc 'hud-map-route-empty'}"
+                                    FontColorOverride="#647E8F"
+                                    HorizontalExpand="True"
+                                    Margin="0 0 0 3"/>
+                    <controls:BoxContainer Name="HudRouteList"
+                                           Orientation="Vertical"
+                                           HorizontalExpand="True"
+                                           Margin="0 0 0 3"/>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 3">
+                        <controls:Button Name="HudRouteAddButton"
+                                         Text="{controls:Loc 'hud-map-route-add'}"
+                                         TextAlign="Center"
+                                         HorizontalExpand="True"/>
+                        <controls:Button Name="HudRouteAddMarkerButton"
+                                         Text="{controls:Loc 'hud-map-route-add-marker'}"
+                                         TextAlign="Center"
+                                         HorizontalExpand="True"
+                                         Margin="4 0 0 0"/>
+                    </controls:BoxContainer>
+                    <controls:Button Name="HudRouteClearButton"
+                                     Text="{controls:Loc 'hud-map-route-clear'}"
+                                     TextAlign="Center"
+                                     HorizontalExpand="True"/>
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+            <!-- БСС subtab: FTL status/settings/destinations (Frontier controls kept by name) -->
+            <controls:BoxContainer Name="HudBssPanel" Orientation="Vertical" HorizontalExpand="True" Visible="False">
+                <controls:PanelContainer HorizontalExpand="True" Margin="0 0 0 4">
+                    <controls:PanelContainer.PanelOverride>
+                        <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                    </controls:PanelContainer.PanelOverride>
+                    <controls:Label Name="HudBssSyncLabel" Text="{controls:Loc 'hud-map-bss-inactive'}"
+                                    FontColorOverride="#8A9A9D"
+                                    HorizontalExpand="True"
+                                    ClipText="True"
+                                    Margin="6 4"/>
+                </controls:PanelContainer>
+                <!-- Map settings card -->
+                <controls:PanelContainer HorizontalExpand="True" Margin="0 0 0 4">
+                    <controls:PanelContainer.PanelOverride>
+                        <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                    </controls:PanelContainer.PanelOverride>
+                    <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                        <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                            <controls:PanelContainer.PanelOverride>
+                                <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                            </controls:PanelContainer.PanelOverride>
+                        </controls:PanelContainer>
+                        <controls:Label Name="SettingsLabel" Text="{controls:Loc 'shuttle-console-map-settings'}"
+                               FontColorOverride="#52E0CF"
+                               HorizontalExpand="True"
+                               ClipText="True"
+                               Margin="0 0 0 3"/>
+                        <controls:Button Name="MapBeaconsButton"
+                                         Text="{controls:Loc 'shuttle-console-map-beacons'}"
+                                         TextAlign="Center"
+                                         ToggleMode="True"
+                                         Pressed="True"
+                                         Margin="0 0 0 2"/>
+                        <controls:Button Name="MapFTLButton"
+                                         ToggleMode="True"
+                                         Text="{controls:Loc 'shuttle-console-ftl-button'}"
+                                         TextAlign="Center"
+                                         Margin="0 0 0 2"/>
+                        <!-- HUD-FIX: zoom hint (wheel zooms in every mode; Shift+wheel rotates the FTL jump). -->
+                        <controls:Label Name="MapZoomHintLabel" Text="{controls:Loc 'hud-fix-map-zoom-hint'}"
+                                        FontColorOverride="#647E8F"
+                                        HorizontalAlignment="Center"
+                                        HorizontalExpand="True"
+                                        ClipText="True"
+                                        Margin="0 3 0 0"/>
+                    </controls:BoxContainer>
+                </controls:PanelContainer>
+                <!-- FTL destinations card (Frontier sector list, populated by ping/rebuild) -->
+                <controls:PanelContainer HorizontalExpand="True">
+                    <controls:PanelContainer.PanelOverride>
+                        <gfx:StyleBoxFlat BackgroundColor="#0E1A23" BorderColor="#1C2F3B" BorderThickness="1" />
+                    </controls:PanelContainer.PanelOverride>
+                    <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                        <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                            <controls:PanelContainer.PanelOverride>
+                                <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                            </controls:PanelContainer.PanelOverride>
+                        </controls:PanelContainer>
+                        <controls:Label Name="HyperspaceLabel" Text="{controls:Loc 'shuttle-console-map-objects'}"
+                               FontColorOverride="#52E0CF"
+                               HorizontalExpand="True"
+                               ClipText="True"
+                               Margin="0 0 0 3"/>
+                        <controls:BoxContainer Name="HyperspaceDestinations"
+                                      Orientation="Vertical"
+                                      VerticalExpand="True"/>
+                    </controls:BoxContainer>
+                </controls:PanelContainer>
+            </controls:BoxContainer>
+        </controls:BoxContainer>
+    </controls:ScrollContainer>
+</controls:BoxContainer>

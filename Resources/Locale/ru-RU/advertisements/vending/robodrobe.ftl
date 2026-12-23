@@ -1,0 +1,11 @@
+# Russian localization. Portions adapted from Frontier en-US and community ru-RU translations:
+# Corvax/Syndicate (MIT), Forge Station, Sector Frontier 14, Monolith-DS (AGPL 3.0); see LEGAL.md and ATTRIBUTION.txt.
+
+advertisement-robodrobe-1 = Ты превращаешь меня в TRUE, используй defines!
+
+advertisement-robodrobe-2 = 110100001011111011010000101101001101000010110101110100001011011011010000101101001101000010110000
+
+advertisement-robodrobe-3 = Похитьте кого-нибудь из техтуннелей и превратите его в киборга!
+
+advertisement-robodrobe-4 = Робототехника — это весело!
+

@@ -1,0 +1,12 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+- type: guideEntry
+  id: Avali
+  name: species-name-avali
+  text: /ServerInfo/_LuaM/Guidebook/Catalogue/Species/Avali.xml
+  priority: 10
+
+- type: guideEntry
+  id: Ariral
+  name: species-name-ariral
+  text: /ServerInfo/_LuaM/Guidebook/Catalogue/Species/Ariral.xml
+  priority: 30

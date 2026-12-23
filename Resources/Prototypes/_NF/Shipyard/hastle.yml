@@ -1,0 +1,42 @@
+# Author Info
+# GitHub: ???
+# Discord: ???
+
+# Shuttle Notes:
+# Медицинский шаттл «Hastle»: криогенный отсек, химическая лаборатория, ботаника и кают-компания.
+- type: vessel
+  id: Hastle
+  parent: BaseVessel
+  name: FSB Hastle
+  description: Средний медицинский шаттл с криогенным отсеком, химической лабораторией, ботаникой и кают-компанией. Развёрнутый госпиталь для долгих смен и дальних вылетов.
+  price: 67500
+  category: Medium
+  group: Medical
+  shuttlePath: /Maps/_NF/Shuttles/hastle.yml
+  guidebookPage: ShipyardHastle
+  class:
+  - Medical
+  - Chemistry
+  - Botany
+  engine:
+  - Uranium
+
+- type: gameMap
+  id: Hastle
+  mapName: 'FSB Hastle'
+  mapPath: /Maps/_NF/Shuttles/hastle.yml
+  minPlayers: 0
+  stations:
+    Hastle:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Hastle {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

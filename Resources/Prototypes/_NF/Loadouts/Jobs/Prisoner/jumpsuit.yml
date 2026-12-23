@@ -1,0 +1,13 @@
+- type: loadout
+  id: PrisonerJumpsuit
+  price: 0
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitPrisoner
+  groupBy: "UniformJumpsuits"
+
+- type: loadout
+  id: PrisonerJumpskirt
+  price: 0
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtPrisoner
+  groupBy: "UniformJumpskirts"

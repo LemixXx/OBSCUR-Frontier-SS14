@@ -1,0 +1,10 @@
+hud-lobby-brand = OBSCUR
+hud-lobby-brand-sub = SPACE STATION 14
+hud-lobby-hero-subtitle = Free-roam · Economy · Expeditions · Vessels
+hud-lobby-character-mark = PROFILE
+hud-lobby-activity-heading = ACTIVITY
+hud-lobby-activity-mark = TODAY
+hud-lobby-round-heading = Round starting soon
+hud-lobby-server-mark = STATUS
+hud-lobby-chat-heading = LOBBY CHAT
+hud-lobby-chat-mark = OOC

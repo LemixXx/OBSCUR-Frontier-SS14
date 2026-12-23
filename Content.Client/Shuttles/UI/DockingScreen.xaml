@@ -1,0 +1,123 @@
+<controls:BoxContainer Visible="False"
+               HorizontalExpand="True"
+               VerticalExpand="True"
+               VerticalAlignment="Stretch"
+               xmlns:controls="https://spacestation14.io"
+               xmlns:controls1="clr-namespace:Content.Client.UserInterface.Controls"
+               xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+               xmlns:ui="clr-namespace:Content.Client._NF.Shuttles.UI">
+    <!-- Frontier: move UI over to _NF namespace -->
+    <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True" Margin="0 0 6 0">
+        <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 4">
+            <controls:Label Name="DockTitleLabel" Text="{controls:Loc 'hud-dock-waveK-title'}" FontColorOverride="#8098A8" VerticalAlignment="Center" MinWidth="300" Margin="0 0 8 0"/>
+            <controls:Label Name="DockZoomSpacer" HorizontalExpand="True"/>
+            <controls:Button Name="DockZoomOutButton" Text="{controls:Loc 'shuttle-console-v2-zoom-out'}" TextAlign="Center" MinWidth="32" MinHeight="24" Margin="0 0 4 0"/>
+            <controls:Label Name="DockZoomLabel" Text="100%" FontColorOverride="#8098A8" VerticalAlignment="Center" Margin="0 0 4 0"/>
+            <controls:Button Name="DockZoomInButton" Text="{controls:Loc 'shuttle-console-v2-zoom-in'}" TextAlign="Center" MinWidth="32" MinHeight="24" Margin="0 0 4 0"/>
+            <controls:Button Name="DockCenterButton" Text="{controls:Loc 'shuttle-console-v2-zoom-center'}" TextAlign="Center" MinHeight="24" Margin="0"/>
+        </controls:BoxContainer>
+        <ui:NFShuttleDockControl Name="DockingControl"
+                           MouseFilter="Stop"
+                           VerticalAlignment="Stretch"
+                           VerticalExpand="True"
+                           HorizontalExpand="True"
+                           MinHeight="280"/>
+    </controls:BoxContainer>
+    <!-- Frontier: use NF variant -->
+    <!-- Frontier: add scrollbox so we can resize the docking screen without it cutting off elements.
+         OBSCUR HUD DOCK: BSS sync card + docking ports card + contextual hints (~270px right panel). -->
+    <controls:ScrollContainer HScrollEnabled="False" VerticalExpand="True" MinWidth="344" MaxWidth="344" Margin="0">
+        <controls:BoxContainer Name="RightDisplayDock"
+                               VerticalAlignment="Top"
+                               HorizontalExpand="True"
+                               Align="Center"
+                               Orientation="Vertical"
+                               Margin="0 0 2 0">
+            <!-- BSS sync (legacy card: hidden, BssOn/Off wiring untouched) -->
+            <controls:PanelContainer Visible="False" HorizontalExpand="True" Margin="0 0 0 6">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:Label Name="BssSyncLabel" Text="{controls:Loc 'hud-dock-bss-title'}"
+                                    FontColorOverride="#52E0CF"
+                                    HorizontalAlignment="Center"
+                                    HorizontalExpand="True"
+                                    ClipText="True"
+                                    Margin="0 0 0 4"/>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 3">
+                        <controls:Button Name="BssOnButton" Text="{controls:Loc 'hud-dock-on'}"
+                                         HorizontalExpand="True" MinSize="0 28" Margin="0 0 3 0"/>
+                        <controls:Button Name="BssOffButton" Text="{controls:Loc 'hud-dock-off'}"
+                                         HorizontalExpand="True" MinSize="0 28"/>
+                    </controls:BoxContainer>
+                    <controls:Label Name="BssStateLabel" Text="{controls:Loc 'hud-dock-bss-unknown'}"
+                                    FontColorOverride="#647E8F"
+                                    HorizontalAlignment="Center"
+                                    HorizontalExpand="True"
+                                    ClipText="True"/>
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+            <!-- Docking ports -->
+            <controls:PanelContainer HorizontalExpand="True" Margin="0 0 0 6">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 3">
+                        <controls:Label Text="{controls:Loc 'shuttle-console-v2-dock-status'}"
+                                        FontColorOverride="#E8F4F8"
+                                        VerticalAlignment="Center"
+                                        HorizontalExpand="True"/>
+                    </controls:BoxContainer>
+                    <controls:Label Name="DockStatusLabel" Text="{controls:Loc 'shuttle-console-v2-dock-not-docked'}"
+                                    FontColorOverride="#E8F4F8"
+                                    HorizontalAlignment="Center"
+                                    HorizontalExpand="True"
+                                    Margin="0 0 0 2"/>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 4">
+                        <controls:Button Name="DockUndockButton" Text="{controls:Loc 'shuttle-console-v2-dock-undock'}" TextAlign="Center" HorizontalExpand="True" MinHeight="32" Margin="0 0 4 0"/>
+                        <controls:Button Name="UndockAllButton" Text="Отстыковать всё" TextAlign="Center" HorizontalExpand="True" MinHeight="32" Margin="0"/> <!-- Frontier: Undock All button-->
+                    </controls:BoxContainer>
+                    <!-- Fix5: no undock-all confirmation — the button undocks immediately. -->
+                    <!-- Fix2: dock action lives in the STATUS card now (selected-port
+                         card removed from the visible inspector per user feedback). -->
+                    <!-- Fix5: no "dock now" button and no docking confirmation panel —
+                         choosing a target port (scheme marker or inline row button) docks immediately. -->
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+            <!-- Own ports card (console v2) -->
+            <controls:PanelContainer HorizontalExpand="True" Margin="0 0 0 6">
+                <controls:PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#0B141B" BorderColor="#1C2F3B" BorderThickness="1" />
+                </controls:PanelContainer.PanelOverride>
+                <controls:BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6 4">
+                    <controls:PanelContainer MinSize="0 3" Margin="0 0 0 4" HorizontalExpand="True">
+                        <controls:PanelContainer.PanelOverride>
+                            <gfx:StyleBoxFlat BackgroundColor="#52E0CF" />
+                        </controls:PanelContainer.PanelOverride>
+                    </controls:PanelContainer>
+                    <controls:BoxContainer Orientation="Horizontal" HorizontalExpand="True" Margin="0 0 0 3">
+                        <controls:Label Name="DockingPortsLabel" Text="{controls:Loc 'shuttle-console-v2-fix-dock-own-ports'}"
+                                        FontColorOverride="#E8F4F8"
+                                        VerticalAlignment="Center"
+                                        HorizontalExpand="True"/>
+                    </controls:BoxContainer>
+                    <controls:BoxContainer Name="DockPorts" Orientation="Vertical"/>
+                </controls:BoxContainer>
+            </controls:PanelContainer>
+        </controls:BoxContainer>
+    </controls:ScrollContainer>
+    <!-- End Frontier -->
+
+</controls:BoxContainer>

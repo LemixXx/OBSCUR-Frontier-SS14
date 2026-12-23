@@ -1,0 +1,12 @@
+<Control xmlns="https://spacestation14.io"
+         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+        <!-- hud-editor4: HorizontalExpand on the container and the checkbox itself.
+             Without it the checkbox measured 0 wide and the trait name clipped away,
+             leaving an empty square when a trait was added. -->
+        <BoxContainer Name="Container"
+                      Orientation="Horizontal"
+                      HorizontalExpand="True">
+            <CheckBox Name="Checkbox" Access="Public" HorizontalExpand="True" MinSize="120 28"
+                      StyleClasses="LuaMEditorCard"/>
+        </BoxContainer>
+</Control>

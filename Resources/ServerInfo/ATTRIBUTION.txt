@@ -1,0 +1,9 @@
+Russian translation of Resources/ServerInfo guidebook files.
+
+These files were translated for this fork from the original Frontier Station en-US ServerInfo:
+- community Russian translations from Monolith-DS (https://github.com/Lua-Frontier/Monolith-DS, AGPL 3.0),
+- community Russian translations from Sector Frontier 14 (https://github.com/salo2016/sector-frontier-14, AGPL 3.0),
+- community Russian translations from Forge Station (https://github.com/Forge-Station/Frontier, AGPL 3.0),
+- the remaining files were translated manually or with machine translation and edited for this fork.
+
+See the "Attributions" section of LEGAL.md in the repository root.

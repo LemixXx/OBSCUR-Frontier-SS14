@@ -1,0 +1,19 @@
+# Russian localization. Portions adapted from Frontier en-US and community ru-RU translations:
+# Corvax/Syndicate (MIT), Forge Station, Sector Frontier 14, Monolith-DS (AGPL 3.0); see LEGAL.md and ATTRIBUTION.txt.
+
+bluespace-artifact-event-announcement = На станции обнаружена нестабильная блюспейс аномалия. Пожалуйста, незамедлительно сообщайте научному отделу о { $sighting }.
+
+bluespace-artifact-sighting-1 = ярких вспышках света
+
+bluespace-artifact-sighting-2 = странных звуках, доносящихся из технических туннелей
+
+bluespace-artifact-sighting-3 = неестественных конструкциях
+
+bluespace-artifact-sighting-4 = непостижимых инопланетных объектах
+
+bluespace-artifact-sighting-5 = незнакомых предметах в странных местах
+
+bluespace-artifact-sighting-6 = неизвестных инопланетных артефактах
+
+bluespace-artifact-sighting-7 = взрывах ламп, сопровождаемых странными звуками
+

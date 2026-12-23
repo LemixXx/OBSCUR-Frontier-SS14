@@ -1,0 +1,39 @@
+<Document>
+  # Шаттл преследования класса PROWLER
+  <Box Margin="-130">
+  <GuideEntityEmbed Entity="ShuttleBannerNFSD" Caption=""/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapProwler" Caption="" Margin="-20"/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Флотский шаттл:[/color] Нет
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 3-4.
+
+  [color=#a4885c]Тип генератора энергии:[/color] Банан
+
+  [color=#a4885c]Экспедиции:[/color] Нет
+
+  [color=#a4885c]Консоль IFF:[/color] Да
+
+  [color=#a4885c]Минимальный уровень доступа:[/color] Сержант
+
+  «Средний патрульный корабль класса Prowler представляет собой специализированное судно для преследования дальнего космоса с усовершенствованным набором датчиков и средней грузоподъемностью».
+
+  # Функции корабля
+  <GuideEntityEmbed Entity="SignRadiationMed" Caption="CAUTION"/>
+  - Будьте осторожны при заправке генератора, так как из него происходит утечка радиации, и без защиты можно нанести вред.
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Shutters"/>
+  - В кабине одна кнопка: кнопка в желто-черной рамке управляет противовзрывными дверцами.
+
+  # Советы по управлению шаттлами NSF Prowler
+  - Оптимальная [bold]Заданная мощность[/bold] (кВт) для генераторного агрегата составляет [color=#a4885c]32,5 [bold]кВт[/bold][/color]. Если вы добавили дополнительные машины, проверьте шаттл [bold]Бюро БТР[/bold], чтобы отслеживать потребляемую мощность шаттла и соответствующим образом отрегулировать [bold]Заданную мощность[/bold] генератора. Более общую информацию об электросети и других системах жизнеобеспечения см. в статьях справочника [textlink="Power" link="Power"] и [textlink="Preflight Checklist" link="PreflightChecklist"/].
+  <Box>
+  </Box>
+  - Основы [bold]пилотирования шаттла[/bold] см. в [textlink="Piloting" link="Piloting"] и [textlink="Sector Topology" link="SectorTopology"/].
+  - Основы [bold]перевозки грузов[/bold] см. в [textlink="Cargo Hauling" link="CargoHauling"].
+  - Основы [bold]экспедиционного дайвинга[/bold] см. в [textlink="Expeditions" link="Expeditions"].
+  - Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или повышать в должности членов экипажа по своему желанию. Для получения дополнительной информации см. [textlink="Hiring" link="Hiring"].
+</Document>

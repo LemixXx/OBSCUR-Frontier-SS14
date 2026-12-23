@@ -1,0 +1,684 @@
+# Base prototypes
+
+- type: latheRecipe
+  abstract: true
+  id: BasePrizeRecipe
+  categories: [NFToys]
+  applyMaterialDiscount: false
+  completetime: 4
+
+- type: latheRecipe
+  abstract: true
+  id: BasePrize10Recipe
+  categories: [NFToys]
+  parent: BasePrizeRecipe
+  materials:
+    PrizeTicket: 10
+
+- type: latheRecipe
+  abstract: true
+  id: BasePrize15Recipe
+  categories: [NFToys]
+  parent: BasePrizeRecipe
+  materials:
+    PrizeTicket: 15
+
+- type: latheRecipe
+  abstract: true
+  id: BasePrize20Recipe
+  categories: [NFToys]
+  parent: BasePrizeRecipe
+  materials:
+    PrizeTicket: 20
+
+- type: latheRecipe
+  abstract: true
+  id: BasePrize50Recipe
+  categories: [NFToys]
+  parent: BasePrizeRecipe
+  materials:
+    PrizeTicket: 50
+
+# Recipes
+
+- type: latheRecipe
+  id: PrizeBallRecipe
+  result: PrizeBall
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: PlushieHampterRecipe
+  result: PlushieHampter
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieVulpRecipe
+  result: PlushieVulp
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieMothRecipe
+  result: PlushieMoth
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieBeeRecipe
+  result: PlushieBee
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieLizardRecipe
+  result: PlushieLizard
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: NFPlushieSharkMinnowRecipe
+  result: NFPlushieSharkMinnow
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieSpaceLizardRecipe
+  result: PlushieSpaceLizard
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieOceanLizardRecipe
+  result: PlushieOceanLizard
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieVoxRecipe
+  result: PlushieVox
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieMoffRecipe
+  result: PlushieMoth
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieHarpyRecipe
+  result: PlushieHarpy
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieYarrpyRecipe
+  result: PlushieYarrpy
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieMailVulpRecipe
+  result: PlushieMailVulp
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieYarrMothRecipe
+  result: PlushieYarrMoth
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieMoffsicianRecipe
+  result: PlushieMoffsician
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieMoffbarRecipe
+  result: PlushieMoffbar
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieDionaRecipe
+  result: PlushieDiona
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieSharkGreyRecipe
+  result: PlushieSharkGrey
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieSharkBlueRecipe
+  result: PlushieSharkBlue
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieSharkPinkRecipe
+  result: PlushieSharkPink
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieRatvarRecipe
+  result: PlushieRatvar
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieNarRecipe
+  result: PlushieNar
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieSlimeRecipe
+  result: PlushieSlime
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieSnakeRecipe
+  result: PlushieSnake
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieCarpRecipe
+  result: PlushieCarp
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlasticBananaRecipe
+  result: PlasticBanana
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: BeachBallRecipe
+  result: BeachBall
+  categories: [NFToys]
+  parent: BasePrize20Recipe
+
+- type: latheRecipe
+  id: BasketballRecipe
+  result: Basketball
+  categories: [NFToys]
+  parent: BasePrize20Recipe
+
+- type: latheRecipe
+  id: FootballRecipe
+  result: Football
+  categories: [NFToys]
+  parent: BasePrize20Recipe
+
+- type: latheRecipe
+  id: ToyHammerRecipe
+  result: ToyHammer
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: WhoopieCushionRecipe
+  result: WhoopieCushion
+  categories: [NFToys]
+  parent: BasePrizeRecipe
+  materials:
+    PrizeTicket: 25
+
+- type: latheRecipe
+  id: ClownRecorderRecipe
+  result: ClownRecorder
+  categories: [NFToys]
+  parent: BasePrizeRecipe
+  materials:
+    PrizeTicket: 25
+
+- type: latheRecipe
+  id: PonderingOrbRecipe
+  result: PonderingOrb
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: CrayonBoxRecipe
+  result: CrayonBox
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: CrayonRainbowRecipe
+  result: CrayonRainbow
+  categories: [NFToys]
+  parent: BasePrize20Recipe
+
+- type: latheRecipe
+  id: PlushieLampRecipe
+  result: PlushieLamp
+  categories: [NFToys]
+  parent: BasePrizeRecipe
+  materials:
+    PrizeTicket: 35
+
+- type: latheRecipe
+  id: PlushieAtmosianRecipe
+  result: PlushieAtmosian
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieRounyRecipe
+  result: PlushieRouny
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieXenoRecipe
+  result: PlushieXeno
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: FoamCrossbowRecipe
+  result: FoamCrossbow
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: NFBoxDonkSoftBoxRecipe
+  result: NFBoxDonkSoftBox
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: NFRevolverCapGunRecipe
+  result: NFRevolverCapGun
+  categories: [NFToys]
+  parent: BasePrizeRecipe
+  materials:
+    PrizeTicket: 80
+
+- type: latheRecipe
+  id: NFBoxCartridgeCapRecipe
+  result: NFBoxCartridgeCap
+  categories: [NFToys]
+  parent: BasePrize20Recipe
+
+- type: latheRecipe
+  id: ToyAmongPequenoRecipe
+  result: ToyAmongPequeno
+  categories: [NFToys]
+  parent: BasePrizeRecipe
+  materials:
+    PrizeTicket: 100
+
+- type: latheRecipe
+  id: FoamCutlassRecipe
+  result: FoamCutlass
+  categories: [NFToys]
+  parent: BasePrizeRecipe
+  materials:
+    PrizeTicket: 30
+
+- type: latheRecipe
+  id: FoamBladeRecipe
+  result: FoamBlade
+  categories: [NFToys]
+  parent: BasePrize20Recipe
+
+- type: latheRecipe
+  id: ToyRubberDuckRecipe
+  result: ToyRubberDuck
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyMouseRecipe
+  result: ToyMouse
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyAiRecipe
+  result: ToyAi
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyGriffinRecipe
+  result: ToyGriffin
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyHonkRecipe
+  result: ToyHonk
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyIanRecipe
+  result: ToyIan
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyMarauderRecipe
+  result: ToyMarauder
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyGygaxRecipe
+  result: ToyGygax
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyOdysseusRecipe
+  result: ToyOdysseus
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyOwlmanRecipe
+  result: ToyOwlman
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyPhazonRecipe
+  result: ToyPhazon
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyFireRipleyRecipe
+  result: ToyFireRipley
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyReticenceRecipe
+  result: ToyReticence
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyRipleyRecipe
+  result: ToyRipley
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToySeraphRecipe
+  result: ToySeraph
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyDurandRecipe
+  result: ToyDurand
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToySkeletonRecipe
+  result: ToySkeleton
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: FaceHuggerPlushieRecipe
+  result: FaceHuggerPlushie
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: PetRockCarrierkRecipe
+  result: PetRockCarrier
+  categories: [NFToys]
+  parent: BasePrizeRecipe
+  materials:
+    PrizeTicket: 100
+
+- type: latheRecipe
+  id: PlushieGnomeRecipe
+  result: PlushieGnome
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieLoveableRecipe
+  result: PlushieLoveable
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieDeerRecipe
+  result: PlushieDeer
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieIpcRecipe
+  result: PlushieIpc
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieGreyRecipe
+  result: PlushieGrey
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieRedFoxRecipe
+  result: PlushieRedFox
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushiePurpleFoxRecipe
+  result: PlushiePurpleFox
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushiePinkFoxRecipe
+  result: PlushiePinkFox
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieOrangeFoxRecipe
+  result: PlushieOrangeFox
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieMarbleFoxRecipe
+  result: PlushieMarbleFox
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieCrimsonFoxRecipe
+  result: PlushieCrimsonFox
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieCoffeeFoxRecipe
+  result: PlushieCoffeeFox
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieBlueFoxRecipe
+  result: PlushieBlueFox
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieBlackFoxRecipe
+  result: PlushieBlackFox
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieCorgiRecipe
+  result: PlushieCorgi
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieGirlyCorgiRecipe
+  result: PlushieGirlyCorgi
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieRobotCorgiRecipe
+  result: PlushieRobotCorgi
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieCatBlackRecipe
+  result: PlushieCatBlack
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieCatOrangeRecipe
+  result: PlushieCatOrange
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieCatSiamesRecipe
+  result: PlushieCatSiames
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieCatTabbyRecipe
+  result: PlushieCatTabby
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieCatTuxedoRecipe
+  result: PlushieCatTuxedo
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+- type: latheRecipe
+  id: PlushieCatWhiteRecipe
+  result: PlushieCatWhite
+  categories: [NFToys]
+  parent: BasePrize15Recipe
+
+# EMAG
+
+- type: latheRecipe
+  id: NFPlushieBotanistRecipe
+  result: NFPlushieBotanist
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: NFPlushieCmoRecipe
+  result: NFPlushieCmo
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: NFPlushieConstructionRecipe
+  result: NFPlushieConstruction
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: NFPlushieEngineerRecipe
+  result: NFPlushieEngineer
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: PlushieJesterRecipe
+  result: PlushieJester
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: PlushieJanitorRecipe
+  result: PlushieJanitor
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: PlushieNukeRecipe
+  result: PlushieNuke
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: PlushieRGBeeRecipe
+  result: PlushieRGBee
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: BalloonCorgiRecipe
+  result: BalloonCorgi
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: BalloonSynRecipe
+  result: BalloonSyn
+  categories: [NFToys]
+  parent: BasePrizeRecipe
+  materials:
+    PrizeTicket: 30
+
+- type: latheRecipe
+  id: ToyNukeRecipe
+  result: ToyNuke
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: ToyMaulerRecipe
+  result: ToyMauler
+  categories: [NFToys]
+  parent: BasePrize10Recipe
+
+- type: latheRecipe
+  id: PlushieAbductorRecipe
+  result: PlushieAbductor
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: PlushieAbductorAgentRecipe
+  result: PlushieAbductorAgent
+  categories: [NFToys]
+  parent: BasePrize50Recipe
+
+- type: latheRecipe
+  id: PlushieGoblinRecipe
+  result: PlushieGoblin
+  categories: [NFToys]
+  parent: BasePrize50Recipe

@@ -1,0 +1,37 @@
+<Document>
+  # Расширение и ремонт станции
+  В Space Station 14 игроки часто расширяют станцию или латали дыры после метеоритов и других повреждений.
+
+  ## Решётка (Lattice)
+  Решётка — металлические прутья в открытом космосе. Основание для строительства и анкоринга объектов.
+
+  <Box>
+    <GuideEntityEmbed Entity="SheetSteel" Caption=""/>
+    <GuideEntityEmbed Entity="PartRodMetal" Caption=""/>
+  </Box>
+
+  Поставьте решётку прутьями по [color=yellow][bold][keybind="Use"][/bold][/color]. Из стали можно скрафтить прутья в меню строительства.
+
+  Решётка не держит давление — газы будут утекать в космос.
+
+  Снять решётку можно кусачками по [color=yellow][bold][keybind="Use"][/bold][/color].
+
+  Если не даёт поставить решётку — рядом слишком близко другая оторванная сетка. Снимите лишнюю кусачками.
+
+  ## Плиты корпуса (Hull Tiles)
+  Плиты корпуса — твёрдое основание станции, на котором «сидят» все остальные части.
+
+  <Box>
+    <GuideEntityEmbed Entity="SheetSteel" Caption=""/>
+    <GuideEntityEmbed Entity="FloorTileItemSteel" Caption=""/>
+    <GuideEntityEmbed Entity="FloorTileItemDark" Caption=""/>
+    <GuideEntityEmbed Entity="FloorTileItemWhite" Caption=""/>
+  </Box>
+
+  Превратите решётку в плиту, используя стальной лист или почти любой вид напольной плитки по [color=yellow][bold][keybind="Use"][/bold][/color]. Плита держит давление и газы.
+
+  Лучше использовать плитку вместо стали: из одного листа крафтится 4 плитки.
+
+  RCD позволяет разобрать плиты обратно в решётку.
+
+</Document>

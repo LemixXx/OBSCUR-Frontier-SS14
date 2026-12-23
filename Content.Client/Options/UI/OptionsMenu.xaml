@@ -1,0 +1,19 @@
+<DefaultWindow xmlns="https://spacestation14.io"
+            xmlns:tabs="clr-namespace:Content.Client.Options.UI.Tabs"
+            xmlns:dtabs="clr-namespace:Content.Client._DV.Options.UI.Tabs"
+            xmlns:nfvoice="clr-namespace:Content.Client._NF.Voice.UI"
+            xmlns:luam="clr-namespace:Content.Client._LuaM.Options"
+            Title="{Loc 'ui-options-title'}"
+            MinSize="800 450">
+    <TabContainer Name="Tabs" Access="Public">
+        <tabs:MiscTab Name="MiscTab" />
+        <tabs:GraphicsTab Name="GraphicsTab" />
+        <tabs:KeyRebindTab Name="KeyRebindTab" />
+        <tabs:AudioTab Name="AudioTab" />
+        <nfvoice:VoiceTab Name="VoiceTab" />
+        <tabs:AccessibilityTab Name="AccessibilityTab" />
+        <tabs:AdminOptionsTab Name="AdminOptionsTab" />
+        <dtabs:DeltaTab Name="ExtraTab" /> <!-- Delta-V -->
+        <luam:RadioKeysTab Name="RadioKeysTab" /> <!-- LuaM: radio channel letters -->
+    </TabContainer>
+</DefaultWindow>

@@ -1,0 +1,23 @@
+<Control xmlns="https://spacestation14.io">
+    <BoxContainer Margin="8,4,8,4" Orientation="Vertical">
+        <BoxContainer Orientation="Horizontal">
+            <Label Name="ItemName" HorizontalExpand="True" />
+            <Label Name="ItemTier" HorizontalAlignment="Right" />
+        </BoxContainer>
+        <PanelContainer StyleClasses="HighDivider" Margin="0,1,0,2" />
+        <BoxContainer HorizontalExpand="True" Orientation="Horizontal">
+            <BoxContainer Orientation="Vertical" VerticalAlignment="Center" Margin="0,0,8,0">
+                <TextureRect
+                    Name="ItemTexture"
+                    MinSize="48 48"
+                    Stretch="KeepAspectCentered" />
+                <Button
+                    Name="ClaimButton"
+                    MinWidth="72"
+                    HorizontalAlignment="Center"
+                    Access="Public" />
+            </BoxContainer>
+            <RichTextLabel Name="ItemDescription" VerticalAlignment="Top" HorizontalExpand="True" />
+        </BoxContainer>
+    </BoxContainer>
+</Control>

@@ -1,0 +1,45 @@
+# Author Info
+# GitHub: crystalHex (https://github.com/crystalHex)
+# Discord: ???
+
+# Maintainer Info
+# GitHub: crystalHex (https://github.com/crystalHex)
+# Discord: ???
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: DecadeDove
+  parent: BaseVessel
+  name: DYS Dove
+  description: Универсальный легкий грузовой корабль, предназначенный для экспедиций.
+  price: 58000
+  minPriceMarkup: 1.1
+  category: Medium
+  group: Expedition
+  shuttlePath: /Maps/_NF/Shuttles/Expedition/decadedove.yml
+  guidebookPage: ShipyardDove
+  class:
+  - Expedition
+  engine:
+  - AME
+
+- type: gameMap
+  id: DecadeDove
+  mapName: 'DYS Dove'
+  mapPath: /Maps/_NF/Shuttles/Expedition/decadedove.yml
+  minPlayers: 0
+  stations:
+    DecadeDove:
+      stationProto: StandardFrontierExpeditionVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Dove {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

@@ -1,0 +1,23 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Frontier adaptation: mutuallyExclusiveTraits (Heretic trait) and excludedCompanies (CompanyComponent)
+# are not present in this fork; turn-in pallets pay FrontierUplinkCoin, so the wanted trait also carries
+# an equal FrontierUplinkCoin value next to FederationMilitaryCredit.
+# The TSF side of the Corporate Agent trait: announces wanted people and lists them on the console.
+- type: trait
+  id: FederationWanted
+  name: trait-federation-wanted-name
+  description: trait-federation-wanted-desc
+  category: Physical
+  cost: -10
+  blacklist:
+    components:
+    - BorgChassis
+  components:
+  - type: AddComponentsAfterTime
+    addComponentsOnSelection:
+    - type: Contraband
+      hideValues: true
+      turnInValues:
+        FederationMilitaryCredit: 250
+        FrontierUplinkCoin: 250
+    - type: FederationWanted

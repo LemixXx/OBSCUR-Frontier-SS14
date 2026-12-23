@@ -1,0 +1,44 @@
+# Author Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Maintainer Info
+# GitHub: erhardsteinhauer
+# Discord: erhardsteinhauer
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Searchlight
+  parent: BaseVessel
+  name: LVHI Searchlight
+  description: Небольшое судно, предназначенное для поиска и эвакуации раненых сотрудников NT. Производитель Langstad-Voigt Heavy Industries.
+  price: 34500 # 28475 0.2 34170
+  category: Small
+  group: Medical
+  shuttlePath: /Maps/_NF/Shuttles/searchlight.yml
+  guidebookPage: ShipyardSearchlight
+  class:
+  - Medical
+  engine:
+  - Uranium
+
+- type: gameMap
+  id: Searchlight
+  mapName: 'Searchlight'
+  mapPath: /Maps/_NF/Shuttles/searchlight.yml
+  minPlayers: 0
+  stations:
+    Searchlight:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Searchlight {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

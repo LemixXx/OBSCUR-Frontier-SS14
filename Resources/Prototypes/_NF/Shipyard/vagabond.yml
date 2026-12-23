@@ -1,0 +1,49 @@
+# Author Info
+# GitHub: https://github.com/DustScoundrel
+# Discord: 691415110282903552
+
+# Maintainer Info
+# GitHub: https://github.com/MoistBiscuits
+# Discord: 159375107855351808
+#
+# GitHub: https://github.com/Bartholemew-Dingleberry/
+# Discord: bartholomew_dingleberry
+
+# Shuttle Notes:
+#
+
+- type: vessel
+  id: Vagabond
+  parent: BaseVessel
+  name: NT Vagabond
+  description: Адаптируемый дальнемагистральный промышленный грузовой корабль, который пилоты адаптировали для самых разных целей.
+  price: 86000 # appraises at 66579 with 5k from the Emu spawner so 71579, 20%= 14440 + 72204 = 85894
+  category: Medium
+  group: Shipyard
+  shuttlePath: /Maps/_NF/Shuttles/vagabond.yml
+  guidebookPage: ShipyardVagabond
+  class:
+  - Cargo
+  - Salvage
+  engine:
+  - Plasma
+
+- type: gameMap
+  id: Vagabond
+  mapName: 'NT Vagabond'
+  mapPath: /Maps/_NF/Shuttles/vagabond.yml
+  minPlayers: 0
+  stations:
+    Vagabond:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Vagabond {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

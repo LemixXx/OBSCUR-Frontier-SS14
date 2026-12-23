@@ -1,0 +1,14 @@
+- type: entity
+  parent: BaseComputerCircuitboard
+  id: GunneryControlComputerCircuitboard
+  name: gunnery control computer board
+  description: A computer printed circuit board for a gunnery control computer.
+  components:
+    # LuaM-start: contextual guidebook route.
+    # LuaM-end
+    - type: Sprite
+      state: cpu_command
+    - type: ComputerBoard
+      prototype: ComputerGunneryConsole
+    - type: ComputerTabletopBoard
+      prototype: ComputerTabletopGunneryConsole

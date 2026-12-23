@@ -1,0 +1,289 @@
+# Base prototypes
+
+- type: latheRecipe
+  abstract: true
+  parent: BaseToolRecipe
+  id: BaseSurgicalRecipe
+  categories: [Medical]
+  materials:
+    Steel: 200
+
+# Recipes
+
+- type: latheRecipe
+  parent: BaseSurgicalRecipe
+  id: Scalpel
+  result: Scalpel
+  categories: [Medical]
+
+- type: latheRecipe
+  parent: BaseSurgicalRecipe
+  id: Retractor
+  result: Retractor
+  categories: [Medical]
+
+- type: latheRecipe
+  parent: BaseSurgicalRecipe
+  id: Cautery
+  result: Cautery
+  categories: [Medical]
+
+- type: latheRecipe
+  parent: BaseToolRecipe
+  id: Drill
+  result: Drill
+  categories: [Medical]
+  materials:
+    Steel: 200
+    Plastic: 100
+
+- type: latheRecipe
+  parent: BaseSurgicalRecipe
+  id: Saw
+  result: Saw
+  categories: [Medical]
+
+- type: latheRecipe
+  parent: BaseSurgicalRecipe
+  id: Hemostat
+  result: Hemostat
+  categories: [Medical]
+
+- type: latheRecipe
+  id: BodyBag
+  result: BodyBagFolded
+  categories: [Medical]
+  completetime: 2
+  materials:
+    Plastic: 300
+
+- type: latheRecipe
+  id: Brutepack
+  result: Brutepack1
+  categories: [Medical]
+  completetime: 1
+  materials:
+    Steel: 25
+    Plastic: 25
+
+- type: latheRecipe
+  id: Ointment
+  result: Ointment1
+  categories: [Medical]
+  completetime: 1
+  materials:
+    Glass: 25
+    Plastic: 25
+
+- type: latheRecipe
+  id: Gauze
+  result: Gauze1
+  categories: [Medical]
+  completetime: 1
+  materials:
+    Cloth: 100 # lathe more efficient than handcrafting
+
+- type: latheRecipe
+  id: HandheldHealthAnalyzer
+  result: HandheldHealthAnalyzerEmpty
+  categories:
+  - Tools
+  completetime: 4
+  materials:
+    Glass: 500
+    Steel: 500
+
+- type: latheRecipe
+  id: ClothingHandsGlovesLatex
+  result: ClothingHandsGlovesLatex
+  categories: [Medical]
+  completetime: 2
+  materials:
+    Plastic: 300
+
+- type: latheRecipe
+  id: ClothingHandsGlovesNitrile
+  result: ClothingHandsGlovesNitrile
+  categories: [Medical]
+  completetime: 2
+  materials:
+    Plastic: 100
+    Durathread: 200
+
+- type: latheRecipe
+  id: ClothingMaskSterile
+  result: ClothingMaskSterile
+  categories: [Medical]
+  completetime: 2
+  materials:
+    Plastic: 50
+
+- type: latheRecipe
+  id: DiseaseSwab
+  result: DiseaseSwab
+  categories: [Medical]
+  completetime: 1
+  materials:
+    Cloth: 20
+    Plastic: 20
+
+- type: latheRecipe
+  id: Implanter
+  result: Implanter
+  categories: [Medical]
+  completetime: 1
+  materials:
+    Glass: 500
+    Steel: 500
+
+- type: latheRecipe
+  id: Defibrillator
+  result: DefibrillatorEmpty
+  categories: [Medical]
+  completetime: 2
+  materials:
+    Steel: 300
+
+- type: latheRecipe
+  id: Medkit
+  result: Medkit
+  categories: [Medical]
+  name: lathe-recipe-Medkit-name
+  completetime: 2
+  materials:
+    Plastic: 300
+
+- type: latheRecipe
+  parent: Medkit
+  id: MedkitBurn
+  result: MedkitBurn
+  categories: [Medical]
+  name: lathe-recipe-MedkitBurn-name
+
+- type: latheRecipe
+  parent: Medkit
+  id: MedkitToxin
+  result: MedkitToxin
+  categories: [Medical]
+  name: lathe-recipe-MedkitToxin-name
+
+- type: latheRecipe
+  parent: Medkit
+  id: MedkitO2
+  result: MedkitO2
+  categories: [Medical]
+  name: lathe-recipe-MedkitO2-name
+
+- type: latheRecipe
+  parent: Medkit
+  id: MedkitBrute
+  result: MedkitBrute
+  categories: [Medical]
+  name: lathe-recipe-MedkitBrute-name
+
+- type: latheRecipe
+  parent: Medkit
+  id: MedkitAdvanced
+  result: MedkitAdvanced
+  categories: [Medical]
+  name: lathe-recipe-MedkitAdvanced-name
+
+- type: latheRecipe
+  parent: Medkit
+  id: MedkitRadiation
+  result: MedkitRadiation
+  categories: [Medical]
+  name: lathe-recipe-MedkitRadiation-name
+
+- type: latheRecipe
+  parent: Medkit
+  id: MedkitCombat
+  result: MedkitCombat
+  categories: [Medical]
+  name: lathe-recipe-MedkitCombat-name
+
+- type: latheRecipe
+  parent: BaseToolRecipe
+  id: HandLabeler
+  result: HandLabeler
+  categories: [Medical]
+  materials:
+    Plastic: 100
+
+- type: latheRecipe
+  id: Jug
+  result: Jug
+  categories: [Medical]
+  completetime: 4
+  materials:
+    Plastic: 200 # Frontier: 400<200
+
+- type: latheRecipe
+  id: RollerBedSpawnFolded
+  result: RollerBedSpawnFolded
+  categories: [Medical]
+  completetime: 1
+  materials:
+    Steel: 600
+    Plastic: 300
+
+- type: latheRecipe
+  parent: RollerBedSpawnFolded
+  id: CheapRollerBedSpawnFolded
+  result: CheapRollerBedSpawnFolded
+  categories: [Medical]
+
+- type: latheRecipe
+  parent: RollerBedSpawnFolded
+  id: EmergencyRollerBedSpawnFolded
+  result: EmergencyRollerBedSpawnFolded
+  categories: [Medical]
+
+- type: latheRecipe
+  id: WhiteCane
+  result: WhiteCane
+  categories: [Medical]
+  completetime: 2
+  materials:
+    Steel: 100
+    Plastic: 100
+
+- type: latheRecipe
+  id: OffsetCane
+  result: OffsetCane
+  categories: [Medical]
+  completetime: 2
+  materials:
+    Steel: 100
+    Plastic: 100
+
+- type: latheRecipe
+  id: OffsetCaneWood
+  result: OffsetCaneWood
+  categories: [Medical]
+  completetime: 2
+  materials:
+    Steel: 100
+    Wood: 100
+
+- type: latheRecipe
+  id: LauncherSyringe
+  result: LauncherSyringe
+  categories: [Medical]
+  completetime: 10
+  materials:
+    Silver: 200
+    Steel: 1000
+    Plastic: 200
+    Glass: 100
+
+- type: latheRecipe
+  id: MiniSyringe
+  result: MiniSyringe
+  categories: [Medical]
+  completetime: 2
+  materials:
+    Steel: 200
+    Glass: 100
+    Plastic: 100
+

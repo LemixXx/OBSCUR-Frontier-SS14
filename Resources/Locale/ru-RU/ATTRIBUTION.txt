@@ -1,0 +1,12 @@
+Russian localization (Resources/Locale/ru-RU).
+
+These translation files were assembled for this fork from:
+- the Frontier Station en-US locale (AGPL 3.0 / MIT, see LEGAL.md),
+- community Russian translations from Corvax / Syndicate (https://github.com/space-syndicate/space-station-14, MIT),
+- Forge Station (https://github.com/Forge-Station/Frontier, AGPL 3.0),
+- Sector Frontier 14 (https://github.com/salo2016/sector-frontier-14, AGPL 3.0),
+- Monolith-DS (https://github.com/Lua-Frontier/Monolith-DS, AGPL 3.0),
+- new strings translated manually or with machine translation and edited for this fork.
+
+See the "Attributions" section of LEGAL.md in the repository root.
+Each .ftl file carries the same attribution header comment.

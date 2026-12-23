@@ -1,0 +1,35 @@
+<Document>
+  # КАПИТАЛЬНЫЙ ШАТТЛ КЛАССА ИМПЕРАЦИЯ
+  <Box Margin="-130">
+  <GuideEntityEmbed Entity="ShuttleBannerNFSD" Caption=""/>
+  </Box>
+  <Box>
+  <GuideEntityEmbed Entity="ShuttleMapEmpress" Caption="" Margin="-20"/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Столица
+
+  [color=#a4885c]Флотский шаттл:[/color] Нет
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 6-8 человек.
+
+  [color=#a4885c]Тип генератора энергии:[/color] AME
+
+  [color=#a4885c]Экспедиции:[/color] Нет
+
+  [color=#a4885c]Консоль IFF:[/color] Да
+
+  [color=#a4885c]Минимальный уровень доступа:[/color] Пристав
+
+  «Большой патрульный корабль, способный нести до 4 более быстрых ударных кораблей меньшего размера. Флагманский корабль НФСД».
+
+  # Функции корабля
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Shutters"/>
+  - По всему кораблю расположены двадцать четыре кнопки: Кнопки с черно-желтой рамкой управляют противовзрывными дверями или ставнями. Кнопки с серой рамкой имеют множество функций.
+
+  # Советы по эксплуатации шаттлов NSF Empress
+  - Оптимальная [bold]Заданная мощность[/bold] (кВт) для генераторного агрегата составляет [color=#a4885c]82,5 [bold]кВт[/bold][/color]. Если вы добавили дополнительные машины, проверьте шаттл [bold]Бюро БТР[/bold], чтобы отслеживать потребляемую мощность шаттла и соответствующим образом отрегулировать [bold]Заданную мощность[/bold] генератора. Более общую информацию об электросети и других системах жизнеобеспечения см. в статьях справочника [textlink="Power" link="Power"] и [textlink="Preflight Checklist" link="PreflightChecklist"/].
+  - Основы [bold]пилотирования шаттла[/bold] см. в [textlink="Piloting" link="Piloting"] и [textlink="Sector Topology" link="SectorTopology"/].
+  - Основы [bold]перевозки грузов[/bold] см. в [textlink="Cargo Hauling" link="CargoHauling"].
+  - Основы [bold]экспедиционного дайвинга[/bold] см. в [textlink="Expeditions" link="Expeditions"].
+  - Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или повышать в должности членов экипажа по своему желанию. Для получения дополнительной информации см. [textlink="Hiring" link="Hiring"].
+</Document>

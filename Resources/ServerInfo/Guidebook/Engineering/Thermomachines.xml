@@ -1,0 +1,68 @@
+<Document>
+  # Термомашины
+  Термомашины - устройства, меняющие температуру газов в [textlink="трубосети" link="PipeNetworks"] или открытой атмосфере.
+  <Box>
+    <GuideEntityEmbed Entity="SpaceHeater" Caption=""/>
+    <GuideEntityEmbed Entity="GasThermoMachineHeater" Caption=""/>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption=""/>
+  </Box>
+  Они необходимы для поддержания нужных температур под разные задачи.
+
+  Все термомашины используют [textlink="электропитание" link="Power"] для нагрева/охлаждения. Сколько греют/охлаждают - напрямую связано с потреблением мощности.
+
+  У термомашин есть коэффициент эффективности: сколько они могут нагреть/охладить на единицу потребляемой мощности.
+
+  Чтобы не «перестреливать» цель, машины снижают мощность при приближении к целевой температуре, но потребление электричества остаётся прежним.
+
+  У всех термомашин допуск по цели равен [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="TemperatureTolerance"/] K[/color]. Они перестают греть/охлаждать, когда попадают в диапазон [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="TemperatureTolerance"/] K[/color] от цели.
+
+  ## Обогреватель помещения (Space Heater)
+  Переносной блок, который греет или охлаждает газ в открытой атмосфере.
+
+  <Box>
+    <GuideEntityEmbed Entity="SpaceHeater"/>
+  </Box>
+
+  Часто встречается в атмосферике; плату можно напечатать на имплантере плат в научном отделе.
+
+  Диапазон: охлаждение до [color=orange][protodata="SpaceHeater" comp="SpaceHeater" member="MinTemperature"/] K[/color], нагрев до [color=orange][protodata="SpaceHeater" comp="SpaceHeater" member="MaxTemperature"/] K[/color].
+
+  Есть три уровня мощности, определяющие скорость работы.
+  Ботаника и наука часто просят такие устройства для поддержания температур растений и установок.
+
+  ## Термомашины трубосети (Freezer и Heater)
+  Стационарные, более мощные блоки для нагрева/охлаждения газа в [textlink="трубосети" link="PipeNetworks"].
+
+  <Box>
+    <GuideEntityEmbed Entity="GasThermoMachineHeater"/>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezer"/>
+  </Box>
+
+  Потребляют [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="HeatCapacity" format="N0"/] Вт[/color] и могут греть/охлаждать до [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="MaxTemperature"/] K[/color] или до [color=orange][protodata="GasThermoMachineFreezer" comp="GasThermoMachine" member="MinTemperature"/] K[/color] соответственно.
+
+  Режим можно сменить разборкой и отвёрткой по плате; платы печатаются на имплантере плат.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasThermoMachineFreezer" Caption=""/>
+    <GuideEntityEmbed Entity="MachineFrame" Caption=""/>
+    <GuideEntityEmbed Entity="ThermomachineFreezerMachineCircuitBoard" Caption=""/>
+    <GuideEntityEmbed Entity="Screwdriver" Caption=""/>
+    <GuideEntityEmbed Entity="ThermomachineHeaterMachineCircuitBoard" Caption=""/>
+    <GuideEntityEmbed Entity="MachineFrame" Caption=""/>
+    <GuideEntityEmbed Entity="GasThermoMachineHeater" Caption=""/>
+
+  </Box>
+
+  ## Термомашины Hellfire
+  Наука может исследовать более мощные термомашины: hellfire heater и hellfire freezer.
+
+  <Box>
+    <GuideEntityEmbed Entity="GasThermoMachineHellfireHeater"/>
+    <GuideEntityEmbed Entity="GasThermoMachineHellfireFreezer"/>
+  </Box>
+
+  Они потребляют [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="HeatCapacity" format="N0"/] Вт[/color] и могут греть/охлаждать газ в трубосети до [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="MaxTemperature"/] K[/color] или до [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="MinTemperature"/] K[/color].
+
+  Однако они ещё и теряют [color=orange][protodata="GasThermoMachineHellfireFreezer" comp="GasThermoMachine" member="EnergyLeakPercentage" format="P0"/][/color] энергии в окружающую среду: греют или охлаждают открытую атмосферу. Это опасно, если не контролировать.
+
+</Document>

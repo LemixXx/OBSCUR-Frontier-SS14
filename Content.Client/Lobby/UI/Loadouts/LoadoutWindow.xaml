@@ -1,0 +1,33 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+         xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+         xmlns:graphics="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+         SetSize="800 800"
+         MinSize="800 150"> <!-- Frontier: min size Y - 128<150 -->
+    <PanelContainer StyleClasses="LuaMLobbyPanelDark" VerticalExpand="True">
+    <BoxContainer Orientation="Vertical" VerticalExpand="True">
+        <!-- Frontier -->
+        <Label Name="Cost" StyleClasses="LuaMLobbyBody" FontColorOverride="#CBB2B2"/>
+        <Label Name="Balance" StyleClasses="LuaMLobbyBalance" FontColorOverride="#58D86B"/>
+        <!-- End Frontier -->
+        <BoxContainer Name="RoleNameBox" Orientation="Vertical" Margin="5 0 5 0"> <!-- Frontier: margin - 10<5-->
+            <Label Name="LoadoutNameLabel" StyleClasses="LuaMLobbyHeading" FontColorOverride="#FF4D4D"/>
+            <PanelContainer HorizontalExpand="True" SetHeight="24" StyleClasses="LuaMLobbyPanel">
+                <LineEdit Name="RoleNameEdit" VerticalExpand="True" HorizontalExpand="True" StyleClasses="LuaMEditorInput"/>
+            </PanelContainer>
+        </BoxContainer>
+        <!-- Frontier -->
+        <BoxContainer Name="SearchContainer" Orientation="Horizontal" Margin="5 2 5 2" HorizontalExpand="True">
+            <LineEdit Name="SearchBar"
+                      PlaceHolder="{Loc 'frontier-loadout-search-placeholder'}"
+                      StyleClasses="LuaMEditorInput"
+                      HorizontalExpand="True"/>
+        </BoxContainer>
+        <!-- End Frontier -->
+        <VerticalTabContainer Name="LoadoutGroupsContainer"
+                              VerticalExpand="True"
+                              HorizontalExpand="True">
+        </VerticalTabContainer>
+    </BoxContainer>
+    </PanelContainer>
+</controls:FancyWindow>

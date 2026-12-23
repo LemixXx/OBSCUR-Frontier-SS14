@@ -1,0 +1,15 @@
+# Russian localization. Portions adapted from Frontier en-US and community ru-RU translations:
+# Corvax/Syndicate (MIT), Forge Station, Sector Frontier 14, Monolith-DS (AGPL 3.0); see LEGAL.md and ATTRIBUTION.txt.
+
+cmd-planet-desc = Конвертирует указанную карту в планету с определённым биомом.
+
+cmd-planet-help = { $command } <mapid> <biome>.
+
+cmd-planet-args = Требуется только 2 аргумента.
+
+cmd-planet-map = Не удалось спарсить { $map } как существующую карту.
+
+cmd-planet-map-prototype = Не удалось проиндексировать { $prototype } как существующий прототип шаблона биома.
+
+cmd-planet-success = Карта { $mapId } сделана Планетой. ВНИМАНИЕ! Для работы атмосферы необходимо загрузить карту (либо на новую карту, либо перезапустив игру).
+

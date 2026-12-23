@@ -1,0 +1,23 @@
+# OBSCUR: subscription groups synced from the cloddd website snapshot (users.tier in
+# cloddd/data/donations.json). Higher priority groups include lower ones.
+# Names live in the subscription-group-*-name loc keys.
+
+- type: subscriptionGroup
+  id: honk
+  name: subscription-group-honk-name
+  priority: 10
+
+- type: subscriptionGroup
+  id: carp
+  name: subscription-group-carp-name
+  priority: 20
+
+- type: subscriptionGroup
+  id: shark
+  name: subscription-group-shark-name
+  priority: 30
+
+- type: subscriptionGroup
+  id: pulsar
+  name: subscription-group-pulsar-name
+  priority: 40

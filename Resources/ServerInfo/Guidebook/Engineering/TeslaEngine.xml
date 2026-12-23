@@ -1,0 +1,73 @@
+<Document>
+  # Двигатель Теслы
+  Двигатель Теслы — мощный генератор, использующий «сферу молний» для выработки энергии.
+  <Box>
+    <GuideEntityEmbed Entity="TeslaGenerator"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="TeslaEnergyBall"/>
+  </Box>
+
+  Энергия получается из ударов молний по катушкам Теслы.
+
+  ## Поле удержания
+  Тесле нужно поле удержания, иначе шар молний вырвется и уничтожит станцию.
+  Рекомендуется [color=#a4885c]минимальный[/color] размер поля: большие поля позволяют шару дотягиваться до чувствительного оборудования, игнорируя заземлители и катушки.
+
+  <Box>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="TeslaGenerator" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Margin="0"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption="" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentField" Caption="" Rotation="90" Margin="0"/>
+    <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption="" Margin="0"/>
+  </Box>
+
+  ## Удары молний
+  При работе шар периодически бьёт молниями по окружению.
+  Приоритетны цели: катушки Теслы и заземлители. Если их нет в зоне — ударит почти по любой «питаемой» цели: подстанциям, APC и машиностроению. Бьёт и по мобам/экипажу — надевайте изолирующие перчатки.
+
+  ## Катушки Теслы
+  Их ставят вокруг шара, чтобы ловить энергию ударов и «экранировать» удалённое оборудование.
+  <Box>
+    <GuideEntityEmbed Entity="TeslaCoil" Caption=""/>
+    <GuideEntityEmbed Entity="TeslaCoil"/>
+    <GuideEntityEmbed Entity="TeslaCoil" Caption=""/>
+  </Box>
+  Катушки получают урон при каждом ударе и ломаются без ремонта — следите за состоянием.
+
+  При попадании катушка заряжает внутреннюю батарею и быстро скидывает энергию в сеть. Даже если нет потребителя — энергия уйдёт «в никуда», поэтому разумно поставить рядом SMES как буфер.
+
+  ## Заземлители
+  Заземлители защищают чувствительное оборудование и предотвращают «tesloose».
+
+  <Box>
+    <Box>
+      <GuideEntityEmbed Entity="TeslaGroundingRod" Caption=""/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="TeslaGroundingRod"/>
+    </Box>
+    <Box>
+      <GuideEntityEmbed Entity="TeslaGroundingRod" Caption=""/>
+    </Box>
+  </Box>
+
+  Заземлители не получают урона от молний, поэтому удобно делать «сетку безопасности» на случай поломки катушек.
+  Используйте их, чтобы защитить критичное оборудование (например, эмиттеры поля удержания).
+
+  ## Побег Теслы (tesloose)
+  Сбежавшая Тесла блуждает по станции, тянется к питаемым объектам и охотно бьёт по людям. Изолирующие перчатки защитят от удара, но не от попадания.
+
+  Теоретически уничтожается антипучками из портативного замедлителя частиц, но Тесла «толще» синги — понадобится много попаданий и слаженная команда.
+
+  <!-- Frontier: no particle decelerator -->
+
+</Document>

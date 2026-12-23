@@ -1,0 +1,58 @@
+<Document>
+# МЕДИЦИНСКИЙ ШАТЛОН СТАЗИС-КЛАССА
+<Box>
+  <GuideEntityEmbed Entity="ComputerCrewMonitoring" Caption="Rescue"/>
+  <GuideEntityEmbed Entity="NFPosterContrabandFsbLogo" Caption="Research"/>
+  <GuideEntityEmbed Entity="SignCryogenics" Caption="Restore"/>
+</Box>
+<Box>
+  <GuideEntityEmbed Entity="ShuttleMapStasis" Caption=""/>
+</Box>
+
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-4.
+
+  [color=#a4885c]Тип генератора энергии:[/color] Банан
+
+# Краткое описание трансфера
+
+«Криогенный медицинский крейсер реагирования. «Стазис» производится корпорацией «Фар Стар» в качестве технически продвинутого шаттла, предназначенного для выживания в условиях, которые наносят вред кораблям и экипажам, которых они спасают».
+
+# Функции корабля
+
+<Box>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Bolt Exterior Airlocks"/>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Actuate Blast Doors"/>
+  <GuideEntityEmbed Entity="ButtonFrameGrey" Caption="Actuate Shutters"/>
+</Box>
+
+# Медицинский
+
+[textlink="Medicine" link="Medical Doctor"/]
+
+[textlink="Chemistry" link="Chemist"/]
+
+[textlink="Chemicals" link="Chemicals"/]
+
+[textlink="Cryogenics" link="Cryogenics"/]
+
+[textlink="Botany" link="Botany"/]
+
+# Пилотирование
+
+[textlink="Piloting" link="Piloting"/]
+
+[textlink="Sector Topology" link="SectorTopology"/]
+
+# Набираем команду
+
+[textlink="Hiring" link="Hiring"/]
+
+Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+# ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+[textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

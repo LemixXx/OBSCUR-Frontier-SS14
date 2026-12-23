@@ -1,0 +1,32 @@
+- type: latheRecipe
+  id: PlantAnalyzer
+  parent: NFBaseToolsRecipe
+  result: PlantAnalyzerEmpty
+  categories: [Chemicals]
+  materials:
+    Glass: 500
+    Steel: 500
+    Plastic: 100
+    Gold: 100
+
+- type: latheRecipe
+  id: PlantBGoneSprayEmpty
+  parent: SprayBottle
+  result: PlantBGoneSprayEmpty
+  categories: [Chemicals]
+    
+- type: latheRecipe
+  id: WeedSprayEmpty
+  parent: SprayBottle
+  result: WeedSprayEmpty
+  categories: [Chemicals]
+  materials:
+    Plastic: 50
+    
+- type: latheRecipe
+  id: PestSprayEmpty
+  parent: SprayBottle
+  result: PestSprayEmpty
+  categories: [Chemicals]
+  materials:
+    Plastic: 50

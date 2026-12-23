@@ -1,0 +1,14 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_Mono).
+# Frontier adaptation: uses our BaseAction + Action/InstantAction schema.
+- type: entity
+  parent: BaseAction
+  id: ActionBlackFlash
+  name: Black Flash
+  description: Throw a hit with all of your strength. This will drain a lot of stamina.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Action
+    icon: _LuaM/Interface/Actions/black_flash.png
+    iconOn: _LuaM/Interface/Actions/black_flash_on.png
+  - type: InstantAction
+    event: !type:BlackFlashActionEvent

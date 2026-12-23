@@ -1,0 +1,30 @@
+#T1
+- type: loadout
+  id: NfsdBoxSurvivalNfsdOxygen
+  name: бокс выживания с увеличенным запасом кислорода
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: NFOxygenBreather
+  storage:
+    back:
+    - NFBoxSurvivalExtended
+
+- type: loadout
+  id: NfsdBoxSurvivalNfsdNitrogen
+  name: ящик для выживания с увеличенным запасом азота
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: NFNitrogenBreather
+  storage:
+    back:
+    - NFBoxSurvivalExtendedNitrogen
+
+- type: loadout
+  id: NfsdBoxSurvivalNfsdSheleg
+  name: бокс выживания с увеличенным запасом кислорода
+  hideEffects:
+  - !type:GroupLoadoutEffect
+    proto: NFSheleg
+  storage:
+    back:
+    - NFBoxSurvivalExtendedSheleg

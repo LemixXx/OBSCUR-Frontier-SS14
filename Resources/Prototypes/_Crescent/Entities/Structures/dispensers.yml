@@ -1,0 +1,90 @@
+- type: entity
+  id: BaseMachineDispenser # OBSCUR Wave 10: donor id BaseDispenser collides with the vanilla wall-dispenser base
+  parent: BaseMachinePowered
+  name: dispenser
+  description: Dispenser
+  abstract: true
+  components:
+  - type: AmbientOnPowered
+  - type: AmbientSound
+    volume: -9
+    range: 3
+    enabled: false
+    sound:
+      path: /Audio/Ambience/Objects/vending_machine_hum.ogg
+  - type: Sprite
+    sprite: Structures/Machines/VendingMachines/empty.rsi
+    snapCardinals: true
+  - type: Physics
+    bodyType: Static
+  - type: Transform
+    noRot: true
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.25,-0.45,0.25,0.45"
+        mask:
+        - MachineMask
+        layer:
+        - MachineLayer
+        density: 200
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalGlassBreak
+  - type: Repairable
+    doAfterDelay: 8
+  - type: WiresPanel
+  - type: Wires
+    boardName: wires-board-name-vendingmachine
+    layoutId: Vending
+  - type: Anchorable
+  - type: Electrified
+    enabled: false
+    usesApcPower: true
+  - type: PointLight
+    enabled: false
+    castShadows: false
+    radius: 1.5
+  - type: LitOnPowered
+  - type: ApcPowerReceiver
+    powerLoad: 50
+  - type: Actions
+  - type: Appearance
+  - type: WiresVisuals
+
+# OBSCUR Wave 10: generic turn-in chute. The donor's _Mono cargo chutes are bound to
+# its TradeGood* economy prototypes, which do not exist in this fork, so the concrete
+# machine below uses vanilla items/cash instead.
+- type: entity
+  id: PaperWrittenDispenserInstructions
+  name: "dispenser instructions"
+  parent: Paper
+  components:
+  - type: TimedDespawn
+    lifetime: 120
+  - type: StaticPrice
+    price: 0
+    vendPrice: 10
+
+- type: entity
+  parent: BaseMachineDispenser
+  id: CargoTurnInChute
+  name: cargo turn-in chute
+  description: A machine that accepts goods handed to it and pays out after a short delay. Click it with an empty hand to read the instructions.
+  components:
+  - type: Dispenser
+    defaultItem: PaperWrittenDispenserInstructions
+    inventory:
+      SheetSteel1: SpaceCash1000
+      SheetPlasteel1: SpaceCash1500
+      SheetGlass1: SpaceCash500

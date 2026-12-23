@@ -1,0 +1,63 @@
+# OBSCUR Autodoc: automated surgery machine built on our own surgery system
+# (Content.Server/_NF/Surgery), not Shitmed. Behavior reference: Monolith-DS Autodoc
+# (Content.*/_LuaM/Autodoc, AGPL-3.0) - see LEGAL.md attributions.
+- type: entity
+  id: AutodocMachine
+  parent: OperatingTable
+  name: autodoc
+  description: Automated surgical machine. Buckle a patient in and the capsule lid closes around them. Load organs or limbs into the internal storage (click the machine with an item in hand, or use the storage panel), click a body part or organ on the scheme and press start. Needs power. The patient may operate on themselves - except extracting their own brain.
+  components:
+  - type: Sprite
+    sprite: _NF/Structures/Machines/autodoc.rsi
+    noRot: true
+    layers:
+    - state: icon
+      map: [ "enum.AutodocVisualLayers.Base" ]
+    # Closed-capsule cover. Until dedicated open/closed art exists in the RSI this layer
+    # reuses the machine icon; the client additionally hides the buckled patient while the
+    # lid is closed (AutodocAppearanceSystem), so the patient reads as being inside.
+    - state: icon
+      map: [ "enum.AutodocVisualLayers.Cover" ]
+      visible: false
+  - type: Icon
+    sprite: _NF/Structures/Machines/autodoc.rsi
+    state: icon
+  # Patients stand upright inside the capsule while it closes around them instead of
+  # inheriting the bed's lying-down pose (parent Bed uses Strap: position Down, rotation -90).
+  - type: Strap
+    position: Stand
+    rotation: 0
+    buckleOffset: "0,-0.05"
+    buckleOnInteractHand: false
+  - type: Autodoc
+  - type: Appearance
+  # Only the autodoc UI: the inherited surgery UI opened an empty window on this machine.
+  # Input validation is disabled so the buckled/sedated patient can drive their own
+  # operation from inside the capsule; the server handlers validate the actor and range.
+  - type: UserInterface
+    interfaces:
+      enum.AutodocUiKey.Key:
+        type: AutodocBoundUserInterface
+        requireInputValidation: false
+  - type: ApcPowerReceiver
+    needsPower: false
+    powerLoad: 1500
+  - type: ExtensionCableReceiver
+  - type: ContainerContainer
+    containers:
+      # Multi-item internal storage (was a single ContainerSlot, which made the storage
+      # effectively unusable). Capacity is enforced server-side via Autodoc.MaxStorageItems.
+      autodoc_input: !type:Container
+
+# Action granted to the patient buckled into the autodoc (replaces the inherited bed
+# "Sleep" action, which AutodocSystem removes on strap): opens the autodoc UI.
+- type: entity
+  parent: BaseMentalAction
+  id: AutodocOpenUIAction
+  name: Open autodoc
+  description: Open the autodoc control panel.
+  components:
+  - type: Action
+    icon: { sprite: _NF/Structures/Machines/autodoc.rsi, state: icon }
+  - type: InstantAction
+    event: !type:AutodocOpenActionEvent

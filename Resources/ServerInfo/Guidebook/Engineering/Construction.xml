@@ -1,0 +1,22 @@
+<Document>
+  # Строительство
+
+  <Box>
+    <GuideEntityEmbed Entity="Bed" Caption=""/>
+    <GuideEntityEmbed Entity="TableReinforced" Caption=""/>
+    <GuideEntityEmbed Entity="WeaponImprovisedPneumaticCannon" Caption=""/>
+    <GuideEntityEmbed Entity="Chair" Caption=""/>
+  </Box>
+
+  Меню строительства позволяет создавать и строить объекты в игре.
+  Открывается по [color=yellow][bold][keybind="OpenCraftingMenu"][/bold][/color].
+
+  Для объектов, «прилипающих» к сетке, удерживайте [color=yellow][bold][keybind="EditorLinePlace"][/bold][/color], чтобы ставить линию, и [color=yellow][bold][keybind="EditorGridPlace"][/bold][/color], чтобы ставить целую сетку.
+
+  Для крафтов с множеством ингредиентов не нужно держать всё в руках: положите рядом на пол, в рюкзак или на стол — они израсходуются автоматически.
+
+  Размещая «призрак постройки», нажмите [color=yellow][bold][keybind="EditorRotateObject"][/bold][/color] для поворота по часовой. Для зеркалируемых узлов (например, смесители/фильтры) используйте [color=yellow][bold][keybind="EditorFlipObject"][/bold][/color].
+
+  Уже поставленные, но не закреплённые объекты можно вращать [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] и [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color].
+
+</Document>

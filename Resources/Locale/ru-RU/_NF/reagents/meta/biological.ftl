@@ -1,0 +1,11 @@
+# Russian localization. Portions adapted from Frontier en-US and community ru-RU translations:
+# Corvax/Syndicate (MIT), Forge Station, Sector Frontier 14, Monolith-DS (AGPL 3.0); see LEGAL.md and ATTRIBUTION.txt.
+
+reagent-name-goblin-blood = кровь гоблина
+
+reagent-desc-goblin-blood = Жидкость густая, как застывающий сироп, прилипающая к стенкам банки из-под варенья. Запах - едкий коктейль из металла и тлена. Почему от этого так и тянет подумать о варенье?
+
+reagent-name-primatine = приматин
+
+reagent-desc-primatine = Густая коричневая жидкость, в которой, кажется, плавают волосы.
+

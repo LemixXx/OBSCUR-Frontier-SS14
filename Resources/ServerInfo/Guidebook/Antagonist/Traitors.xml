@@ -1,0 +1,105 @@
+<Document>
+  # Предатели
+
+  <Box>
+    [color=#999999][italic]"WHISKEY. ECHO. WHISKEY. LIMA. ALPHA. DELTA. AGENT, YOU HAVE BEEN ACTIVATED."[/italic][/color]
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="PosterContrabandSyndicateRecruitment" Caption=""/>
+  </Box>
+  Предатели — антагонисты на службе у [color=#ff0000]Синдиката[/color]. Вы спящий агент с доступом к инструментам и оружию через [bold]аплинк[/bold].
+  Вы также получаете [bold]кодовые слова[/bold] для опознания других агентов, а скоординированная команда предателей [italic]чрезвычайно эффективна[/italic].
+
+  Предателем может быть кто угодно, кроме [textlink="глав отделов" link="Command"] и членов [textlink="СБ" link="Security"].
+
+  ## Аплинк и активация
+  [color=cyan]Аплинк[/color] — ваш главный инструмент. Обменивайте стартовые 20 [color=red]телекристаллов[/color] (TC) на предметы под задачи.
+
+  Нажмите [color=yellow][bold][keybind="OpenCharacterMenu"][/bold][/color], чтобы увидеть личный код аплинка. [bold]Установите его рингтоном PDA — аплинк откроется.[/bold]
+  Эта же клавиша показывает ваши цели и кодовые слова.
+
+  Если PDA нет при активации, выдают [color=cyan]имплант-аплинк[/color] [bold]по полной цене в [color=red]TC[/color][/bold].
+  Доступен с хотбара.
+  <Box>
+    <GuideEntityEmbed Entity="PassengerPDA" Caption="PDA"/>
+    <GuideEntityEmbed Entity="Telecrystal" Caption="Telecrystals"/>
+    <GuideEntityEmbed Entity="BaseUplinkRadio" Caption="Uplink Implant"/>
+  </Box>
+
+  [bold]Всегда закрывайте аплинк PDA[/bold], чтобы его не увидели другие. Не давайте [color=#cb0000]СБ[/color] повода изъять его!
+
+  Имплант-аплинки обычно недоступны другим, поэтому без мер защиты. Но их можно вынуть пустым имплантером.
+
+  <Box>
+    <GuideEntityEmbed Entity="WeaponPistolCobra" Caption="Weaponry"/>
+    <GuideEntityEmbed Entity="AmmoBox762x39mmFMJ" Caption="Ammo"/>
+    <GuideEntityEmbed Entity="C4" Caption="Explosives"/>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitSyndie" Caption="Wearables"/>
+    <GuideEntityEmbed Entity="Stimpack" Caption="Chemicals"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ChameleonProjector" Caption="Deception"/>
+    <GuideEntityEmbed Entity="Emag" Caption="Disruption"/>
+    <GuideEntityEmbed Entity="StorageImplanter" Caption="Implants"/>
+    <GuideEntityEmbed Entity="MobMonkeySyndicateAgentNukeops" Caption="Allies"/>
+    <GuideEntityEmbed Entity="ClothingEyesGlassesOutlawGlasses" Caption="Pointless"/>
+  </Box>
+
+  Покупки делайте под конкретные цели. Что-то может быть бесполезно; выбирайте между скрытностью и шумом.
+
+  ## Координация
+  Кодовые слова — фразы, известные каждому предателю. Это скрытый способ опознать и связаться, полезно, если нужно [italic][color=cyan]сохранить им жизнь[/color][/italic] или [italic][color=cyan]помочь с целями[/color][/italic].
+
+  Встретив союзников, [bold]можно снять [color=red]TC[/color] из аплинка и передать[/bold]. Они внесут их в свой аплинк и потратят.
+
+  Некоторые позиции в аплинке стоят больше 20 TC — придётся делиться.
+
+  ## Ликвидация
+  Цель может требовать [italic][color=cyan]убить или оставить в одиночестве[/color][/italic] члена экипажа.
+
+  [color=cyan]Оставьте[/color] цель, [bold]не дав ей добраться до ЦентКома[/bold] на эвакуации.
+
+  Если цель нельзя оставить или она слишком важна, придётся [color=cyan]убрать[/color] её. Убедитесь, что она не жива, когда [bold]эвак приходит на ЦентКом[/bold], и не дайте реанимировать.
+
+  Помните, Синдикату нужны только цели. [color=red]Избегайте массовых убийств и серьёзных повреждений станции[/color] — чем больше жертв, тем вы опаснее для организации.
+
+  ## Уход и самоликвидация
+  Задачи могут требовать [italic][color=cyan]добраться до ЦентКома живым и свободным[/color][/italic]. Не дайте [color=#cb0000]СБ[/color] остановить вас.
+
+  Либо задачи требуют [italic][color=cyan]славной смерти[/color][/italic]. [bold]Не возвращайтесь с того света[/bold], иначе очнётесь в наручниках.
+
+  ## Присвоение
+  Часто нужно [italic][color=cyan]украсть собственность главы отдела[/color][/italic].
+
+  Цель может быть в офисе или при себе. Возможно, придётся убить носителя, если карманничать не выйдет.
+
+  Задания могут включать:
+  - Кражу [bold]ID-карты[/bold], [bold]антикварного лазера[/bold], [bold]джетпака[/bold] или [bold]ядерного диска[/bold] [color=yellow]Капитана[/color].
+  <Box>
+    <GuideEntityEmbed Entity="CaptainIDCard" Caption=""/>
+    <GuideEntityEmbed Entity="WeaponAntiqueLaser" Caption=""/>
+    <GuideEntityEmbed Entity="JetpackCaptainFilled" Caption=""/>
+    <GuideEntityEmbed Entity="NukeDisk" Caption=""/>
+  </Box>
+  - Кражу [bold]гипоспрея[/bold] или [bold]портативного монитора экипажа[/bold] [color=#5b97bc]Главврача[/color].
+  <Box>
+    <GuideEntityEmbed Entity="Hypospray" Caption=""/>
+    <GuideEntityEmbed Entity="HandheldCrewMonitorEmpty" Caption=""/>
+  </Box>
+  - Кражу [bold]экспериментального скафандра[/bold] или [bold]ручного телепортера[/bold] [color=#c96dbf]Директора исследований[/color].
+  <Box>
+    <GuideEntityEmbed Entity="ClothingOuterHardsuitRd" Caption=""/>
+    <GuideEntityEmbed Entity="HandTeleporter" Caption=""/>
+  </Box>
+  <!-- Frontier: no energy shotgun -->
+  - Кражу [bold]улучшенных магбутсов[/bold] [color=#f39f27]Главного инженера[/color].
+  <Box>
+    <GuideEntityEmbed Entity="ClothingShoesBootsMagAdv" Caption=""/>
+  </Box>
+  - Разделку Иана, пса [color=#9fed58]Главы персонала[/color], и добычу [bold]мяса корги[/bold].
+  <Box>
+    <GuideEntityEmbed Entity="MobCorgiIan" Caption=""/>
+    <GuideEntityEmbed Entity="FoodMeatCorgi" Caption=""/>
+  </Box>
+
+</Document>

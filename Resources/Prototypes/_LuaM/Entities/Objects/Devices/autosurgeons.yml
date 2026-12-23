@@ -1,0 +1,295 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Autosurgeons for the cyberware organs and subdermal implants ported to Frontier.
+# Frontier adaptation: GuideHelp removed, faction parent prototypes removed (base autosurgeon
+# and BaseNFFlatpack are used), componentsToUser/upgradeTier prototypes (Platelet factories,
+# reflective armor, etc.) are not ported because their Shitmed body effects do not exist here.
+
+# Heart / subdermal / CNS
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonBerserkHeartPDV
+  name: autosurgeon (berserk heart)
+  description: Replaces the heart with a berserk heart. Turn it on and you are much harder to put down and heal from every melee hit, but it eats you alive and forbids guns.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Torso
+    targetOrgan: Heart
+    newPartProto: OrganBerserkHeart
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonBerserkHeartPDVFlatpack
+  name: autosurgeon (berserk heart) flatpack
+  description: A flatpack used for constructing an autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonBerserkHeartPDV
+  - type: StaticPrice
+    price: 5000
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonOpticalCamoPDV
+  name: autosurgeon (optical camo)
+  description: Weaves a mesh of light-bending fibers under the skin. Goes into the subdermal armor slot.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Torso
+    targetOrgan: Subdermal
+    newPartProto: OrganOpticalCamo
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonOpticalCamoPDVFlatpack
+  name: autosurgeon (optical camo) flatpack
+  description: A flatpack used for constructing an autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonOpticalCamoPDV
+  - type: StaticPrice
+    price: 4000
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonKerenzikovUSSP
+  name: autosurgeon (Kerenzikov)
+  description: Wires a USSP Kerenzikov reflex booster into the central nervous system. Lets you shoot while it runs, but hurts you every second, and after 10 seconds three times harder while also burning your cells.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Torso
+    targetOrgan: Cns
+    newPartProto: OrganCNSKerenzikov
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonKerenzikovUSSPFlatpack
+  name: autosurgeon (Kerenzikov) flatpack
+  description: A flatpack used for constructing an autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonKerenzikovUSSP
+  - type: StaticPrice
+    price: 15000
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+# Dermal armor
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonDermalArmor
+  name: autosurgeon (dermal armor)
+  description: Replaces the skin with a flexible but durable polymer carapace. Flat damage reduction against blunt, slash and piercing, but more damage from shock.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Torso
+    targetOrgan: Subdermal
+    newPartProto: OrganDermalArmor
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonDermalArmorFlatpack
+  name: autosurgeon (dermal armor) flatpack
+  description: A flatpack used for constructing an autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonDermalArmor
+  - type: StaticPrice
+    price: 2500
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonDermalArmorPDV
+  name: autosurgeon (E-SAPI dermal armor)
+  description: Implants an array of E-SAPI armor plates into the body. Makes you more vulnerable to shock and a bit slower, but makes you more resistant to bullets and heat.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Torso
+    targetOrgan: Subdermal
+    newPartProto: OrganDermalArmorPDV
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonDermalArmorPDVFlatpack
+  name: autosurgeon (E-SAPI dermal armor) flatpack
+  description: A flatpack used for constructing an autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonDermalArmorPDV
+  - type: StaticPrice
+    price: 2500
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonDermalArmorHeavyUSSP
+  name: autosurgeon (ultra-durable armor plate base)
+  description: Puts a heavy USSP armor plate base under the skin. Every 5 seconds it fully stops one bullet, but you are 10% slower.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Torso
+    targetOrgan: Subdermal
+    newPartProto: OrganDermalArmorHeavyUSSP
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonDermalArmorHeavyUSSPFlatpack
+  name: autosurgeon (ultra-durable armor plate base) flatpack
+  description: A flatpack used for constructing an autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonDermalArmorHeavyUSSP
+  - type: StaticPrice
+    price: 4000
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+# Mantis blades: one blade per arm, installed into both arms at once
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonMantisBlades
+  name: autosurgeon (mantis blades)
+  description: Implants a pair of covert deployable mantis blades into both of your arms.
+  components:
+  - type: AutoSurgeon
+    targetBodyPart: Arm
+    organForEachPart: OrganArmMantisBlade
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonMantisBladesFlatpack
+  name: autosurgeon (mantis blades) flatpack
+  description: A flatpack used for constructing an autosurgeon.
+  components:
+  - type: Flatpack
+    entity: AutosurgeonMantisBlades
+  - type: StaticPrice
+    price: 5000
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+# Subdermal implants (installed into the implant container)
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonImplantEmp
+  name: autosurgeon (EMP implant)
+  description: Installs the EMP implant into whoever is buckled to it, or into whoever turns it on.
+  components:
+  - type: Sprite
+    state: icon-syndie
+  - type: AutoSurgeon
+    implant: EmpImplant
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonImplantEmpFlatpack
+  name: autosurgeon (EMP implant) flatpack
+  description: A flatpack used for constructing an autosurgeon.
+  components:
+  - type: Item
+    size: Small
+  - type: Flatpack
+    entity: AutosurgeonImplantEmp
+  - type: StaticPrice
+    price: 35
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonImplantFreedom
+  name: autosurgeon (freedom implant)
+  description: Installs the freedom implant into whoever is buckled to it, or into whoever turns it on.
+  components:
+  - type: Sprite
+    state: icon-syndie
+  - type: AutoSurgeon
+    implant: FreedomImplant
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonImplantFreedomFlatpack
+  name: autosurgeon (freedom implant) flatpack
+  description: A flatpack used for constructing an autosurgeon.
+  components:
+  - type: Item
+    size: Small
+  - type: Flatpack
+    entity: AutosurgeonImplantFreedom
+  - type: StaticPrice
+    price: 35
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonImplantScram
+  name: autosurgeon (scram implant)
+  description: Installs the scram implant into whoever is buckled to it, or into whoever turns it on.
+  components:
+  - type: Sprite
+    state: icon-syndie
+  - type: AutoSurgeon
+    implant: ScramImplant
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonImplantScramFlatpack
+  name: autosurgeon (scram implant) flatpack
+  description: A flatpack used for constructing an autosurgeon.
+  components:
+  - type: Item
+    size: Small
+  - type: Flatpack
+    entity: AutosurgeonImplantScram
+  - type: StaticPrice
+    price: 35
+  - type: Sprite
+    layers:
+    - state: medical_lathe
+
+- type: entity
+  parent: BaseAutosurgeon
+  id: AutosurgeonImplantStorage
+  name: autosurgeon (storage implant)
+  description: Installs the storage implant into whoever is buckled to it, or into whoever turns it on.
+  components:
+  - type: Sprite
+    state: icon-syndie
+  - type: AutoSurgeon
+    implant: StorageImplant
+
+- type: entity
+  parent: BaseNFFlatpack
+  id: AutosurgeonImplantStorageFlatpack
+  name: autosurgeon (storage implant) flatpack
+  description: A flatpack used for constructing an autosurgeon.
+  components:
+  - type: Item
+    size: Small
+  - type: Flatpack
+    entity: AutosurgeonImplantStorage
+  - type: StaticPrice
+    price: 35
+  - type: Sprite
+    layers:
+    - state: medical_lathe

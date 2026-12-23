@@ -1,0 +1,44 @@
+<Document>
+  # ПЕРЕВОЗКА ОБОРУДОВАНИЯ РО-РО КЛАССА CHARON
+  <Box>
+  <GuideEntityEmbed Entity="BannerCargo"/>
+  <GuideEntityEmbed Entity="CargoTechFabNF"/>
+  <GuideEntityEmbed Entity="ShipyardRCD"/>
+  <GuideEntityEmbed Entity="ClothingBeltUtilityEngineering"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="ShuttleMapCharon" Caption=""/>
+  </Box>
+  [color=#a4885c]Размер корабля:[/color] Средний
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 2-4.
+
+  [color=#a4885c]Тип генератора энергии:[/color] AME
+
+  [color=#a4885c]Экспедиции:[/color] Да
+
+  # Краткое описание трансфера
+
+  Первоначально создавался как выкатной транспорт для тяжелого терраформирующего оборудования. С момента своего морального устаревания и появления на вторичном рынке Charon стал фаворитом специалистов по модернизации из-за широких возможностей, предоставляемых его открытым отсеком для оборудования. Продукт компании Endurance Industrial Shipyards.
+
+  # Экспедиции
+
+  [textlink="Expeditions" link="Expeditions"/]
+
+  # Пилотирование
+
+  [textlink="Piloting" link="Piloting"/]
+
+  [textlink="Sector Topology" link="SectorTopology"/]
+
+  # Набираем команду
+
+  [textlink="Hiring" link="Hiring"/]
+
+  Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+  # ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+  [textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

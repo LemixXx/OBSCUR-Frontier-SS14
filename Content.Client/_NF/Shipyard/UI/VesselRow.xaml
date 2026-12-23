@@ -1,0 +1,44 @@
+<PanelContainer xmlns="https://spacestation14.io"
+                xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
+                HorizontalExpand="True"
+                MouseFilter="Stop">
+    <PanelContainer.PanelOverride>
+        <gfx:StyleBoxFlat BackgroundColor="#111A1C" BorderColor="#2A3A3D" BorderThickness="1" />
+    </PanelContainer.PanelOverride>
+    <BoxContainer Orientation="Vertical" Margin="7 5" MouseFilter="Ignore">
+        <BoxContainer Orientation="Horizontal" MouseFilter="Ignore">
+            <Label Name="VesselName"
+                   Access="Public"
+                   HorizontalExpand="True"
+                   MouseFilter="Ignore"
+                   ClipText="True" />
+            <Label Name="SizeLabel"
+                   Access="Public"
+                   MouseFilter="Ignore"
+                   Margin="6 0 0 0" />
+            <Label Name="LimitLabel"
+                   Access="Public"
+                   MouseFilter="Ignore"
+                   FontColorOverride="#E0B020"
+                   Margin="6 0 0 0" />
+            <Button Name="Guidebook"
+                    Access="Public"
+                    Text="?"
+                    MinSize="22 20"
+                    MinWidth="22"
+                    Margin="6 0 0 0" />
+        </BoxContainer>
+        <BoxContainer Orientation="Horizontal" Margin="0 2 0 0" MouseFilter="Ignore">
+            <Label Name="Price"
+                   Access="Public"
+                   HorizontalExpand="True"
+                   MouseFilter="Ignore"
+                   ClipText="True" />
+            <Label Name="StatusLabel"
+                   Access="Public"
+                   MouseFilter="Ignore"
+                   FontColorOverride="#E05252"
+                   ClipText="True" />
+        </BoxContainer>
+    </BoxContainer>
+</PanelContainer>

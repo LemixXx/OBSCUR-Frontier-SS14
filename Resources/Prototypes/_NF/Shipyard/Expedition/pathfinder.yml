@@ -1,0 +1,45 @@
+# Author Info
+# GitHub: Kesiath (https://github.com/Kesiath)
+# Discord: @kesiath
+
+# Maintainer Info
+# GitHub: ???
+# Discord: ???
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Pathfinder
+  parent: BaseVessel
+  name: KC Pathfinder
+  description: Когда-то разведывательный корабль, служивший в экспедиционных силах морской пехоты Нанотрасена, теперь списанный корабль, способный совершать экспедиции, может стать вашим!
+  price: 50000 # 34200 0.3 44460 Still short of 50k, but slightly less
+  minPriceMarkup: 1.1
+  category: Small
+  group: Expedition
+  shuttlePath: /Maps/_NF/Shuttles/Expedition/pathfinder.yml
+  guidebookPage: ShipyardPathfinder
+  class:
+  - Expedition
+  engine:
+  - AME
+
+- type: gameMap
+  id: Pathfinder
+  mapName: 'KC Pathfinder'
+  mapPath: /Maps/_NF/Shuttles/Expedition/pathfinder.yml
+  minPlayers: 0
+  stations:
+    Pathfinder:
+      stationProto: StandardFrontierExpeditionVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Pathfinder {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

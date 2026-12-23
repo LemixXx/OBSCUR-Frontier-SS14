@@ -1,0 +1,37 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md.
+# English names transliterated from Monolith-DS ru-RU names (Monolith ships no en-US dataset for this species).
+names-tajaran-last-dataset-1 = Aasirirrkhe
+names-tajaran-last-dataset-2 = Aravakh
+names-tajaran-last-dataset-3 = Azufardzhri
+names-tajaran-last-dataset-4 = Bakkhaldzhurl
+names-tajaran-last-dataset-5 = Churmir
+names-tajaran-last-dataset-6 = Darnal
+names-tajaran-last-dataset-7 = Dradaddzhri
+names-tajaran-last-dataset-8 = Drarkhardra
+names-tajaran-last-dataset-9 = Farsam
+names-tajaran-last-dataset-10 = Dzhridradzhriara
+names-tajaran-last-dataset-11 = Dzhrirkhe
+names-tajaran-last-dataset-12 = Dzhunsanu
+names-tajaran-last-dataset-13 = Ketvami
+names-tajaran-last-dataset-14 = Khandradar
+names-tajaran-last-dataset-15 = Kiimakh
+names-tajaran-last-dataset-16 = Kradzhunmirr
+names-tajaran-last-dataset-17 = Kradzhurlkresh
+names-tajaran-last-dataset-18 = Krakhaziich
+names-tajaran-last-dataset-19 = Kravakh
+names-tajaran-last-dataset-20 = Mirrirkii
+names-tajaran-last-dataset-21 = Ranmirdzhri
+names-tajaran-last-dataset-22 = Rirrikvakhrir
+names-tajaran-last-dataset-23 = Rraasi
+names-tajaran-last-dataset-24 = Rrkhazka
+names-tajaran-last-dataset-25 = Tulchurndzharrkhaz
+names-tajaran-last-dataset-26 = Tulkakhkhrar
+names-tajaran-last-dataset-27 = Vakhdzhunkra
+names-tajaran-last-dataset-28 = Vami
+names-tajaran-last-dataset-29 = Zarranmakdzhri
+names-tajaran-last-dataset-30 = Zirtadzhrzar
+names-tajaran-last-dataset-31 = Khadii
+names-tajaran-last-dataset-32 = Kaytam
+names-tajaran-last-dataset-33 = Zhan-Khazan
+names-tajaran-last-dataset-34 = Khkharar
+names-tajaran-last-dataset-35 = Ndzharir'Akhan

@@ -1,0 +1,9 @@
+# LuaCorp - This file is licensed under AGPLv3
+# Copyright (c) 2026 LuaCorp Contributors
+# See AGPLv3.txt for details.
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+
+- type: shader
+  id: LuaMCyberwareGlitch
+  kind: source
+  path: "/Textures/_LuaM/Shaders/cyberware_glitch.swsl"

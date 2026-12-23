@@ -1,0 +1,30 @@
+<Document>
+  # Газовые баллоны
+  <Box>
+    <GuideEntityEmbed Entity="AirCanister"/>
+    <GuideEntityEmbed Entity="OxygenCanister"/>
+    <GuideEntityEmbed Entity="NitrogenCanister"/>
+  </Box>
+  <Box>
+    <GuideEntityEmbed Entity="CarbonDioxideCanister"/>
+    <GuideEntityEmbed Entity="StorageCanister"/>
+    <GuideEntityEmbed Entity="GasPort"/>
+  </Box>
+
+  Газовые баллоны позволяют хранить газ в переносной таре для удобной транспортировки.
+  Они вмещают [color=orange][protodata="StorageCanister" comp="GasCanister" member="Volume"/] литров[/color] газа.
+
+  Ручные баллоны можно подключить к большому, чтобы заправить, — через выпускной клапан.
+  На клапане есть регулируемый редуктор — задаёт давление в подключённом ручном баллоне.
+
+  Открытие клапана без подключённого баллона выпустит газ в атмосферу с заданным давлением редуктора.
+
+  [bold]Не забудьте закрыть клапан, прежде чем вынимать ручной баллон![/bold]
+
+  ## Порты‑коннекторы
+  Большие баллоны и [textlink="портативные скрубберы" link="PortableScrubber"] можно подключать к [textlink="трубосети" link="PipeNetworks"], заанкорив устройство на коннекторе (гаечным ключом).
+  В подключённом состоянии газ свободно перетекает внутрь/наружу до выравнивания давления, температуры и состава.
+
+  Насосом можно закачать газ в баллон или откачать из него — удобно для полного наполнения или опустошения.
+
+</Document>

@@ -1,0 +1,25 @@
+# Russian localization. Portions adapted from Monolith-DS (AGPL 3.0) community translations; see LEGAL.md and ATTRIBUTION.txt.
+ent-PartTajaran = часть тела таярана
+    .desc = { ent-BaseItem.desc }
+ent-ChestTajaran = туловище таярана
+    .desc = { ent-PartTajaran.desc }
+ent-HeadTajaran = голова таярана
+    .desc = { ent-PartTajaran.desc }
+ent-LeftArmTajaran = левая рука таярана
+    .desc = { ent-PartTajaran.desc }
+ent-RightArmTajaran = правая рука таярана
+    .desc = { ent-PartTajaran.desc }
+ent-LeftHandTajaran = левая кисть таярана
+    .desc = { ent-PartTajaran.desc }
+ent-RightHandTajaran = правая кисть таярана
+    .desc = { ent-PartTajaran.desc }
+ent-LeftLegTajaran = левая нога таярана
+    .desc = { ent-PartTajaran.desc }
+ent-RightLegTajaran = правая нога таярана
+    .desc = { ent-PartTajaran.desc }
+ent-LeftFootTajaran = левая ступня таярана
+    .desc = { ent-PartTajaran.desc }
+ent-RightFootTajaran = правая ступня таярана
+    .desc = { ent-PartTajaran.desc }
+ent-TorsoTajaran = торс таярана
+    .desc = { ent-PartTajaran.desc }

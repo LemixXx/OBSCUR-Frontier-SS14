@@ -1,0 +1,74 @@
+# OBSCUR: bluespace (FTL) drive. A piloted shuttle may only jump while an
+# anchored, powered, charged drive is aboard (BluespaceDriveSystem gate).
+- type: entity
+  id: BluespaceDrive
+  parent: [ BaseMachinePowered, ConstructibleMachine ]
+  name: bluespace drive
+  description: A bluespace FTL drive. Anchored and powered, it charges between jumps and enables faster-than-light travel for the shuttle it sits on.
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/telecomms.rsi
+    snapCardinals: true
+    layers:
+    - state: telecom-nopower
+    - state: telecom-stripe
+    - state: telecom-on
+      shader: unshaded
+      visible: false
+      map: ["enum.PowerDeviceVisualLayers.Powered"]
+    - state: telecom-open
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.Powered:
+        enum.PowerDeviceVisualLayers.Powered:
+          True: { visible: true }
+          False: { visible: false }
+  - type: Appearance
+  - type: WiresVisuals
+  - type: WiresPanel
+  - type: PowerSwitch
+  - type: ApcPowerReceiver
+    powerLoad: 2500
+  - type: BluespaceDrive
+    chargeSeconds: 20
+    cooldownSeconds: 30
+  - type: Machine
+    board: BluespaceDriveCircuitboard
+  - type: Damageable
+    damageContainer: StructuralInorganic
+    damageModifierSet: Electronic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 600
+      behaviors:
+        - !type:DoActsBehavior
+          acts: ["Destruction"]
+    - trigger:
+        !type:DamageTrigger
+        damage: 300
+      behaviors:
+        - !type:DoActsBehavior
+          acts: ["Destruction"]
+        - !type:PlaySoundBehavior
+          sound:
+            collection: MetalBreak
+        - !type:ChangeConstructionNodeBehavior
+          node: machineFrame
+  - type: StaticPrice
+    price: 5000
+  - type: GuideHelp
+    guides:
+    - ShuttleCraft
+
+- type: entity
+  id: BluespaceDriveUnanchored
+  parent: BluespaceDrive
+  suffix: Unanchored
+  components:
+  - type: Transform
+    anchored: false
+  - type: Physics
+    bodyType: Dynamic

@@ -1,0 +1,52 @@
+<Document>
+  # ЧАСТНЫЙ Шаттл ОХРАНЫ КЛАССА «ЗЕКРАБИТ»
+<Box>
+  <GuideEntityEmbed Entity="NFWeaponPistolPollock" Caption="Safeguard"/>
+  <GuideEntityEmbed Entity="Handcuffs" Caption="Detain"/>
+  <GuideEntityEmbed Entity="CrateTradeSecureNormal" Caption="Transport"/>
+  <GuideEntityEmbed Entity="ClothingHeadHelmetRiot" Caption="Assault"/>
+</Box>
+<Box>
+  <GuideEntityEmbed Entity="ShuttleMapJackrabbit" Caption=""/>
+</Box>
+  [color=#a4885c]Размер корабля:[/color] Маленький
+
+  [color=#a4885c]Рекомендуемый экипаж:[/color] 1-2
+
+  [color=#a4885c]Тип генератора энергии:[/color] Уран
+
+  # Краткое описание трансфера
+
+  «Независимо от того, хотите ли вы одолеть или просто запугать, PT Jackrabbit удовлетворит все ваши потребности в защите активов».
+
+  «Этот корабль, быстрый, легкий и оснащенный личным арсеналом, справляется со своей задачей».
+
+  [italic]Prestige Travel: делаем жизнь богатых еще проще.[/italic]
+
+  # Функции корабля
+
+  <Box>
+  <GuideEntityEmbed Entity="ButtonFrameExit" Caption="Bolt Exterior Airlocks"/>
+  <GuideEntityEmbed Entity="ButtonFrameCautionSecurity" Caption="Power Down Thrusters"/>
+  <GuideEntityEmbed Entity="ButtonFrameCaution" Caption="Toggle Shutters"/>
+</Box>
+
+  [italic]Примечание: Закрытие, запирание и ставни шлюза контролируется сигнальным таймером, расположенным внутри шлюза. Отсюда осуществляются подключения к шлюзам и ставням.[/italic]
+
+# Пилотирование
+
+[textlink="Piloting" link="Piloting"/]
+
+[textlink="Sector Topology" link="SectorTopology"/]
+
+# Набираем команду
+
+[textlink="Hiring" link="Hiring"/]
+
+Как капитан судна Nanotrasen, вы имеете право нанимать, увольнять, понижать в должности или продвигать по службе членов экипажа по своему желанию.
+
+# ПРЕДПОЛЕТНЫЙ КОНТРОЛЬНЫЙ СПИСОК
+
+[textlink="Preflight Checklist" link="PreflightChecklist"/]
+
+</Document>

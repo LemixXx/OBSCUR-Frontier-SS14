@@ -1,0 +1,27 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      SetSize="480 420"
+                      MinSize="480 400">
+    <BoxContainer Orientation="Vertical" Margin="12">
+        <RichTextLabel Name="IntroLabel"
+                       SetWidth="450"
+                       Text="{Loc 'voice-welcome-intro'}" />
+        <RichTextLabel Name="HintLabel"
+                       SetWidth="450"
+                       Margin="0 8 0 0"
+                       Text="{Loc 'voice-welcome-hint'}" />
+        <RichTextLabel Name="DetailsLabel"
+                       SetWidth="450"
+                       Margin="0 8 0 0"
+                       StyleClasses="LabelSubText"
+                       Text="{Loc 'voice-welcome-details'}" />
+        <Label Name="StatusLabel"
+               Margin="0 12 0 0"
+               StyleClasses="LabelSubText" />
+        <BoxContainer Orientation="Horizontal" Align="Center" Margin="0 10 0 0">
+            <Button Name="ConnectButton" Text="{Loc 'voice-welcome-connect'}" />
+            <Control MinSize="12 0" />
+            <Button Name="LaterButton" Text="{Loc 'voice-welcome-later'}" />
+        </BoxContainer>
+    </BoxContainer>
+</controls:FancyWindow>

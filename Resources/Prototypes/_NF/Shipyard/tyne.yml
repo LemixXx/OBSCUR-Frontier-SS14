@@ -1,0 +1,44 @@
+# Author Info
+# GitHub: Tych0theSynth
+# Discord: tych0
+
+# Maintainer Info
+# GitHub: arimah
+# Discord: arimah
+
+# Shuttle Notes:
+# Inspired by the Tyne-Class lifeboat: https://en.wikipedia.org/wiki/Tyne-class_lifeboat
+- type: vessel
+  id: Tyne
+  parent: BaseVessel
+  name: BB Tyne
+  description: Небольшая маневренная спасательная шлюпка с внешней палубой и каютой для спасателей для поисково-спасательных операций.
+  price: 22000 #19255 0.05 20217.75
+  category: Small
+  group: Medical
+  shuttlePath: /Maps/_NF/Shuttles/tyne.yml
+  guidebookPage: ShipyardTyne
+  class:
+  - Medical
+  engine:
+  - Plasma
+
+- type: gameMap
+  id: Tyne
+  mapName: 'BB Tyne'
+  mapPath: /Maps/_NF/Shuttles/tyne.yml
+  minPlayers: 0
+  stations:
+    Tyne:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Tyne {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

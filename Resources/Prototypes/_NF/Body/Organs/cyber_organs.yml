@@ -1,0 +1,130 @@
+# Cybernetic organs installable via surgery (see SurgerySystem insert operations).
+# Sprites reuse the vanilla human organs sheet. Functional effects are granted on install
+# via FunctionalOrganComponent (see OrganEffectsSystem); inspiration: Starlight's cyber
+# organs (MIT Modified, see LEGAL.md) - only compact equivalents are implemented here.
+
+- type: entity
+  id: CyberEyes
+  name: cybernetic eyes
+  parent: OrganHumanEyes
+  description: Cybernetic eyeballs with integrated night-vision optics. The wearer sees clearly in darkness.
+  components:
+  - type: FunctionalOrgan
+    comps:
+    - type: UltraVision
+
+- type: entity
+  id: CyberHeart
+  name: cybernetic heart
+  parent: OrganHumanHeart
+  description: A reinforced cybernetic heart with stronger pumps. Metabolizes medicine and other chemicals faster than an organic heart.
+  components:
+  - type: Metabolizer
+    maxReagents: 4
+    metabolizerTypes: [Human]
+    groups:
+    - id: Medicine
+      rateModifier: 1.5
+    - id: Cryogenic
+      rateModifier: 1.5
+    - id: Poison
+      rateModifier: 1.25
+    - id: Narcotic
+      rateModifier: 1.25
+
+- type: entity
+  id: CyberLungs
+  name: cybernetic lungs
+  parent: OrganHumanLungs
+  description: Filtration-grade cybernetic lungs. They extract oxygen from the air noticeably faster than organic lungs, but you still need air to breathe.
+  components:
+  - type: Metabolizer
+    removeEmpty: true
+    solutionOnBody: false
+    solution: "Lung"
+    metabolizerTypes: [ Human ]
+    groups:
+    - id: Gas
+      rateModifier: 150.0
+  - type: SolutionContainerManager
+    solutions:
+      organ:
+        reagents:
+        - ReagentId: Nutriment
+          Quantity: 10
+      Lung:
+        maxVol: 150.0
+        canReact: false
+      food:
+        maxVol: 5
+        reagents:
+        - ReagentId: UncookedAnimalProteins
+          Quantity: 5
+
+- type: entity
+  id: CyberStomach
+  name: cybernetic stomach
+  parent: OrganHumanStomach
+  description: An expanded cybernetic stomach with a larger internal reservoir and faster digestion.
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      stomach:
+        maxVol: 90
+      food:
+        maxVol: 5
+        reagents:
+        - ReagentId: UncookedAnimalProteins
+          Quantity: 5
+  - type: Metabolizer
+    maxReagents: 4
+    metabolizerTypes: [Human]
+    groups:
+    - id: Food
+      rateModifier: 1.25
+    - id: Drink
+      rateModifier: 1.25
+
+- type: entity
+  id: CyberLiver
+  name: cybernetic liver
+  parent: OrganHumanLiver
+  description: A cybernetic liver with industrial-grade toxin filters. Breaks down alcohol and other chemicals much faster than an organic liver.
+  components:
+  - type: Metabolizer
+    maxReagents: 3
+    metabolizerTypes: [Human]
+    groups:
+    - id: Alcohol
+      rateModifier: 5
+    - id: Poison
+      rateModifier: 4
+    - id: Narcotic
+      rateModifier: 4
+
+- type: entity
+  id: CyberKidneys
+  name: cybernetic kidneys
+  parent: OrganHumanKidneys
+  description: Cybernetic kidneys tuned for filtration. They flush poisons and narcotics out of the bloodstream far faster than organic kidneys.
+  components:
+  - type: Metabolizer
+    maxReagents: 6
+    metabolizerTypes: [Human]
+    removeEmpty: true
+    groups:
+    - id: Poison
+      rateModifier: 10
+    - id: Narcotic
+      rateModifier: 5
+
+# Space shark (carp shark) lungs: let the host breathe without air.
+# Dropped by butchering MobShark. Suffocation immunity only - vacuum pressure
+# and temperature damage still apply.
+- type: entity
+  id: OrganSharkLungs
+  name: space shark lungs
+  parent: OrganHumanLungs
+  description: The lungs of a space shark. Whoever carries them never suffocates and does not need to breathe at all - but vacuum pressure and cold will still kill them.
+  components:
+  - type: SelfBreathingOrgan

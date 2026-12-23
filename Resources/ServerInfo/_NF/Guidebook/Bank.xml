@@ -1,0 +1,27 @@
+<Document>
+  # Галактический банк
+
+Как исследователь бескрайнего космоса, вы имеете постоянный банковский счёт.
+Деньги, которые вы [bold]вносите[/bold] через [color=#44cc00]банкомат[/color], будут храниться на вашем счёте.
+
+## Банкоматы
+  <Box>
+    <GuideEntityEmbed Entity="ComputerBankATM"/>
+    <GuideEntityEmbed Entity="SpaceCash1000"/>
+  </Box>
+  Вы можете в любой момент получить доступ к своему счёту и снять заработанные [color=#44cc00]кредиты[/color] в любом [color=#44cc00]банкомате[/color].
+
+Не забывайте, что по окончанию смены деньги, не внесённые в банкомат могут пропасть! 
+Также не забудьте продать свой шаттл перед окончанием смены!
+
+## Доступ к счёту
+  <Box>
+    <GuideEntityEmbed Entity="VendingMachineAstroVend"/>
+    <GuideEntityEmbed Entity="ComputerCargoOrders"/>
+    <GuideEntityEmbed Entity="VendingMachineAmmo"/>
+  </Box>
+  Ваш банковский счёт можно увидеть через [color=#44cc00]банкоматы[/color], [color=#44cc00]консоли снабжения[/color] и [color=#44cc00]вендоматы[/color].
+
+При торговле с другими игроками обычно используются [color=#44cc00]кредиты[/color].
+
+</Document>

@@ -1,0 +1,32 @@
+<Document>
+  # Грузоперевозки
+
+Один из способов заработать на Фронтире — перевозить партии [color=peru]торговых ящиков[/color].
+
+  <Box>
+    <GuideEntityEmbed Entity="CrateTradeSecureNormal"/>
+    <GuideEntityEmbed Entity="CrateTradeContrabandSecure1"/>
+  </Box>
+
+Такие ящики можно получить:
+  - Купив их через [color=peru]карго-компьютеры[/color] на [color=forestgreen]Торговом форпосте[/color]
+  - Найдя их среди [color=#88b0d1]обломков в космосе[/color]
+  - Обнаружив [color=#c83737]контрабандные ящики[/color] для тайной перевозки (узнайте у других, как это сделать)
+
+Каждый торговый ящик имеет [bold]этикетку[/bold] с указанием [bold]места назначения[/bold], а также [bold][color=orange]символ назначения[/color][/bold] справа на ящике. Если осмотреть ящик ([color=yellow]Shift+Клик[/color]), будет показано название станции, куда его нужно доставить.
+
+[bold]Продажа ящика на станции назначения[/bold] принесёт вам [bold][color=lightgreen]больше денег[/color][/bold], а [bold]продажа на других станциях[/bold] — [bold][color=lightpink]меньше[/color][/bold].
+
+## Экспресс-доставка
+
+Некоторые ящики помечены как [color=yellow]экспресс-доставка[/color]. За своевременную доставку по адресу вы получите бонус.
+
+  <Box>
+    <GuideEntityEmbed Entity="CrateTradeSecureHigh"/>
+    <GuideEntityEmbed Entity="CrateTradeContrabandSecure2"/>
+  </Box>
+
+Чтобы успеть вовремя, держите грузовой отсек в порядке, чтобы ящики для каждой станции можно было быстро выгрузить.
+
+
+</Document>

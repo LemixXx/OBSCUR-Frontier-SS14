@@ -1,0 +1,44 @@
+# Author Info
+# GitHub: arimah
+# Discord: arimah
+
+# Maintainer Info
+# GitHub: arimah
+# Discord: arimah
+
+# Shuttle Notes:
+#
+- type: vessel
+  id: Bookworm
+  parent: BaseVessel
+  name: BB Bookworm
+  description: Уютная библиотека среднего размера для путешественников, желающих отдохнуть с книгой или, возможно, за настольной игрой.
+  price: 34000 # Appraised at ~30980.8, x1.05 min markup = 32529.9 (NoShipyardShipArbitrage)
+  category: Medium
+  group: Shipyard
+  shuttlePath: /Maps/_NF/Shuttles/bookworm.yml
+  guidebookPage: ShipyardBookworm
+  class:
+  - Civilian
+  engine:
+  - Plasma
+
+- type: gameMap
+  id: Bookworm
+  mapName: 'BB Bookworm'
+  mapPath: /Maps/_NF/Shuttles/bookworm.yml
+  minPlayers: 0
+  stations:
+    Bookworm:
+      stationProto: StandardFrontierVessel
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Bookworm {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationJobs
+          availableJobs:
+            ContractorInterview: [ 0, 0 ]
+            PilotInterview: [ 0, 0 ]
+            MercenaryInterview: [ 0, 0 ]

@@ -1,0 +1,40 @@
+# Author Info
+# GitHub: arimah
+# Discord: arimah
+
+# Maintainer Info
+# GitHub: ???
+# Discord: ???
+
+# Shuttle Notes:
+# Placeholder for a Valet-specific ship, duplicated the PTS for now. Sorry, Arimah.
+
+- type: vessel
+  id: Chauffeur
+  parent: BaseVessel
+  name: NC Chauffeur
+  description: Небольшой транспортный шаттл на 4 пассажира. Оснащен новейшими аудиотехнологиями.
+  price: 17500 # 16255 0.05 17067
+  category: Small
+  group: Sr
+  access: Service
+  shuttlePath: /Maps/_NF/Shuttles/pts.yml
+  guidebookPage: Null
+  class:
+  - Civilian
+  engine:
+  - Plasma
+
+- type: gameMap
+  id: Chauffeur
+  mapName: 'NC Chauffeur'
+  mapPath: /Maps/_NF/Shuttles/Sr/chauffeur.yml
+  minPlayers: 0
+  stations:
+    Chauffeur:
+      stationProto: StandardFrontierStaffVessel
+      components:
+      - type: StationNameSetup
+        mapNameTemplate: 'Chauffeur {1}'
+        nameGenerator: !type:NanotrasenNameGenerator
+          prefixCreator: '14'

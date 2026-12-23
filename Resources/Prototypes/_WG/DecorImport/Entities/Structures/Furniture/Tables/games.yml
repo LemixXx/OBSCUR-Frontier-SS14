@@ -1,0 +1,479 @@
+- type: entity
+  parent: TableBase
+  id: CoyoteTableSnooker
+  suffix: top
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    noRot: true
+    granularLayersRendering: true
+    enableOverrideDir: true
+    overrideDir: South
+    layers:
+    - state: nv_pooltable
+      renderingStrategy: Default
+    snapCardinals: false
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: nv_pooltable
+  - type: IconSmooth
+    key: CoyoteTableSnooker
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+  - type: StaticPrice
+    price: 12
+  - type: Construction
+    graph: DecorBuildCoyoteTableSnooker
+    node: built
+
+- type: entity
+  parent: CoyoteTableSnooker
+  id: CoyoteTableSnookerBottom
+  suffix: bottom
+  components:
+  - type: Sprite
+    overrideDir: North
+
+- type: entity
+  parent: CoyoteTableSnooker
+  id: CoyoteTableSnookerTopLeft
+  suffix: top left
+  components:
+  - type: Sprite
+    overrideDir: SouthEast
+
+- type: entity
+  parent: CoyoteTableSnooker
+  id: CoyoteTableSnookerTopRight
+  suffix: top right
+  components:
+  - type: Sprite
+    overrideDir: SouthWest
+
+- type: entity
+  parent: CoyoteTableSnooker
+  id: CoyoteTableSnookerBottomLeft
+  suffix: bottom left
+  components:
+  - type: Sprite
+    overrideDir: NorthEast
+
+- type: entity
+  parent: CoyoteTableSnooker
+  id: CoyoteTableSnookerBottomRight
+  suffix: bottom right
+  components:
+  - type: Sprite
+    overrideDir: NorthWest
+
+- type: entity
+  parent: TableBase
+  id: DarkPackTableWoodBilliard
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games_32x48.rsi
+    state: billiard1
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games_32x48.rsi
+    state: billiard1
+  - type: IconSmooth
+    key: DarkPackTableWoodBilliard
+    base: state
+    mode: NoSprite
+    damageModifierSet: Wood
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTable
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: roulette_table
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: roulette_table
+  - type: IconSmooth
+    key: CasinoTable
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableRouletteLong
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: roulette_long
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: roulette_long
+  - type: IconSmooth
+    key: CasinoTableRouletteLong
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableRouletteTableLong
+  suffix: end
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: roulette_wheel_long
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: roulette_wheel_long
+  - type: IconSmooth
+    key: CasinoTableRouletteTableLong
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableRouletteTable
+  suffix: table
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: roulette_wheel
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: roulette_wheel
+  - type: IconSmooth
+    key: CasinoTableRouletteTable
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableCraps
+  suffix: left
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    noRot: true
+    granularLayersRendering: true
+    enableOverrideDir: true
+    overrideDir: South
+    layers:
+    - state: craps_table
+      renderingStrategy: Default
+    snapCardinals: false
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: craps_table
+  - type: IconSmooth
+    key: CasinoTableCraps
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: CasinoTableCraps
+  id: CasinoTableCrapsRight
+  suffix: right
+  components:
+  - type: Sprite
+    overrideDir: North
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableBlackjackL
+  suffix: l
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: blackjack_l
+    noRot: true
+    snapCardinals: false
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: blackjack_l
+  - type: IconSmooth
+    key: CasinoTableBlackjackL
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableBlackjackM
+  suffix: m
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: blackjack_m
+    noRot: true
+    snapCardinals: false
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: blackjack_m
+  - type: IconSmooth
+    key: CasinoTableBlackjackM
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableBlackjackR
+  suffix: r
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: blackjack_r
+    noRot: true
+    snapCardinals: false
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: blackjack_r
+  - type: IconSmooth
+    key: CasinoTableBlackjackR
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableBoardGameCheckers
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: gamble_chess
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: gamble_chess
+  - type: IconSmooth
+    key: CasinoTableBoardGameCheckers
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableBoardGameFourRow
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: gamble_four
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: gamble_four
+  - type: IconSmooth
+    key: CasinoTableBoardGameFourRow
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableBoardGameNineMens
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: gamble_ninemen
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: gamble_ninemen
+  - type: IconSmooth
+    key: CasinoTableBoardGameNineMens
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableBoardGameRpgDice
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: gamble_dice
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: gamble_dice
+  - type: IconSmooth
+    key: CasinoTableBoardGameRpgDice
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableBoardGameSpaceBattle
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: gamble_space
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: gamble_space
+  - type: IconSmooth
+    key: CasinoTableBoardGameSpaceBattle
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+
+- type: entity
+  parent: TableBase
+  id: CasinoTableBoardGameTicTacToe
+  components:
+  - type: Sprite
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: gamble_toe
+  - type: Icon
+    sprite: _WG/DecorImport/Structures/Furniture/Tables/games.rsi
+    state: gamble_toe
+  - type: IconSmooth
+    key: CasinoTableBoardGameTicTacToe
+    base: state
+    mode: NoSprite
+  - type: Damageable
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ Destruction ]
+

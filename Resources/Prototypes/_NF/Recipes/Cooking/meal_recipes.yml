@@ -1,0 +1,1735 @@
+#Burgers
+
+- type: microwaveMealRecipe
+  id: RecipeClurgerBurger
+  name: рецепт клергера
+  result: FoodBurgerClurger
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    ClothingHeadMailCarrier: 1
+    FoodMeatCat: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeRosyMothRoachburger
+  name: рецепт розового мотроабургера
+  result: FoodBurgerRosyMothRoach
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    MobRosyMothroach: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBurgerRed
+  name: Рецепт красного красивого бургера
+  result: PrettyBurgerRed
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 1
+    CrayonRed: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBurgerOrange
+  name: Рецепт апельсинового красивого бургера
+  result: PrettyBurgerOrange
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 1
+    CrayonOrange: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBurgerYellow
+  name: Рецепт желтого красивого бургера
+  result: PrettyBurgerYellow
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 1
+    CrayonYellow: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBurgerGreen
+  name: Рецепт зеленого красивого бургера
+  result: PrettyBurgerGreen
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 1
+    CrayonGreen: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBurgerBlue
+  name: Рецепт синего красивого бургера
+  result: PrettyBurgerBlue
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 1
+    CrayonBlue: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBurgerPurple
+  name: Рецепт фиолетового красивого бургера
+  result: PrettyBurgerPurple
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 1
+    CrayonPurple: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBurgerWhite
+  name: Рецепт белого красивого бургера
+  result: PrettyBurgerWhite
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 1
+    CrayonWhite: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBurgerBlack
+  name: Рецепт черного красивого бургера
+  result: PrettyBurgerBlack
+  time: 10
+  group: Savory
+  solids:
+    FoodBreadBun: 1
+    FoodMeat: 1
+    CrayonBlack: 1
+  recipeType:
+  - Oven
+
+#Breads & Sandwiches
+
+- type: microwaveMealRecipe
+  id: RecipeAvocadoToast
+  name: рецепт тостов с авокадо
+  result: FoodBreadAvocadoToast
+  time: 5
+  group: Breads
+  solids:
+    FoodBreadPlainSlice: 1
+    FoodAvocadoSlice: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBreakfastBagel
+  name: рецепт бублика на завтрак
+  result: FoodMealBreakfastBagel
+  time: 5
+  group: Breakfast
+  reagents:
+    Egg: 12
+  solids:
+    FoodBagel: 1
+    FoodAvocadoSlice: 1
+    FoodCheeseSlice: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBreakfastBagelPoppy
+  name: Рецепт бублика с маком на завтрак
+  result: FoodMealBreakfastBagelPoppy
+  time: 5
+  group: Breakfast
+  reagents:
+    Egg: 12
+  solids:
+    FoodBagelPoppy: 1
+    FoodAvocadoSlice: 1
+    FoodCheeseSlice: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeCucumberSandwich
+  name: рецепт сэндвича с огурцом
+  result: FoodMealCucumberSandwich
+  time: 5
+  group: Breads
+  solids:
+    FoodBreadPlainSlice: 2
+    FoodCucumberSlice: 4
+    FoodChevreSlice: 1
+  reagents:
+    Mayo: 5
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeFoodBakedChevreChaudCotton
+  name: Рецепт хлопкового шевр шо
+  result: FoodBakedChevreChaudCotton
+  time: 5
+  group: Breads
+  solids:
+    FoodChevreSlice: 1
+    FoodBreadBaguetteCottonSlice: 1
+  recipeType:
+  - Oven
+  - Microwave
+
+# Dough Alternative Recipes
+
+- type: microwaveMealRecipe
+  id: RecipeFoodRiceDough
+  name: рецепт рисового теста
+  result: FoodRiceDough
+  time: 5
+  group: Savory
+  solids:
+    RiceBushel: 4
+  reagents:
+    Water: 10
+  recipeType:
+  - Assembler
+
+# Hot Dog Haven
+
+- type: microwaveMealRecipe
+  id: RecipeFoodBakedGarlicBreadBaguette
+  name: Рецепт французского чесночного хлеба
+  result: FoodBreadGarlicBaguette
+  resultCount: 2 # food reagents are cut in half, this yields two french garlic bread halves
+  time: 20
+  group: Breads
+  solids:
+    FoodBreadBaguette: 1
+    FoodCheeseSlice: 2
+    FoodGarlic: 4
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeFoodBakedTexasToast
+  name: рецепт техасских тостов
+  result: FoodBreadTexasToast
+  time: 10
+  group: Breads
+  solids:
+    FoodBreadBaguetteSlice: 2
+    FoodButterSlice: 1
+    FoodGarlic: 1
+  recipeType:
+  - Oven
+
+ # Cured Meat - Future category for sausages/transformative meat and now consumption friendly.
+
+- type: microwaveMealRecipe
+  id: RecipeCuredCarp
+  name: вяленый карп
+  result: FoodCuredCarp
+  time: 5
+  group: Savory # TODO: move to ingredients
+  solids:
+    FoodMeatFish: 1
+  reagents:
+    Stellibinin: 10
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSausageRaw
+  name: рецепт сырой колбасы
+  result: FoodSausageRaw
+  resultCount: 3
+  time: 10
+  group: Savory # TODO: move to ingredients
+  solids:
+    FoodSausageCasing: 1
+  reagents:
+    UncookedAnimalProteins: 9
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSausageRawStomachRat
+  name: рецепт сырой желудочной колбасы
+  result: FoodSausageRaw
+  resultCount: 3
+  time: 10
+  group: Savory # TODO: move to ingredients
+  solids:
+    OrganRatStomach: 1
+  reagents:
+    UncookedAnimalProteins: 9
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSausageRawStomachHuman
+  name: рецепт сырой желудочной колбасы
+  result: FoodSausageRaw
+  resultCount: 3
+  time: 10
+  group: Savory # TODO: move to ingredients
+  solids:
+    OrganHumanStomach: 1
+  reagents:
+    UncookedAnimalProteins: 9
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSausageRawStomachAnimal
+  name: рецепт сырой желудочной колбасы
+  result: FoodSausageRaw
+  resultCount: 3
+  time: 10
+  group: Savory # TODO: move to ingredients
+  solids:
+    OrganAnimalStomach: 1
+  reagents:
+    UncookedAnimalProteins: 9
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSausageCooked
+  name: рецепт вареной колбасы
+  result: FoodMeatSausage
+  time: 10
+  group: Savory
+  solids:
+    FoodSausageRaw: 1
+  recipeType:
+  - Oven
+  - Microwave
+
+- type: microwaveMealRecipe
+  id: RecipeHotdog
+  name: рецепт хот-дога
+  result: FoodMealHotdog
+  time: 10
+  group: Savory
+  solids:
+    FoodSausageRaw: 1
+    FoodBreadBun: 1
+  recipeType:
+  - Oven
+
+# Birb
+
+- type: microwaveMealRecipe
+  id: RecipeFoodBakedWholeChicken
+  name: целая запеченная курица
+  result: FoodMeatWholeChickenCooked
+  time: 20
+  group: Meats
+  solids:
+    FoodMeatWholeChicken: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeFoodBakedWholeDuck
+  name: целая запеченная утка
+  result: FoodMeatWholeDuckCooked
+  time: 20
+  group: Meats
+  solids:
+    FoodMeatWholeDuck: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeFoodBakedWholePenguin
+  name: целиком запеченный пингвин
+  result: FoodMeatWholePenguinCooked
+  time: 20
+  group: Meats
+  solids:
+    FoodMeatWholePenguin: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeChickenParmesan
+  name: Курица с пармезаном
+  result: FoodMealChickenParmesan
+  time: 5
+  group: Savory
+  solids:
+    FoodMeatChickenFried: 1
+    FoodNoodlesBoiled: 1
+    FoodTomato: 1
+    FoodCheeseSlice: 1
+  recipeType:
+  - Assembler
+
+# Sushi
+
+- type: microwaveMealRecipe
+  id: RecipeAvocadoSushi
+  name: рецепт суши с авокадо
+  result: FoodMealAvocadoSushi
+  time: 5
+  group: Savory
+  solids:
+    FoodAvocadoSlice: 2
+    FoodCarrot: 1
+    FoodCucumberSlice: 2
+  reagents:
+    Rice: 15
+    Water: 10
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeCarpSushi
+  name: рецепт суши из карпа
+  result: FoodMealCarpSushi
+  time: 5
+  group: Savory
+  solids:
+    FoodAvocadoSlice: 2
+    FoodCucumberSlice: 2
+    FoodMeatFish: 1
+  reagents:
+    Rice: 15
+    Water: 10
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeCuredCarpSushi
+  name: рецепт суши из свежей рыбы
+  result: CuredCarpSushi
+  time: 5
+  group: Savory
+  solids:
+    FoodAvocadoSlice: 2
+    FoodCucumberSlice: 2
+    FoodCuredCarp: 1
+  reagents:
+    Rice: 15
+    Water: 10
+  recipeType:
+  - Assembler
+
+# Salad
+
+- type: microwaveMealRecipe
+  id: RecipeGreekSalad
+  name: рецепт греческого салата
+  result: FoodSaladGreek
+  time: 5
+  group: Salad
+  reagents:
+    Vinaigrette: 5
+  solids:
+    FoodBowlBig: 1
+    FoodCucumber: 1
+    FoodTomato: 1
+    FoodChevreSlice: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeAvocadoSalad
+  name: рецепт салата из авокадо
+  result: FoodSaladAvocado
+  time: 5
+  group: Salad
+  reagents:
+    OilOlive: 5
+    JuiceLime: 5
+  solids:
+    FoodBowlBig: 1
+    FoodCucumber: 1
+    FoodAvocado: 1
+    FoodTomato: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeCottonSalad
+  name: рецепт хлопкового салата
+  result: FoodMothCottonSalad
+  time: 5
+  group: Moth
+  reagents:
+    OilOlive: 5
+  solids:
+    FoodBowlBig: 1
+    FoodBreadCottonSlice: 1
+    FoodCheeseSlice: 1
+    FoodAmbrosiaVulgaris: 3
+  recipeType:
+  - Assembler
+
+# Fryer Prep
+
+- type: microwaveMealRecipe
+  id: RecipeBatteredChicken
+  name: рецепт куриного фарша
+  result: FoodMeatChickenBattered
+  time: 5
+  group: Savory # TODO: move to ingredients
+  reagents:
+    Flour: 5
+    Egg: 6
+  solids:
+    FoodMeatChicken: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeBatteredChickenCutlet
+  name: рецепт куриных котлет в кляре
+  result: FoodMeatChickenCutletBattered
+  group: Savory # TODO: move to ingredients
+  time: 2 # ~5 seconds for three
+  reagents:
+    Flour: 1.5 # ~1/3 of a click
+    Egg: 2 # 1/3 of an egg
+  solids:
+    FoodMeatChickenCutlet: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeBatteredCuredCarp
+  name: рецепт фаршированной рыбы
+  result: FoodCuredCarpBattered
+  group: Savory
+  time: 5
+  reagents:
+    Flour: 5
+    Egg: 6
+  solids:
+    FoodCuredCarp: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeBatteredOnionRings
+  name: Рецепт луковых колец в кляре
+  result: FoodOnionRingsBattered
+  time: 2 # ~5 seconds for three
+  reagents:
+    Flour: 1.5 # ~1/3 of a click
+    Egg: 2 # 1/3 of an egg
+  solids:
+    FoodOnionSlice: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeFoodTofuSliceBattered
+  name: Рецепт ломтиков тофу в кляре
+  result: FoodTofuSliceBattered
+  time: 2
+  reagents:
+    Flour: 1.5
+    Egg: 2
+  solids:
+    FoodTofuSlice: 1
+  recipeType:
+  - Assembler
+
+# Donuts (uncooked as well as glazed) - frying handled by DeepFrySpawnComponent per-entity
+
+- type: microwaveMealRecipe
+  id: RecipeDonutUncookedJelly
+  name: Рецепт сырых пончиков с желе
+  result: FoodDonutUncookedJelly
+  time: 5
+  group: Dessert
+  reagents:
+    JuiceBerry: 2
+    Sugar: 2
+  solids:
+    FoodDonutUncooked: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutHomer
+  name: рецепт пончика
+  result: FoodDonutHomer
+  time: 5
+  group: Dessert
+  reagents:
+    JuiceBerry: 2
+    Sugar: 2
+  solids:
+    FoodDonutPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutChaos
+  name: Рецепт пончиков хаоса
+  result: FoodDonutChaos
+  time: 5
+  group: Dessert
+  solids:
+    MaterialBluespace: 1
+    FoodDonutPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutMeat
+  name: рецепт мясных пончиков
+  result: FoodDonutMeat
+  time: 5
+  group: Dessert
+  solids:
+    FoodMeatCutletCooked: 1
+    FoodDonutPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutPink
+  name: рецепт розовых пончиков
+  result: FoodDonutPink
+  time: 5
+  group: Dessert
+  reagents:
+    JuiceBerry: 2
+  solids:
+    FoodDonutPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutSpacemen
+  name: рецепт пончиков космонавта
+  result: FoodDonutSpaceman
+  time: 5
+  group: Dessert
+  reagents:
+    PolypyryliumOligomers: 2
+  solids:
+    FoodSpacemansTrumpet: 1
+    FoodDonutPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutApple
+  name: рецепт яблочных пончиков
+  result: FoodDonutApple
+  time: 5
+  group: Dessert
+  reagents:
+    JuiceApple: 2
+  solids:
+    FoodDonutPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutCaramel
+  name: рецепт пончиков с карамелью
+  result: FoodDonutCaramel
+  time: 5
+  group: Dessert
+  reagents:
+    Cream: 2
+    Sugar: 2
+  solids:
+    FoodDonutPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutChocolate
+  name: рецепт шоколадных пончиков
+  result: FoodDonutChocolate
+  time: 5
+  group: Dessert
+  reagents:
+    CocoaPowder: 2
+    Sugar: 2
+  solids:
+    FoodDonutPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutBluePumpkin
+  name: Рецепт пончиков с синей тыквой
+  result: FoodDonutBluePumpkin
+  time: 5
+  group: Dessert
+  reagents:
+    JuiceBluePumpkin: 2
+  solids:
+    FoodDonutPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutBungo
+  name: рецепт пончиков бунго
+  result: FoodDonutBungo
+  time: 5
+  group: Dessert
+  reagents:
+    JuiceBungo: 2
+  solids:
+    FoodDonutPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutMatcha
+  name: рецепт пончиков матча
+  result: FoodDonut
+  time: 5
+  group: Dessert
+  reagents:
+    TeaPowder: 2
+    Sugar: 2
+  solids:
+    FoodDonutPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutSweetpea
+  name: рецепт пончиков со сладким горошком
+  result: FoodDonutSweetpea
+  time: 5
+  group: Dessert
+  reagents:
+    LaughinSyrup: 2
+  solids:
+    FoodDonutPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutJellyHomer
+  name: рецепт пончиков с желе
+  result: FoodDonutJellyHomer
+  time: 5
+  group: Dessert
+  reagents:
+    PinkDrink: 2
+    Sugar: 2
+  solids:
+    FoodDonutJellyPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutJellyPink
+  name: Рецепт пончиков с розовым желе
+  result: FoodDonutJellyPink
+  time: 5
+  group: Dessert
+  reagents:
+    PinkDrink: 2
+  solids:
+    FoodDonutJellyPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutJellySpaceman
+  name: Рецепт пончиков с желе космонавта
+  result: FoodDonutJellySpaceman
+  time: 5
+  group: Dessert
+  reagents:
+    PolypyryliumOligomers: 2
+  solids:
+    FoodDonutJellyPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutJellyApple
+  name: рецепт пончиков с яблочным желе
+  result: FoodDonutJellyApple
+  time: 5
+  group: Dessert
+  reagents:
+    JuiceApple: 2
+  solids:
+    FoodDonutJellyPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutJellyCaramel
+  name: рецепт пончиков с карамельным желе
+  result: FoodDonutJellyCaramel
+  time: 5
+  group: Dessert
+  reagents:
+    Cream: 2
+    Sugar: 2
+  solids:
+    FoodDonutJellyPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutJellyChocolate
+  name: рецепт пончиков с шоколадным желе
+  result: FoodDonutJellyChocolate
+  time: 5
+  group: Dessert
+  reagents:
+    CocoaPowder: 2
+    Sugar: 2
+  solids:
+    FoodDonutJellyPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutJellyBluePumpkin
+  name: пончик с желе из синей тыквы
+  result: FoodDonutJellyBluePumpkin
+  time: 5
+  group: Dessert
+  reagents:
+    JuiceBluePumpkin: 2
+  solids:
+    FoodDonutJellyPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutJellyBungo
+  name: пончик с желе-банго
+  result: FoodDonutJellyBungo
+  time: 5
+  group: Dessert
+  reagents:
+    JuiceBungo: 2
+  solids:
+    FoodDonutJellyPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutJellyMatcha
+  name: пончик с желе матча
+  result: FoodDonutJelly
+  time: 5
+  group: Dessert
+  reagents:
+    TeaPowder: 2
+    Sugar: 2
+  solids:
+    FoodDonutJellyPlain: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDonutJellySweetpea
+  name: пончик с желе из сладкого горошка
+  result: FoodDonutJellySweetpea
+  time: 5
+  group: Dessert
+  reagents:
+    LaughinSyrup: 2
+  solids:
+    FoodDonutJellyPlain: 1
+  recipeType:
+  - Assembler
+
+# Would like to have this recipe, no idea what to use to ice it.
+# - type: microwaveMealRecipe
+#   id: RecipeDonutJellySlugcat
+#   name: slugcat jelly-donut
+#   result: FoodDonutJellySweetpea
+#   group: Dessert
+#   time: 5
+#   reagents:
+#     Happiness: 1
+#     Pax: 1
+#   solids:
+#     FoodDonutJellyPlain: 1
+#   recipeType:
+#   - Assembler
+
+# Other
+
+- type: microwaveMealRecipe
+  id: RecipeCatCrispy
+  name: рецепт хрустящих котиков
+  result: MobCatCrispy
+  time: 15
+  group: Savory
+  reagents:
+    Cornoil: 10
+    Cognizine: 5
+  solids:
+    FoodMealFries: 1
+    FoodOnionRings: 1
+    OrganAnimalHeart: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeOmelette
+  name: рецепт омлета
+  result: FoodMealOmelette
+  time: 15
+  group: Breakfast
+  solids:
+    FoodButter: 1
+  reagents:
+    Egg: 12
+    TableSalt: 5
+    Blackpepper: 5
+  recipeType:
+  - Oven
+  - Microwave
+
+- type: microwaveMealRecipe
+  id: RecipeOmurice
+  name: рецепт омуриса
+  result: FoodMealOmurice
+  time: 15
+  group: Breakfast
+  solids:
+    FoodButter: 1
+  reagents:
+    Ketchup: 5
+    Egg: 12
+    TableSalt: 5
+    Blackpepper: 5
+    Rice: 10
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeCheeseOmelette
+  name: рецепт сырного омлета
+  result: FoodMealCheeseOmelette
+  time: 15
+  group: Breakfast
+  solids:
+    FoodButter: 1
+    FoodCheeseSlice: 1
+  reagents:
+    Egg: 12
+    TableSalt: 5
+    Blackpepper: 5
+  recipeType:
+  - Oven
+  - Microwave
+
+- type: microwaveMealRecipe
+  id: RecipeEggBoiled
+  name: рецепт вареных яиц
+  result: FoodEggBoiled
+  time: 5
+  solids:
+    FoodEgg: 1
+  reagents:
+    Water: 10
+  recipeType:
+  - Oven
+  - Microwave
+
+- type: microwaveMealRecipe
+  id: RecipeFriedegg
+  name: рецепт жареных яиц
+  result: FoodMealFriedegg
+  time: 5
+  solids:
+    FoodEgg: 1
+  recipeType:
+  - Oven
+  - Microwave
+
+- type: microwaveMealRecipe
+  id: RecipeEggsbenedict
+  name: рецепт яиц бенедикт
+  result: FoodMealEggsbenedict
+  time: 10
+  group: Breakfast
+  solids:
+    FoodBreadPlainSlice: 1
+    FoodEggBoiled: 1
+    FoodMeatCutletCooked: 1
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeDragonOmelette
+  name: рецепт омлета с драконом
+  result: FoodMealDragonOmelette
+  time: 15
+  group: Breakfast
+  solids:
+    FoodButter: 1
+  reagents:
+    Ichor: 12
+    Egg: 12
+    TableSalt: 5
+    Blackpepper: 5
+  recipeType:
+  - Oven
+  - Microwave
+
+- type: microwaveMealRecipe
+  id: RecipeRaisins
+  name: рецепт изюма
+  result: ReagentContainerRaisin # A little bit cursed, spawning a bag
+  time: 30
+  group: Dessert # move to ingredients
+  solids:
+    FoodGrape: 5
+  recipeType:
+  - Oven
+  - Microwave
+
+- type: microwaveMealRecipe
+  id: RecipePickle
+  name: рецепт маринада
+  result: FoodPickle
+  time: 5
+  group: Savory # move to ingredients
+  solids:
+    FoodCucumber: 1
+  reagents:
+    Saline: 10
+  recipeType:
+  - Microwave
+
+- type: microwaveMealRecipe
+  id: RecipePoachedPears
+  name: рецепт отварных груш
+  result: FoodMealPoachedPears
+  time: 10
+  group: Dessert
+  solids:
+    FoodBowlBig: 1
+    FoodPear: 3
+    FoodOrange: 2
+  reagents:
+    Wine: 10
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipePearsBelleHelene
+  name: рецепт груш Бель Элен
+  result: FoodMealPearsBelleHelene
+  time: 10
+  group: Dessert
+  solids:
+    FoodBowlBig: 1
+    FoodPear: 3
+    FoodSnackChocolateBar: 2
+    FoodLemon: 1
+  reagents:
+    Cream: 5
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipePearMuffin
+  name: рецепт грушевых маффинов
+  result: FoodBakedMuffinPear
+  time: 10
+  group: Dessert
+  solids:
+    FoodPear: 1
+    FoodSnackChocolateBar: 1
+  reagents:
+    Flour: 5
+    Oats: 5
+    Sugar: 5
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipePearCheeseTart
+  name: рецепт тарта с грушами и сыром
+  result: FoodTartPearCheese
+  time: 15
+  group: Pie
+  solids:
+    FoodPlateTin: 1
+    FoodDoughPie: 1
+    FoodPear: 2
+    FoodChevre: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeHoneyBun
+  name: рецепт медовой булочки
+  result: FoodBakedBunHoney
+  time: 5
+  group: Breads
+  solids:
+    FoodBreadBun: 1
+  reagents:
+    Honey: 5
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeHoneyChallah
+  name: рецепт халы с медом
+  result: FoodBreadChallah
+  time: 15
+  group: Breads
+  solids:
+    FoodDoughRope: 3
+    PoppySeeds: 1
+  reagents:
+    Honey: 10
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeGlazedHam
+  name: Рецепт ветчины в медовой глазури
+  result: FoodMeatGlazedHam
+  time: 15
+  group: Savory
+  solids:
+    FoodMeat: 2
+  reagents:
+    Honey: 10
+    TableSalt: 5
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeAppleHoneyDutchBaby
+  name: Медово-яблочный штрейзельный пирог
+  result: FoodPieAppleHoney
+  time: 15
+  group: Pie
+  solids:
+    FoodPlateTin: 1
+    FoodDoughPie: 1
+    FoodApple: 2
+  reagents:
+    Honey: 10
+    Oats: 10
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeAppleStrudelBite
+  name: яблочный штрудель на закуску
+  result: FoodBakedAppleStrudelBite
+  time: 5
+  group: BarsAndCookies
+  solids:
+    FoodDoughPastryBaseRaw: 1
+    FoodApple: 1
+    FoodButterSlice: 1
+  reagents:
+    Honey: 5
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeCinnamonRoll
+  name: булочка с корицей
+  result: FoodBakedCinnamonRoll
+  time: 5
+  group: Dessert
+  solids:
+    FoodDoughPastryBaseRaw: 1
+  reagents:
+    Sugar: 5
+    Everyspice: 5
+  recipeType:
+  - Oven
+
+# Pasta and Noodles
+
+- type: microwaveMealRecipe
+  id: RecipeRiceNoodleSheet
+  name: лист сырой рисовой лапши
+  result: FoodRiceNoodlesSheet
+  time: 15
+  group: Pasta
+  solids:
+    FoodRiceDough: 1
+  reagents:
+    TableSalt: 10
+    Cornoil: 10
+  recipeType: Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeBasicNoodles
+  name: базовая лапша
+  result: FoodMealBasicNoodles
+  time: 10
+  group: Pasta
+  solids:
+    FoodBowlBig: 1
+    FoodRiceNoodles: 1
+  reagents:
+    Soysauce: 5
+    Water: 15
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeMisoNoodles
+  name: лапша мисо
+  result: FoodMealMisoNoodles
+  time: 20
+  group: Pasta
+  solids:
+    FoodBowlBig: 1
+    FoodRiceNoodles: 1
+    FoodSoybeans: 1
+  reagents:
+    Soysauce: 5
+    Water: 15
+    Egg: 6
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeShioNoodles
+  name: шио лапша
+  result: FoodMealShioNoodles
+  time: 15
+  group: Pasta
+  solids:
+    FoodBowlBig: 1
+    FoodRiceNoodles: 1
+    FoodCorn: 1
+  reagents:
+    Soysauce: 5
+    Water: 15
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeShoyuNoodles
+  name: лапша сёю
+  result: FoodMealShoyuNoodles
+  time: 20
+  group: Pasta
+  solids:
+    FoodBowlBig: 1
+    FoodRiceNoodles: 1
+    FoodCorn: 1
+    FoodMeatBacon: 1
+  reagents:
+    Soysauce: 5
+    Water: 15
+    Egg: 6
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeSpicyNoodles
+  name: острая лапша
+  result: FoodMealSpicyNoodles
+  time: 20
+  group: Pasta
+  solids:
+    FoodBowlBig: 1
+    FoodRiceNoodles: 1
+    FoodTofuSlice: 1
+    FoodChiliPepper: 1
+  reagents:
+    Soysauce: 5
+    Water: 15
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeTonkotsuNoodles
+  name: лапша тонкоцу
+  result: FoodMealTonkotsuNoodles
+  time: 20
+  group: Pasta
+  solids:
+    FoodBowlBig: 1
+    FoodRiceNoodles: 1
+    FoodSoybeans: 1
+    FoodGarlic: 1
+    FoodMeatBacon: 1
+  reagents:
+    Soysauce: 5
+    Water: 15
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBurgerPlainCotton
+  name: простой рецепт хлопкового бургера
+  result: FoodBurgerCotton
+  time: 10
+  group: Moth
+  solids:
+    FoodCottonBun: 1
+    CottonBol: 1
+  recipeType:
+  - Oven
+
+- type: microwaveMealRecipe
+  id: RecipeBurgerCottonCheese
+  name: рецепт хлопкового чизбургера
+  result: FoodBurgerCottonCheese
+  time: 10
+  group: Moth
+  solids:
+    FoodCottonBun: 1
+    CottonBol: 1
+    FoodCheeseSlice: 1
+  recipeType:
+  - Oven
+
+# Frozen desserts
+
+- type: microwaveMealRecipe
+  id: RecipeIceCreamSandwich
+  name: сэндвич с мороженым
+  result: FoodFrozenSandwich
+  time: 5
+  group: Dessert
+  solids:
+    FoodCakeChocolateSlice: 2 # seems cursed, but ice cream sandwiches are actually made with cake
+  reagents:
+    IceCream: 10
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeIceCreamSandwichStrawberry
+  name: сэндвич с клубничным мороженым
+  result: FoodFrozenSandwichStrawberry
+  time: 5
+  group: Dessert
+  solids:
+    FoodCakePlainSlice: 2
+  reagents:
+    IceCream: 8
+    JuiceBerry: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipePopsicleOrange
+  name: апельсиновый кремик
+  result: FoodFrozenPopsicleOrange
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenPopsicleTrash: 1 # recycling!
+  reagents:
+    IceCream: 8
+    JuiceOrange: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipePopsicleBerry
+  name: ягодный кремик
+  result: FoodFrozenPopsicleBerry
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenPopsicleTrash: 1
+  reagents:
+    IceCream: 8
+    JuiceBerry: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipePopsicleLicorice
+  name: крем из солодки
+  result: FoodFrozenPopsicleLicorice
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenPopsicleTrash: 1
+  reagents:
+    IceCream: 8
+    Everyspice: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipePopsicleJumbo
+  name: гигантское эскимо
+  result: FoodFrozenPopsicleJumbo
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenPopsicleTrash: 1
+    FoodSnackChocolateBar: 1
+  reagents:
+    IceCream: 8
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSnowconeBase
+  name: сладкий снежник
+  result: FoodFrozenSnowconeBase
+  time: 5
+  group: Dessert
+  solids:
+    DrinkWaterCup: 1
+  reagents:
+    Ice: 10
+    Sugar: 4
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSnowconePlain
+  name: безвкусный снежник
+  result: FoodFrozenSnowcone
+  time: 5
+  group: Dessert
+  solids:
+    DrinkWaterCup: 1
+  reagents:
+    Ice: 10
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSnowconeBerry
+  name: ягодный снежник
+  result: FoodFrozenSnowconeBerry
+  time: 5
+  group: Dessert
+  solids:
+    DrinkWaterCup: 1
+  reagents:
+    Ice: 10
+    JuiceBerry: 4
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSnowconeFruit
+  name: фруктовый салат снежная шишка
+  result: FoodFrozenSnowconeFruit
+  time: 5
+  group: Dessert
+  solids:
+    DrinkWaterCup: 1
+  reagents:
+    Ice: 8
+    JuiceLemon: 2
+    JuiceLime: 2
+    JuiceOrange: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSnowconeClown
+  name: clowncone
+  result: FoodFrozenSnowconeClown
+  time: 5
+  group: Dessert
+  solids:
+    DrinkWaterCup: 1
+  reagents:
+    Ice: 10
+    Laughter: 4
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSnowconeMime
+  name: мимический снежный конус
+  result: FoodFrozenSnowconeMime
+  time: 5
+  group: Dessert
+  solids:
+    DrinkWaterCup: 1
+  reagents:
+    Ice: 10
+    Nothing: 4 # the sound of silence
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSnowconeRainbow
+  name: Радужный снежный конус
+  result: FoodFrozenSnowconeRainbow
+  time: 5
+  group: Dessert
+  solids:
+    DrinkWaterCup: 1
+    GroundCannabisRainbow: 1
+  reagents:
+    Ice: 10
+    Sugar: 4 # because it's sweet
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeSundae
+  name: мороженое с фруктами
+  result: FoodFrozenSundae
+  time: 5
+  group: Dessert
+  solids:
+    FoodBakedWaffleCone: 1
+    FoodCherry: 1 # critical
+  reagents:
+    IceCream: 10
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeFreezy
+  name: космическое замораживание
+  result: FoodFrozenFreezy
+  time: 5
+  group: Dessert
+  solids:
+    FoodBakedWaffleCone: 1
+  reagents:
+    IceCream: 8
+    JuiceBerry: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeCornuto
+  name: шоколадный рожок
+  result: FoodFrozenCornuto
+  time: 5
+  group: Dessert
+  solids:
+    FoodBakedWaffleCone: 1
+    FoodSnackChocolateBar: 1
+  reagents:
+    IceCream: 8
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeMochi
+  name: mochi
+  result: FoodFrozenMochi
+  time: 5
+  group: Dessert
+  solids:
+    FoodRiceDoughSlice: 1
+  reagents:
+    IceCream: 5
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeMochiCherry
+  name: вишневый моти
+  result: FoodFrozenMochiCherry
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenMochi: 1
+  reagents:
+    JuiceCherry: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeMochiBungo
+  name: бунго моти
+  result: FoodFrozenMochiBungo
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenMochi: 1
+  reagents:
+    JuiceBungo: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeMochiChocolate
+  name: шоколадный моти
+  result: FoodFrozenMochiChocolate
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenMochi: 1
+  reagents:
+    CocoaPowder: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeMochiFiber
+  name: клетчатка моти
+  result: FoodFrozenMochiFiber
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenMochi: 1
+  reagents:
+    Fiber: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeMochiMoth
+  name: розовый моти
+  result: FoodFrozenMochiMoth
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenMochi: 1
+  reagents:
+    PinkDrink: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeMochiSpice
+  name: специи моти
+  result: FoodFrozenMochiSpice
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenMochi: 1
+  reagents:
+    Everyspice: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeMochiTea
+  name: чай моти
+  result: FoodFrozenMochiTea
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenMochi: 1
+  reagents:
+    Tea: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeMochiUbe
+  name: убе моти
+  result: FoodFrozenMochiUbe
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenMochi: 1
+  reagents:
+    PolypyryliumOligomers: 2
+  recipeType:
+  - Assembler
+
+- type: microwaveMealRecipe
+  id: RecipeMochiPumpkin
+  name: тыквенный моти
+  result: FoodFrozenMochiPumpkin
+  time: 5
+  group: Dessert
+  solids:
+    FoodFrozenMochi: 1
+  reagents:
+    PumpkinFlesh: 2
+  recipeType:
+  - Assembler
+
+# NOT ACTUAL FOOD
+
+- type: microwaveMealRecipe
+  id: RecipeDriedShrooms
+  name: рецепт сушеных грибов
+  result: ShroomsDried
+  time: 15
+  group: Medicinal
+  solids:
+    FoodSpaceshroom: 1
+    FoodMushroom: 1
+    FoodFlyAmanita: 1
+  recipeType:
+  - Oven
+  - Microwave
+
+# Coffee
+
+- type: microwaveMealRecipe
+  id: RoastedCoffee
+  name: рецепт жареного кофе
+  result: FoodCoffeeBeansRoastedLight
+  time: 5
+  group: Savory
+  solids:
+    FoodCoffee: 1
+  recipeType:
+  - Oven
+
+# Fries
+
+- type: microwaveMealRecipe
+  id: Poutine
+  name: рецепт путина
+  result: FoodMealPoutine
+  time: 5
+  group: Savory
+  solids:
+    FoodMealFries: 1
+    FoodCheeseCurds: 1
+  reagents:
+    Gravy: 10
+  recipeType:
+  - Assembler
+
+# None pizza left beef
+- type: microwaveMealRecipe
+  id: NFNonePizzaLeftBeef
+  name: рецепт без пиццы с левой говядиной
+  result: NFFoodPizzaNoneLeftBeef
+  time: 30
+  group: Savory
+  solids:
+    FoodDoughFlat: 1
+    FoodMeatCutlet: 3
+  recipeType:
+  - Oven

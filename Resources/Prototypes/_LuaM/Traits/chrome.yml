@@ -1,0 +1,27 @@
+# Ported from Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - see LEGAL.md (_LuaM).
+# Frontier adaptation: SpeciesBlacklist/MutuallyExclusiveTraits are not present in this fork's
+# trait prototype; only chrome traits that need no ported-only organs are kept.
+- type: trait
+  id: ChromeIntolerance
+  name: trait-luam-chrome-intolerance-name
+  description: trait-luam-chrome-intolerance-desc
+  category: Physical
+  cost: -3
+  whitelist:
+    components:
+    - Humanity
+  components:
+  - type: ChromeIntolerance
+
+- type: trait
+  id: ChromeLoyalty
+  name: trait-luam-chrome-loyalty-name
+  description: trait-luam-chrome-loyalty-desc
+  category: Physical
+  cost: 5
+  whitelist:
+    components:
+    - Humanity
+  components:
+  - type: ChromeLoyalty
+    bonus: 2

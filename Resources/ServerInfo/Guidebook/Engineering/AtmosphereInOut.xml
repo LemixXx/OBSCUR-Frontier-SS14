@@ -1,0 +1,25 @@
+<Document>
+  # Ввод и вывод атмосферы
+  Ввод и откачка газов из существующей (или отсутствующей) атмосферы — ключевая часть работы атмосферики.
+  <Box>
+    <GuideEntityEmbed Entity="GasVentPump"/>
+    <GuideEntityEmbed Entity="GasPassiveVent"/>
+    <GuideEntityEmbed Entity="GasOutletInjector"/>
+    <GuideEntityEmbed Entity="GasVentScrubber"/>
+    <GuideEntityEmbed Entity="PortableScrubber"/>
+  </Box>
+
+  С этими устройствами атмосферики могут подавать, забирать или вычищать нежелательные газы из любой атмосферы.
+  Это позволяет поддерживать [color=#a4885c]безопасную и пригодную для дыхания[/color] среду.
+
+  Некоторые устройства требуют [textlink="электропитание" link="Power"] и могут быть привязаны к [textlink="воздушной сигнализации" link="AirAlarms"].
+
+  [textlink="Связывание" link="Networking"] совместимых устройств с воздушной сигнализацией открывает дополнительные настройки и функции; без связи устройства работают по поведению «по умолчанию» из соответствующих подразделов.
+
+  <Box>
+    <GuideEntityEmbed Entity="AirAlarm"/>
+    <GuideEntityEmbed Entity="Multitool"/>
+    <GuideEntityEmbed Entity="NetworkConfigurator"/>
+  </Box>
+
+</Document>

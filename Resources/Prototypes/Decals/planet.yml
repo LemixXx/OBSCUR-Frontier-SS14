@@ -1,0 +1,109 @@
+# Flowers
+- type: decal
+  id: FlowersBROne
+  tags: ["flora"] # Frontier - Decal filtering: adding flora tag so these don't appear in the spray painter
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: /Textures/Decals/Flora/flora_flowers.rsi
+    state: flowersbr1
+
+- type: decal
+  id: FlowersBRTwo
+  tags: ["flora"] # Frontier - Decal filtering: adding flora tag so these don't appear in the spray painter
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: /Textures/Decals/Flora/flora_flowers.rsi
+    state: flowersbr2
+
+- type: decal
+  id: FlowersBRThree
+  tags: ["flora"] # Frontier - Decal filtering: adding flora tag so these don't appear in the spray painter
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: /Textures/Decals/Flora/flora_flowers.rsi
+    state: flowersbr3
+
+# Grass
+- type: decal
+  id: BushAOne
+  tags: ["flora"] # Frontier - Decal filtering: adding flora tag so these don't appear in the spray painter
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: /Textures/Decals/Flora/flora_bushes.rsi
+    state: busha1
+
+- type: decal
+  id: BushATwo
+  tags: ["flora"] # Frontier - Decal filtering: adding flora tag so these don't appear in the spray painter
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: /Textures/Decals/Flora/flora_bushes.rsi
+    state: busha2
+
+- type: decal
+  id: BushAThree
+  tags: ["flora"] # Frontier - Decal filtering: adding flora tag so these don't appear in the spray painter
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: /Textures/Decals/Flora/flora_bushes.rsi
+    state: busha3
+
+- type: decal
+  id: BushCOne
+  tags: ["flora"] # Frontier - Decal filtering: adding flora tag so these don't appear in the spray painter
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: /Textures/Decals/Flora/flora_bushes.rsi
+    state: bushc1
+
+- type: decal
+  id: BushCTwo
+  tags: ["flora"] # Frontier - Decal filtering: adding flora tag so these don't appear in the spray painter
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: /Textures/Decals/Flora/flora_bushes.rsi
+    state: bushc2
+
+- type: decal
+  id: BushCThree
+  tags: ["flora"] # Frontier - Decal filtering: adding flora tag so these don't appear in the spray painter
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: /Textures/Decals/Flora/flora_bushes.rsi
+    state: bushc3
+
+- type: decal
+  id: BushDOne
+  tags: ["flora"] # Frontier - Decal filtering: adding flora tag so these don't appear in the spray painter
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: /Textures/Decals/Flora/flora_bushes.rsi
+    state: bushd1
+
+- type: decal
+  id: BushDTwo
+  tags: ["flora"] # Frontier - Decal filtering: adding flora tag so these don't appear in the spray painter
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: /Textures/Decals/Flora/flora_bushes.rsi
+    state: bushd2
+
+- type: decal
+  id: BushDThree
+  tags: ["flora"] # Frontier - Decal filtering: adding flora tag so these don't appear in the spray painter
+  snapCardinals: true
+  defaultSnap: false
+  sprite:
+    sprite: /Textures/Decals/Flora/flora_bushes.rsi
+    state: bushd3

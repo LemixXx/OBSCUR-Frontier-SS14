@@ -1,0 +1,11 @@
+# Портировано из Monolith-DS (Lua-Frontier/Monolith-DS), AGPL-3.0 - см. LEGAL.md (_Mono).
+
+ent-WeaponTurretCharonReload = масс-драйвер «Харон»
+    .desc = Рельсотрон капитального класса, выпускающий массивную болванку на экстремальной скорости и способный нанести вражеским кораблям катастрофический урон. Тяжёлый линейный ускоритель, может активироваться дистанционно или подключаться к GCS.
+    .suffix = Корабельный, Ручная перезарядка, Т4
+ent-WeaponTurretCharon = масс-драйвер «Харон»
+    .desc = { ent-WeaponTurretCharonReload.desc } Эта установка питается от автозарядника и не требует ручной перезарядки.
+    .suffix = Станционный, Автозарядка, Т4
+ent-WeaponTurretCharonBase = масс-драйвер M381 «Харон»
+    .desc = { ent-BallisticArtilleryTier4HP.desc }
+    .suffix = Капитальный, Т4

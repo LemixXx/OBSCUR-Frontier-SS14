@@ -1,5 +1,15 @@
 # Contributing to Frontier Station
 
+## OBSCUR
+
+This repository is the **OBSCUR** fork of Frontier Station (see [README.md](README.md)).
+OBSCUR's own code goes in the `_NF` namespaces (a separate `_Obscur` directory is
+considered for future standalone systems), and changes made to upstream files must be
+marked with `OBSCUR:` / `OBSCUR port:` / `OBSCUR adaptation:` comments next to the
+changed lines, following the "Changes to upstream files" rules below. The full registry
+of OBSCUR's own subsystems, the list of ported third-party forks, and attribution rules
+are in [CONTRIBUTIONS.md](CONTRIBUTIONS.md) and [LEGAL.md](LEGAL.md).
+
 If you're considering contributing to Frontier Station, [Wizard's Den's PR guidelines](https://docs.spacestation14.com/en/general-development/codebase-info/pull-request-guidelines.html) are a good starting point for code quality and version tracking etiquette. Note that we do not have the same master/stable branch distinction.
 
 Importantly, do not make webedits. From the text above:

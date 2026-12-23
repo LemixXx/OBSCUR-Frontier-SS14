@@ -60,7 +60,7 @@ The table below lists all Namespaces (along with the Nyanotrasen subdirectory) i
 
 Note on `_Crescent` / Hullrot / Forge-derived code: ship systems code under `_Crescent` (and Forge-derived code in `_Mono`, e.g. `FireControl`, marked `// Forge` and carrying AGPL relicensing headers in-file) is AGPL-3.0 as part of this project. Assets originated from RMC-14 remain under CC-BY-SA-4.0 and their individual `attributions.yml`/`meta.json` terms; code and asset licenses must be followed individually.
 
-OBSCUR modifications and the Voice subsystem (`Content.*/_NF/Voice` and other OBSCUR changes in this fork) — Copyright (c) 2026 OBSCUR contributors (https://github.com/LemixXx/OBSCUR-Frontier-SS14), licensed under AGPL-3.0.
+OBSCUR modifications and the Voice subsystem (`Content.*/_NF/Voice` and other OBSCUR changes in this fork) — Copyright (c) 2026 OBSCUR contributors (https://github.com/LemixXx/OBSCUR-Frontier-SS14), licensed under AGPL-3.0. See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for the full registry of OBSCUR subsystems and ported third-party forks.
 
 Additional repositories with ported code without Namespaces (denoted by comments) are listed below.
 Russian localization texts in `Resources/Locale/ru-RU` and `Resources/ServerInfo` also incorporate community translations from these repositories (see `Resources/Locale/ru-RU/ATTRIBUTION.txt` and `Resources/ServerInfo/ATTRIBUTION.txt`).
